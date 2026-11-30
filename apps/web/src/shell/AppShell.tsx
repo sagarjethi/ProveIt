@@ -3,6 +3,7 @@ import { PROBLEMS, type Problem } from "../problems/catalog";
 import { stepsDone, useProgress } from "../problems/progress";
 import { hasVisual } from "../problems/visuals";
 import { hrefFor, MODES, type Mode } from "./router";
+import { Category } from "../pages/Category";
 import styles from "./AppShell.module.css";
 
 export const MODE_NAMES: Record<Mode, string> = {
@@ -17,8 +18,12 @@ export interface AppShellProps {
   /** The open problem, if any. Without one the shell shows the home view. */
   readonly problem?: Problem;
   readonly mode?: Mode;
+  /** Which top-level page is showing when no problem is open. */
+  readonly page?: "gallery" | "how" | "resources";
   readonly children: ReactNode;
 }
+
+const PAGE_TITLES = { gallery: "Home", how: "How it works", resources: "Resources" } as const;
 
 function Tick() {
   return (
@@ -33,7 +38,8 @@ function Tick() {
  * open problem's five steps nested under it. The top bar says where you are and offers
  * the next step, so there is always one obvious thing to do.
  */
-export function AppShell({ problem, mode, children }: AppShellProps) {
+export function AppShell({ problem, mode, page = "gallery", children }: AppShellProps) {
+  const top = problem ? undefined : page;
   const progress = useProgress();
   const index = mode ? MODES.indexOf(mode) : -1;
   const previous = index > 0 ? MODES[index - 1] : undefined;
@@ -49,11 +55,23 @@ export function AppShell({ problem, mode, children }: AppShellProps) {
           mathsUI
         </a>
 
-        <a className={styles.item} href={hrefFor({ page: "gallery" })} aria-current={problem ? undefined : "page"}>
+        <a className={styles.item} href={hrefFor({ page: "gallery" })} aria-current={top === "gallery" ? "page" : undefined}>
           <svg className={styles.icon} viewBox="0 0 16 16" aria-hidden="true">
             <path d="M2.5 7.2 8 2.5l5.5 4.7V13a.5.5 0 0 1-.5.5H9.8V9.6H6.2v3.9H3a.5.5 0 0 1-.5-.5z" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" />
           </svg>
           <span className={styles.itemText}>Home</span>
+        </a>
+        <a className={styles.item} href={hrefFor({ page: "how" })} aria-current={top === "how" ? "page" : undefined}>
+          <svg className={styles.icon} viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M2.5 4h3v3h-3zM10.5 4h3v3h-3zM6.5 9.5h3v3h-3zM5.5 5.5h5M4 7v1.5a2 2 0 0 0 2 2h.5M12 7v1.5a2 2 0 0 1-2 2h-.5" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" />
+          </svg>
+          <span className={styles.itemText}>How it works</span>
+        </a>
+        <a className={styles.item} href={hrefFor({ page: "resources" })} aria-current={top === "resources" ? "page" : undefined}>
+          <svg className={styles.icon} viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M3 3.2c1.8-.5 3.4-.3 5 .8 1.6-1.1 3.2-1.3 5-.8v9c-1.8-.5-3.4-.3-5 .8-1.6-1.1-3.2-1.3-5-.8zM8 4v9" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" />
+          </svg>
+          <span className={styles.itemText}>Resources</span>
         </a>
 
         <div className={styles.group}>
@@ -126,6 +144,9 @@ export function AppShell({ problem, mode, children }: AppShellProps) {
               </h1>
             </div>
             <div className={styles.actions}>
+              <div className={styles.topCategory}>
+                <Category problem={problem} compact />
+              </div>
               {problem.proved ? (
                 <span className={styles.proved}>
                   <Tick />
@@ -150,7 +171,7 @@ export function AppShell({ problem, mode, children }: AppShellProps) {
           </>
         ) : (
           <div className={styles.heading}>
-            <h1>Home</h1>
+            <h1>{PAGE_TITLES[page]}</h1>
           </div>
         )}
       </header>

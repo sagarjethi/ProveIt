@@ -1,4 +1,6 @@
 import { Gallery } from "./pages/Gallery";
+import { HowItWorks } from "./pages/HowItWorks";
+import { Resources } from "./pages/Resources";
 import { ProblemPage } from "./pages/ProblemPage";
 import { getProblem } from "./problems/catalog";
 import { AppShell } from "./shell/AppShell";
@@ -15,8 +17,8 @@ export function App() {
     );
   }
   return (
-    <AppShell>
-      <Gallery />
+    <AppShell page={route.page}>
+      {route.page === "how" ? <HowItWorks /> : route.page === "resources" ? <Resources /> : <Gallery />}
     </AppShell>
   );
 }

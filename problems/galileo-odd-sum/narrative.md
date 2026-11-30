@@ -74,3 +74,10 @@ Lean checks all of them at once, including the ones nobody will ever try.
 
 We looked at squares up to side 50.
 The Lean proof works by induction: start from nothing, show that adding one L always turns a square into the next square, and conclude it holds for every n.
+
+## resources
+
+- [Two New Sciences, the day Galileo states the law of fall](https://galileoandeinstein.phys.virginia.edu/tns_draft/tns_153to160.html): the original text, in English, where distances are said to go as the odd numbers.
+- [Two New Sciences](https://en.wikipedia.org/wiki/Two_New_Sciences): background on the book and the inclined-plane experiments.
+- [Square number](https://en.wikipedia.org/wiki/Square_number): the L-shaped layers and other ways to see why odd numbers add up to squares.
+- [Museo Galileo](https://museogalileo.it/en/): the museum that keeps a bell-and-ramp apparatus like the one in the game.

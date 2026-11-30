@@ -6,6 +6,7 @@ import { lastVisited, nextStep, stepsDone, useProgress, type ProgressRecord } fr
 import { hasVisual, VISUALS } from "../problems/visuals";
 import { MODE_NAMES } from "../shell/AppShell";
 import { hrefFor, MODES, type Mode } from "../shell/router";
+import { Category } from "./Category";
 import { Poster } from "./posters";
 import styles from "./Gallery.module.css";
 
@@ -58,9 +59,7 @@ function Card({ problem, record }: { readonly problem: Problem; readonly record:
     <>
       <Poster id={problem.id} />
       <div className={styles.cardBody}>
-        <p className={styles.subject}>
-          {problem.field}, {problem.math.toLowerCase()}
-        </p>
+        <Category problem={problem} compact />
         <h3>{problem.narrative.title}</h3>
         <p className={styles.hook}>{problem.pack.scienceHook}</p>
         <div className={styles.cardFoot}>
@@ -135,8 +134,16 @@ export function Gallery() {
         </div>
       </section>
 
+      <section aria-labelledby="problems-heading">
+        <h2 id="problems-heading">Pick a problem</h2>
+        <ul className={styles.grid}>
+          {PROBLEMS.map((problem) => (
+            <Card key={problem.id} problem={problem} record={progress[problem.id]} />
+          ))}
+        </ul>
+      </section>
       <section className={styles.path} aria-labelledby="path-heading">
-        <h2 id="path-heading">Every problem follows the same five steps</h2>
+        <h2 id="path-heading">How each problem works</h2>
         <ol>
           {MODES.map((mode, index) => (
             <li key={mode}>
@@ -150,14 +157,6 @@ export function Gallery() {
         </ol>
       </section>
 
-      <section aria-labelledby="problems-heading">
-        <h2 id="problems-heading">Problems</h2>
-        <ul className={styles.grid}>
-          {PROBLEMS.map((problem) => (
-            <Card key={problem.id} problem={problem} record={progress[problem.id]} />
-          ))}
-        </ul>
-      </section>
     </div>
   );
 }

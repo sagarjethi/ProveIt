@@ -72,3 +72,9 @@ Lean checks all of them at once.
 ## handoff
 
 The Lean proof works out the ball's speed from its position formula, substitutes it into the energy, and shows that every term containing time cancels.
+
+## resources
+
+- [Energy Skate Park: Basics, PhET](https://phet.colorado.edu/en/simulations/energy-skate-park-basics): a free simulation of the same trade between motion and height energy.
+- [Conservation of energy](https://en.wikipedia.org/wiki/Conservation_of_energy): the general law and its history.
+- [Projectile motion](https://en.wikipedia.org/wiki/Projectile_motion): the path formulas used in the scene.

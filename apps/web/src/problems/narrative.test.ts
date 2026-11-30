@@ -35,6 +35,18 @@ describe("parseNarrative", () => {
     expect(n.beats).toEqual([{ id: "one", caption: "Caption one.", body: ["Body line."] }]);
     expect(n.claim).toBe("For every n, a thing holds.");
     expect(n.assumptions).toEqual(["First.", "Second."]);
+    expect(n.resources).toEqual([]);
+  });
+
+  it("parses resources, including a link with brackets in it", () => {
+    const n = parseNarrative(
+      minimal + "\n## resources\n- [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)): how atoms bond.\n- [Lean](https://lean-lang.org/): the prover.\n",
+    );
+    expect(n.resources).toEqual([
+      { title: "Valence", url: "https://en.wikipedia.org/wiki/Valence_(chemistry)", note: "how atoms bond." },
+      { title: "Lean", url: "https://lean-lang.org/", note: "the prover." },
+    ]);
+    expect(() => parseNarrative(minimal + "\n## resources\n- just text\n")).toThrow(/Resources/);
   });
 
   it("fails loudly on malformed input", () => {
@@ -63,6 +75,7 @@ describe("the five shipped narratives", () => {
       ...n.breakIt,
       ...n.honesty,
       ...n.handoff,
+      ...n.resources.flatMap((r) => [r.title, r.note]),
     ];
 
     describe(problem.id, () => {
@@ -97,6 +110,10 @@ describe("the five shipped narratives", () => {
         expect(problem.pack.honestyLine).toBe(n.honesty.join(" "));
         expect(problem.pack.title).toBe(n.title);
         for (const link of problem.pack.termLinks) expect(n.claim).toContain(link.phrase);
+      });
+
+      it("has further reading", () => {
+        expect(n.resources.length).toBeGreaterThanOrEqual(2);
       });
 
       it("says in the honesty line that Lean covers every case", () => {

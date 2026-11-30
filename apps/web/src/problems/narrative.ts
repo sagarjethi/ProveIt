@@ -12,6 +12,13 @@ export interface NarrativeBeat {
   readonly body: readonly string[];
 }
 
+export interface Resource {
+  readonly title: string;
+  readonly url: string;
+  /** One sentence on what the page is. */
+  readonly note: string;
+}
+
 export interface Narrative {
   readonly title: string;
   readonly hook: readonly string[];
@@ -21,6 +28,8 @@ export interface Narrative {
   readonly breakIt: readonly string[];
   readonly honesty: readonly string[];
   readonly handoff: readonly string[];
+  /** Further reading; empty when the narrative has no `resources` section. */
+  readonly resources: readonly Resource[];
 }
 
 const REQUIRED = ["hook", "claim", "assumptions", "break-it", "honesty", "handoff"] as const;
@@ -75,6 +84,12 @@ export function parseNarrative(source: string): Narrative {
     return line.slice(2).trim();
   });
 
+  const resources = (sections.get("resources") ?? []).map((line): Resource => {
+    const match = /^- \[(.+?)\]\((https:\/\/[^\s)]+(?:\([^\s)]*\))?[^\s)]*)\): (.+)$/.exec(line);
+    if (!match) throw new Error(`Resources must look like "- [Title](https://...): note", got "${line}".`);
+    return { title: match[1] as string, url: match[2] as string, note: match[3] as string };
+  });
+
   return {
     title,
     hook: need("hook"),
@@ -84,5 +99,6 @@ export function parseNarrative(source: string): Narrative {
     breakIt: need("break-it"),
     honesty: need("honesty"),
     handoff: need("handoff"),
+    resources,
   };
 }

@@ -13,21 +13,9 @@ export interface Problem {
   readonly id: ProblemId;
   readonly pack: ProblemPack;
   readonly narrative: Narrative;
-  /** Field of science the story comes from. */
-  readonly field: string;
-  /** The mathematics the fact rests on, in a word or two. */
-  readonly math: string;
   /** True when an accepted Lean proof for this problem is in the repo. */
   readonly proved: boolean;
 }
-
-const SUBJECTS: Record<ProblemId, { field: string; math: string }> = {
-  "galileo-odd-sum": { field: "Physics", math: "Induction" },
-  "codon-pigeonhole": { field: "Biology", math: "Pigeonhole principle" },
-  "molecule-handshake": { field: "Chemistry", math: "Graph theory" },
-  "parallax-triangle": { field: "Astronomy", math: "Euclidean geometry" },
-  "projectile-energy": { field: "Physics", math: "Calculus" },
-};
 
 const solutions = Object.keys(import.meta.glob("../../../../problems/*/Solution.lean"));
 
@@ -51,7 +39,7 @@ function load(id: ProblemId): Problem {
   const pack = ProblemPack.parse(find(packs, id, "pack.json"));
   const narrative = parseNarrative(find(narratives, id, "narrative.md"));
   const proved = solutions.some((path) => path.endsWith(`/${id}/Solution.lean`));
-  return { id, pack, narrative, ...SUBJECTS[id], proved };
+  return { id, pack, narrative, proved };
 }
 
 /** Easiest first, so the gallery opens with the gentlest problem. */

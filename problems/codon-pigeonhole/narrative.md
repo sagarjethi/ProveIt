@@ -75,3 +75,9 @@ Lean checks every one of them at once.
 
 The Lean proof does not test assignments one by one.
 It argues by contradiction: if every bin held at most 3, the total would be at most 63, but the total is 64.
+
+## resources
+
+- [The Genetic Codes, NCBI](https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi): the reference tables of which codon means which amino acid.
+- [Genetic code](https://en.wikipedia.org/wiki/Genetic_code): how codons are read and why the code is redundant.
+- [Pigeonhole principle](https://en.wikipedia.org/wiki/Pigeonhole_principle): the counting idea behind the claim, with more examples.

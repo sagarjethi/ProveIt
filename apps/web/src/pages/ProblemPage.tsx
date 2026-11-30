@@ -2,9 +2,11 @@ import { lazy, Suspense, useEffect, useState, type ComponentType } from "react";
 import type { Problem } from "../problems/catalog";
 import { hasVisual } from "../problems/visuals";
 import type { Mode } from "../shell/router";
+import { Category } from "./Category";
 import { Claim } from "./Claim";
 import { recordVisit } from "../problems/progress";
 import type { VisualModule } from "../visuals/kit/types";
+import { useNarrator } from "../visuals/kit/narration";
 import styles from "./ProblemPage.module.css";
 
 export interface SectionProps {
@@ -26,6 +28,7 @@ const LazySolve = loadSolve ? lazy(loadSolve) : undefined;
 export function ProblemPage({ problem, mode }: { readonly problem: Problem; readonly mode: Mode }) {
   const [inspector, setInspector] = useState<HTMLElement | null>(null);
   const { narrative, pack } = problem;
+  const narrator = useNarrator();
   // Progress on the home view is per viewer: note each step as it is opened.
   useEffect(() => recordVisit(problem.id, mode), [problem.id, mode]);
 
@@ -76,7 +79,29 @@ export function ProblemPage({ problem, mode }: { readonly problem: Problem; read
       <aside className={styles.inspector} aria-label="Claim and controls">
         <div ref={setInspector} className={styles.slot} />
         <section className={styles.card}>
-          <h2>What is claimed</h2>
+          <div className={styles.cardHead}>
+            <h2>What is claimed</h2>
+            {narrator.supported ? (
+              <button
+                type="button"
+                className={styles.listen}
+                aria-pressed={narrator.speaking}
+                onClick={() =>
+                  narrator.speaking
+                    ? narrator.stop()
+                    : narrator.speak(
+                        [narrative.title + ".", ...narrative.hook, "The claim.", narrative.claim, "It assumes:", ...narrative.assumptions].join(" "),
+                      )
+                }
+              >
+                <svg viewBox="0 0 16 16" aria-hidden="true">
+                  {narrator.speaking ? <path d="M4.5 4.5h7v7h-7z" /> : <path d="M3 6.2v3.6h2.4L8.6 12.5v-9L5.4 6.2zM10.8 5.6a3.4 3.4 0 0 1 0 4.8M12.4 4a5.6 5.6 0 0 1 0 8" />}
+                </svg>
+                {narrator.speaking ? "Stop" : "Listen"}
+              </button>
+            ) : null}
+          </div>
+          <Category problem={problem} />
           <Claim problem={problem} />
         </section>
         <section className={styles.card}>
@@ -87,6 +112,21 @@ export function ProblemPage({ problem, mode }: { readonly problem: Problem; read
             ))}
           </ul>
         </section>
+        {narrative.resources.length > 0 ? (
+          <section className={styles.card}>
+            <h2>Learn more</h2>
+            <ul className={styles.links}>
+              {narrative.resources.map((resource) => (
+                <li key={resource.url}>
+                  <a href={resource.url} target="_blank" rel="noreferrer">
+                    {resource.title}
+                  </a>
+                  <span>{resource.note}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
       </aside>
     </div>
   );

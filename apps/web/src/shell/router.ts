@@ -6,6 +6,8 @@ export type Mode = (typeof MODES)[number];
 
 export type Route =
   | { readonly page: "gallery" }
+  | { readonly page: "how" }
+  | { readonly page: "resources" }
   | { readonly page: "problem"; readonly id: ProblemId; readonly mode: Mode };
 
 /** Routes live in the hash so the app works from any static file server. */
@@ -16,11 +18,14 @@ export function parseRoute(hash: string): Route {
     const known = (MODES as readonly string[]).includes(mode ?? "") ? (mode as Mode) : "explain";
     return { page: "problem", id, mode: known };
   }
+  if (kind === "how") return { page: "how" };
+  if (kind === "resources") return { page: "resources" };
   return { page: "gallery" };
 }
 
 export function hrefFor(route: Route): string {
-  return route.page === "gallery" ? "#/" : `#/p/${route.id}/${route.mode}`;
+  if (route.page === "problem") return `#/p/${route.id}/${route.mode}`;
+  return route.page === "gallery" ? "#/" : `#/${route.page}`;
 }
 
 const subscribe = (onChange: () => void) => {

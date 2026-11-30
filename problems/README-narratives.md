@@ -16,6 +16,8 @@ The web app parses it, so the structure below is a contract.
 - `## break-it` - the challenge text for the Break it mode.
 - `## honesty` - the line shown after Break it, saying examples are not a proof.
 - `## handoff` - the line that introduces the Lean proof.
+- `## resources` (optional) - further reading, one bullet per link in the form `- [Title](https://...): one sentence on what it is`.
+  Only link pages that have been checked to load; prefer primary sources.
 
 ## Writing rules
 

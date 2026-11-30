@@ -191,6 +191,10 @@ a.step:hover {
   flex: none;
 }
 
+.topCategory {
+  margin-right: var(--space-2);
+}
+
 .proved {
   display: flex;
   align-items: center;
@@ -265,10 +269,15 @@ a.step:hover {
     margin-bottom: 0;
   }
 
-  .sidebar > .item,
+  /* With a problem open the row holds its steps; otherwise it holds the top-level pages. */
+  .sidebar:has(.steps) > .item,
   .group h2,
   .group > ul > li > .item {
     display: none;
+  }
+
+  .sidebar > .item {
+    white-space: nowrap;
   }
 
   .group {
@@ -292,7 +301,8 @@ a.step:hover {
   }
 
   .back,
-  .proved {
+  .proved,
+  .topCategory {
     display: none;
   }
 

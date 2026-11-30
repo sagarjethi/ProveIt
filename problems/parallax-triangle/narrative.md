@@ -74,3 +74,8 @@ Lean checks all of them at once.
 
 Tearing the corners is a picture, not a proof.
 The Lean proof writes each side as an arrow, and shows that the angle between two arrows splits into the two angles each makes with their sum.
+
+## resources
+
+- [Stellar parallax](https://en.wikipedia.org/wiki/Stellar_parallax): how the method works and how small the angles are.
+- [Sum of angles of a triangle](https://en.wikipedia.org/wiki/Sum_of_angles_of_a_triangle): the flat case, and what changes on curved surfaces.

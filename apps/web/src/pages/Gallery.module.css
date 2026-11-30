@@ -1,8 +1,8 @@
 .page {
   display: grid;
-  gap: var(--space-8);
+  gap: var(--space-7);
   max-width: 78rem;
-  padding: var(--space-7) var(--space-6) var(--space-8);
+  padding: var(--space-6) var(--space-6) var(--space-8);
   font-family: var(--font-text);
 }
 

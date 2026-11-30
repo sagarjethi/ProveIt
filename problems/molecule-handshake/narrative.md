@@ -75,3 +75,8 @@ Lean checks all of them at once.
 
 Watch what happens each time you add a bond: the number of odd atoms changes by 2 or does not change at all.
 The Lean proof makes that precise by counting bond ends in two different ways.
+
+## resources
+
+- [Handshaking lemma](https://en.wikipedia.org/wiki/Handshaking_lemma): the theorem, its history and where else it shows up.
+- [Valence](https://en.wikipedia.org/wiki/Valence_(chemistry)): how many bonds real atoms form.
