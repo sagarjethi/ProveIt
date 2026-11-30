@@ -1,0 +1,16 @@
+.poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 45%, #222c52 0%, transparent 70%),
+    var(--ground);
+}
+
+.text {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  fill: var(--chalk);
+}

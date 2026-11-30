@@ -2,6 +2,9 @@ import { useMemo, useRef, useState } from "react";
 import {
   ActionButton,
   BreakItHud,
+  GameHud,
+  useRounds,
+  type Rounds,
   CameraRig,
   Choice,
   FreeCamera,
@@ -256,5 +259,80 @@ function BreakIt({ challenge, honesty }: BreakItProps) {
   );
 }
 
-const visual: VisualModule = { Explain: ExplainScene, Explore, BreakIt };
+/** Each round: reach a target number of odd atoms, or spot that the target can never be reached. */
+const GAME_ROUNDS = [
+  { seed: 201, delta: 2 },
+  { seed: 202, delta: 1 },
+  { seed: 203, delta: -2 },
+  { seed: 204, delta: 3 },
+  { seed: 205, delta: 4 },
+] as const;
+
+function GameRound({ rounds, seed, delta }: { rounds: Rounds; seed: number; delta: number }) {
+  const start = useMemo(() => centred(randomMolecule(seed, 6)), [seed]);
+  const startOdd = oddAtoms(start).length;
+  const target = startOdd + delta < 0 ? startOdd + 2 : startOdd + delta;
+  const reachable = target % 2 === 0;
+  const fewest = Math.abs(target - startOdd) / 2;
+  const [moves, setMoves] = useState(0);
+  const builder = useBuilder(start, (_before, after) => {
+    if (rounds.lastAward !== undefined) return;
+    const used = moves + 1;
+    setMoves(used);
+    if (oddAtoms(after).length === target) rounds.award(100 - 25 * Math.max(0, used - fewest));
+  });
+  const odd = oddAtoms(builder.molecule).length;
+  const done = rounds.lastAward !== undefined;
+
+  return (
+    <Sandbox
+      stage={
+        <Stage label={`A molecule with ${odd} odd atoms; the target is ${target}.`} camera={{ position: [0, 2, 7] }} overlay={<GameHud rounds={rounds} />}>
+          <Redraw deps={[builder.molecule, builder.selected]} />
+          <FreeCamera minDistance={3} maxDistance={20} maxPolarAngle={Math.PI} />
+          <MoleculeView molecule={builder.molecule} count={1} selected={builder.selected} onAtomClick={done ? () => {} : builder.clickAtom} />
+        </Stage>
+      }
+    >
+      <p className={styles.hint}>
+        Change bonds until exactly <strong>{target}</strong> atoms have an odd number of bond ends, in as few changes as you can.
+        If you think it can never happen, say so.
+      </p>
+      <Readout label="Odd atoms now" value={`${odd} → target ${target}`} tone="invariant" />
+      <Readout label="Changes used" value={String(moves)} />
+      {!done ? (
+        <>
+          <BuilderControls builder={builder} />
+          <ActionButton onClick={() => rounds.award(reachable ? 0 : 100)}>It is impossible</ActionButton>
+        </>
+      ) : (
+        <>
+          <p className={styles.jump}>
+            {reachable
+              ? `Target ${target} is even, so it can be reached; the fewest changes is ${fewest}, because each change moves the odd count by 0 or 2.`
+              : `Target ${target} is odd, and the number of odd atoms is always even: every bond has two ends. No molecule can do it.`}
+          </p>
+          {rounds.finished ? (
+            <ActionButton variant="primary" onClick={rounds.restart}>
+              Play again
+            </ActionButton>
+          ) : (
+            <ActionButton variant="primary" onClick={rounds.next}>
+              {rounds.round === rounds.total ? "See final score" : "Next round"}
+            </ActionButton>
+          )}
+        </>
+      )}
+    </Sandbox>
+  );
+}
+
+function Game() {
+  const rounds = useRounds("molecule-handshake", GAME_ROUNDS.length);
+  const setup = GAME_ROUNDS[rounds.round - 1] ?? GAME_ROUNDS[0];
+  // A new round remounts the board, so each round starts from its own molecule.
+  return <GameRound key={rounds.round} rounds={rounds} seed={setup.seed} delta={setup.delta} />;
+}
+
+const visual: VisualModule = { Explain: ExplainScene, Explore, BreakIt, Game };
 export default visual;

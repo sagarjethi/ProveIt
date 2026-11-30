@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from "react";
 import { isProblemId, type ProblemId } from "../problems/catalog";
 
-export const MODES = ["explain", "explore", "break-it", "solve"] as const;
+export const MODES = ["explain", "explore", "break-it", "play", "solve"] as const;
 export type Mode = (typeof MODES)[number];
 
 export type Route =

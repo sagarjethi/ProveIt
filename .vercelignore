@@ -1,0 +1,10 @@
+# Only the web app, its workspace packages and the problem packs are needed to build.
+node_modules
+**/node_modules
+lean
+runs
+.claude
+**/dist
+coverage
+.env
+.env.*

@@ -1,4 +1,4 @@
-import { Line } from "@react-three/drei";
+import { Line, RoundedBox } from "@react-three/drei";
 import {
   beatProgress,
   CameraRig,
@@ -86,10 +86,9 @@ export function Explain({ player, reducedMotion }: ExplainProps) {
       // Late gnomons drop in from just in front of the square.
       const z = early ? Math.sin(Math.PI * toSquare) * 0.6 : (1 - appear) * 2;
       blocks.push(
-        <mesh key={`${k}-${m}`} position={[x, y, z]} scale={appear * U * 0.9}>
-          <boxGeometry args={[1, 1, 1]} />
-          <meshStandardMaterial color={gnomonColor(k)} roughness={0.55} />
-        </mesh>,
+        <RoundedBox key={`${k}-${m}`} args={[1, 1, 1]} radius={0.12} smoothness={3} position={[x, y, z]} scale={appear * U * 0.92}>
+          <meshStandardMaterial color={gnomonColor(k)} roughness={0.4} metalness={0.05} />
+        </RoundedBox>,
       );
     }
   }

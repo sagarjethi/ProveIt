@@ -10,7 +10,7 @@
   grid-row: 1 / -1;
   display: flex;
   flex-direction: column;
-  gap: var(--space-5);
+  gap: var(--space-1);
   padding: var(--space-3);
   border-right: 1px solid var(--line);
   background: var(--surface);
@@ -22,6 +22,7 @@
   align-items: center;
   gap: var(--space-2);
   height: 2rem;
+  margin-bottom: var(--space-4);
   padding: 0 var(--space-2);
   font-size: var(--step-0);
   font-weight: 700;
@@ -35,6 +36,10 @@
   color: var(--orange);
 }
 
+.group {
+  margin-top: var(--space-4);
+}
+
 .group h2 {
   padding: 0 var(--space-2) var(--space-2);
   font-size: 0.75rem;
@@ -44,7 +49,7 @@
 }
 
 .group ul,
-.group ol {
+.steps {
   display: grid;
   gap: 2px;
   list-style: none;
@@ -52,7 +57,8 @@
   padding: 0;
 }
 
-.item {
+.item,
+.step {
   display: flex;
   align-items: center;
   gap: var(--space-2);
@@ -65,19 +71,29 @@
   text-decoration: none;
 }
 
-a.item:hover {
+a.item:hover,
+a.step:hover {
   background: var(--surface-raised);
   color: var(--chalk);
 }
 
 .item[aria-current] {
-  background: var(--surface-raised);
   color: var(--chalk);
   font-weight: 600;
 }
 
+.item[aria-current="page"] {
+  background: var(--surface-raised);
+}
+
 .item[data-disabled="true"] {
-  opacity: 0.6;
+  opacity: 0.55;
+}
+
+.icon {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
 }
 
 .itemText {
@@ -85,26 +101,28 @@ a.item:hover {
   min-width: 0;
 }
 
-/* Filled dot: ready to open. Hollow dot: not built yet. Shape carries the meaning, not colour alone. */
-.dot {
+.count {
   flex: none;
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 50%;
-  border: 1.5px solid var(--muted);
-}
-
-.dot[data-ready="true"] {
-  border-color: var(--bluish-green);
-  background: var(--bluish-green);
-}
-
-.soon {
   font-size: 0.6875rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
   color: var(--muted);
 }
 
-.stepNumber {
+/* The open problem's steps hang from a rail under its title. */
+.steps {
+  margin: 2px 0 var(--space-2) var(--space-3);
+  padding-left: var(--space-2);
+  border-left: 1px solid var(--line-strong);
+}
+
+.step[aria-current="step"] {
+  background: var(--surface-raised);
+  color: var(--chalk);
+  font-weight: 600;
+}
+
+.stepMark {
   flex: none;
   display: grid;
   place-items: center;
@@ -116,7 +134,17 @@ a.item:hover {
   font-variant-numeric: tabular-nums;
 }
 
-.item[aria-current="step"] .stepNumber {
+.stepMark svg {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+.stepMark[data-visited="true"] {
+  box-shadow: inset 0 0 0 1px var(--bluish-green);
+  color: var(--bluish-green);
+}
+
+.step[aria-current="step"] .stepMark {
   background: var(--here);
   box-shadow: none;
   color: var(--ground);
@@ -133,10 +161,22 @@ a.item:hover {
 }
 
 .heading {
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-4);
+  display: grid;
   min-width: 0;
+}
+
+.crumb {
+  display: flex;
+  gap: var(--space-2);
+  font-size: 0.75rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.crumb a {
+  text-underline-offset: 0.2em;
 }
 
 .heading h1 {
@@ -144,39 +184,56 @@ a.item:hover {
   white-space: nowrap;
 }
 
-.heading p {
-  font-size: 0.875rem;
-  color: var(--muted);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.chips {
+.actions {
   display: flex;
+  align-items: center;
   gap: var(--space-2);
-  list-style: none;
-  margin: 0;
-  padding: 0;
   flex: none;
 }
 
-.chips li {
+.proved {
   display: flex;
   align-items: center;
   gap: var(--space-1);
-  height: 1.75rem;
-  padding: 0 var(--space-3);
-  border-radius: 999px;
-  box-shadow: inset 0 0 0 1px var(--line);
+  margin-right: var(--space-2);
   font-size: 0.75rem;
-  color: var(--muted);
+  color: var(--bluish-green);
+}
+
+.proved svg {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+.back,
+.next {
+  display: inline-flex;
+  align-items: center;
+  height: 2.25rem;
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-control);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
   white-space: nowrap;
 }
 
-.chips svg {
-  width: 0.875rem;
-  height: 0.875rem;
+.back {
+  color: var(--muted);
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+}
+
+.back:hover {
+  color: var(--chalk);
+}
+
+.next {
+  background: var(--chalk);
+  color: var(--ground);
+}
+
+.next:hover {
+  background: #fff;
 }
 
 .main {
@@ -193,52 +250,50 @@ a.item:hover {
     min-height: 100dvh;
   }
 
+  /* Small screens: the sidebar becomes one scrolling row holding the brand and the open problem's steps. */
   .sidebar {
     grid-row: auto;
     flex-direction: row;
     align-items: center;
-    gap: var(--space-4);
+    gap: var(--space-2);
     border-right: 0;
     border-bottom: 1px solid var(--line);
     overflow-x: auto;
   }
 
-  .group {
-    display: flex;
-    align-items: center;
+  .brand {
+    margin-bottom: 0;
   }
 
-  .group h2 {
+  .sidebar > .item,
+  .group h2,
+  .group > ul > li > .item {
     display: none;
   }
 
-  .group ul,
-  .group ol {
-    display: flex;
+  .group {
+    margin-top: 0;
   }
 
-  .item {
+  .steps {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .step {
     white-space: nowrap;
   }
 
-  /* On small screens the problem list lives on the home view; the bar keeps the steps. */
-  .group:has(ul):not(:last-child) {
-    display: none;
-  }
-
   .topbar {
-    flex-wrap: wrap;
     padding: var(--space-3) var(--space-4);
-    gap: var(--space-2);
+    gap: var(--space-3);
   }
 
-  .heading {
-    flex-direction: column;
-    gap: 0;
-  }
-
-  .heading p {
-    white-space: normal;
+  .back,
+  .proved {
+    display: none;
   }
 
   .main {

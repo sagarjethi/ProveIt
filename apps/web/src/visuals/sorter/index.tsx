@@ -2,6 +2,9 @@ import { useMemo, useState } from "react";
 import {
   ActionButton,
   BreakItHud,
+  GameHud,
+  closenessScore,
+  useRounds,
   CameraRig,
   Choice,
   FreeCamera,
@@ -131,6 +134,8 @@ function ExplainScene({ player, reducedMotion }: ExplainProps) {
             color = "vermilion";
           }
         }
+        // Before a cube arrives, a faint dot marks its place, so the first frame previews the 4 x 4 x 4 cube.
+        if (appear < 0.22) return { position, color: "slate" as PaletteName, scale: 0.22 };
         return { position, color, scale: appear };
       }),
     [p.words, p.fill, p.alien, p.why],
@@ -310,5 +315,86 @@ function BreakIt({ challenge, honesty }: BreakItProps) {
   );
 }
 
-const visual: VisualModule = { Explain: ExplainScene, Explore, BreakIt };
+/** Each round: how low can the fullest box possibly be? The answer is always the ceiling of items / boxes. */
+const ROUNDS = [
+  { items: 64, boxes: 21, story: "64 codons, 21 meanings" },
+  { items: 50, boxes: 7, story: "50 lab samples, 7 freezers" },
+  { items: 23, boxes: 6, story: "23 mice, 6 cages" },
+  { items: 100, boxes: 30, story: "100 photons, 30 detectors" },
+  { items: 81, boxes: 9, story: "81 seeds, 9 pots" },
+] as const;
+
+function Game() {
+  const rounds = useRounds("codon-pigeonhole", ROUNDS.length);
+  const setup = ROUNDS[rounds.round - 1] ?? ROUNDS[0];
+  const answer = guaranteedMax(setup.items, setup.boxes);
+  const [guess, setGuess] = useState(1);
+  const revealed = rounds.lastAward !== undefined;
+
+  const assignment = useMemo(() => evenAssignment(setup.items, setup.boxes), [setup]);
+  const lv = useMemo(() => levels(assignment), [assignment]);
+  const cubes = useMemo<Item[]>(
+    () =>
+      revealed
+        ? assignment.map((box, i) => ({
+            position: slotPosition(box, lv[i] ?? 0, setup.boxes),
+            color: (lv[i] ?? 0) + 1 === answer ? "vermilion" : "skyBlue",
+            scale: 1,
+          }))
+        : [],
+    [revealed, assignment, lv, setup.boxes, answer],
+  );
+
+  const submit = () => rounds.award(closenessScore(guess, answer, 3));
+  const next = () => {
+    rounds.next();
+    setGuess(1);
+  };
+
+  return (
+    <Sandbox
+      stage={
+        <Stage
+          label={revealed ? `Dealt as evenly as possible, the fullest box holds ${answer}.` : `${setup.items} items and ${setup.boxes} empty boxes.`}
+          camera={{ position: [0, 10, 11] }}
+          overlay={<GameHud rounds={rounds} />}
+        >
+          <Redraw deps={[cubes, setup]} />
+          <FreeCamera target={[0, 0.8, 0]} />
+          <Items items={cubes} />
+          <Bins boxes={setup.boxes} {...(revealed && answer > 1 ? { lid: answer - 1 } : {})} />
+        </Stage>
+      }
+    >
+      <p className={styles.challenge}>
+        <strong>{setup.story}.</strong> Deal them out however you like. What is the smallest the fullest box can be?
+      </p>
+      <Slider label="Your answer" value={guess} min={1} max={Math.min(setup.items, 20)} onChange={setGuess} />
+      {!revealed ? (
+        <ActionButton variant="primary" onClick={submit}>
+          Lock in {guess}
+        </ActionButton>
+      ) : (
+        <>
+          <Readout label="Smallest possible fullest box" value={`⌈${setup.items} ÷ ${setup.boxes}⌉ = ${answer}`} tone="invariant" />
+          <p className={styles.why}>
+            {setup.boxes} boxes of {answer - 1} hold only {setup.boxes * (answer - 1)}, fewer than {setup.items}, so some box must
+            reach {answer}. Dealing evenly shows {answer} is enough.
+          </p>
+          {rounds.finished ? (
+            <ActionButton variant="primary" onClick={rounds.restart}>
+              Play again
+            </ActionButton>
+          ) : (
+            <ActionButton variant="primary" onClick={next}>
+              {rounds.round === rounds.total ? "See final score" : "Next round"}
+            </ActionButton>
+          )}
+        </>
+      )}
+    </Sandbox>
+  );
+}
+
+const visual: VisualModule = { Explain: ExplainScene, Explore, BreakIt, Game };
 export default visual;

@@ -1,4 +1,5 @@
 import { Billboard, Text } from "@react-three/drei";
+import { useThree } from "@react-three/fiber";
 import fontUrl from "@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-500-normal.woff?url";
 import { PALETTE, type PaletteName } from "./palette";
 import type { Vec3 } from "./camera";
@@ -34,6 +35,9 @@ export function Label({
   anchorX = "center",
   anchorY = "middle",
 }: LabelProps) {
+  // Glyphs are built asynchronously. With on-demand rendering nothing would draw them
+  // once they are ready, so ask for a frame when the text has synced.
+  const invalidate = useThree((s) => s.invalidate);
   if (opacity <= 0) return null;
   const text = (
     <Text
@@ -47,6 +51,7 @@ export function Label({
       outlineWidth={size * 0.06}
       outlineColor={PALETTE.ground}
       outlineOpacity={opacity * 0.9}
+      onSync={() => invalidate()}
     >
       {String(children)}
     </Text>

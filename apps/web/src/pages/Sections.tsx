@@ -40,6 +40,12 @@ export default function Sections({
         <visual.Explore />
       ) : mode === "break-it" ? (
         <visual.BreakIt challenge={problem.narrative.breakIt} honesty={problem.narrative.honesty} />
+      ) : mode === "play" ? (
+        visual.Game ? (
+          <visual.Game />
+        ) : (
+          <p>There is no game for this problem yet.</p>
+        )
       ) : (
         <ExplainSection problem={problem} mode={mode} visual={visual} inspector={inspector} />
       )}
@@ -54,10 +60,13 @@ function ExplainSection({ problem, visual, inspector }: SectionProps) {
   );
   const player = usePlayer(beats);
   const reducedMotion = useReducedMotion();
+  // A link to a moment opens paused on that moment. Otherwise the explanation starts
+  // playing on arrival, unless the viewer asked for reduced motion.
   useEffect(() => {
     const start = startTimeFromHash(window.location.hash);
     if (start !== undefined) player.getState().seek(start);
-  }, [player]);
+    else if (!reducedMotion) player.getState().play();
+  }, [player, reducedMotion]);
   const beatId = usePlayerValue(player, (s) => beatAt(s.timeline, s.time).beat.id);
   const index = Math.max(0, problem.narrative.beats.findIndex((b) => b.id === beatId));
   const beat = problem.narrative.beats[index];

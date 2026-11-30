@@ -1,10 +1,9 @@
 import { lazy, Suspense, useEffect, useState, type ComponentType } from "react";
 import type { Problem } from "../problems/catalog";
 import { hasVisual } from "../problems/visuals";
-import { hrefFor, MODES, type Mode } from "../shell/router";
-import { MODE_NAMES } from "../shell/AppShell";
+import type { Mode } from "../shell/router";
 import { Claim } from "./Claim";
-import { recordVisit } from "./Gallery";
+import { recordVisit } from "../problems/progress";
 import type { VisualModule } from "../visuals/kit/types";
 import styles from "./ProblemPage.module.css";
 
@@ -29,7 +28,6 @@ export function ProblemPage({ problem, mode }: { readonly problem: Problem; read
   const { narrative, pack } = problem;
   // Progress on the home view is per viewer: note each step as it is opened.
   useEffect(() => recordVisit(problem.id, mode), [problem.id, mode]);
-  const next = MODES[MODES.indexOf(mode) + 1];
 
   if (mode === "solve" && LazySolve) {
     return (
@@ -61,7 +59,13 @@ export function ProblemPage({ problem, mode }: { readonly problem: Problem; read
             <p className={styles.pending}>The live agent view connects here once the solving engine is running.</p>
           </section>
         ) : hasVisual(problem.id) ? (
-          <Suspense fallback={<p className={styles.pending}>Loading the scene.</p>}>
+          <Suspense
+            fallback={
+              <div className={styles.skeleton} role="status">
+                <span className="visually-hidden">Loading the scene.</span>
+              </div>
+            }
+          >
             <LazySections problem={problem} mode={mode} inspector={inspector} />
           </Suspense>
         ) : (
@@ -83,14 +87,6 @@ export function ProblemPage({ problem, mode }: { readonly problem: Problem; read
             ))}
           </ul>
         </section>
-        {next ? (
-          <a className={styles.next} href={hrefFor({ page: "problem", id: problem.id, mode: next })}>
-            Next: {MODE_NAMES[next]}
-            <svg viewBox="0 0 16 16" aria-hidden="true">
-              <path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </a>
-        ) : null}
       </aside>
     </div>
   );

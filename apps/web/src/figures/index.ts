@@ -7,4 +7,5 @@ import type { ProblemId } from "@mathsui/core";
  */
 export const FIGURES: Partial<Record<ProblemId, () => Promise<{ default: ComponentType }>>> = {
   "galileo-odd-sum": () => import("./galileo-odd-sum/figure"),
+  "projectile-energy": () => import("./projectile-energy/figure"),
 };

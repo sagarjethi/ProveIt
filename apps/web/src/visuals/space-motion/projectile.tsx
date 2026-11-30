@@ -43,6 +43,7 @@ import {
   type FlightSample,
   type Launch,
 } from "./projectile-model";
+import { ProjectileGame } from "./projectile-game";
 
 type Point = [number, number, number];
 
@@ -508,6 +509,6 @@ function BreakIt({ challenge, honesty }: BreakItProps) {
   return <ProjectileSandbox breakIt={{ challenge, honesty }} />;
 }
 
-const projectile: VisualModule = { Explain, Explore, BreakIt };
+const projectile: VisualModule = { Explain, Explore, BreakIt, Game: ProjectileGame };
 
 export default projectile;

@@ -1,0 +1,111 @@
+/* Scoped styles for the launcher bench. `.pe-card` is on the shared FigureCard, `.pe` is the live root inside it. */
+.mxf.pe-card {
+  /* Height energy is sky blue; motion energy is the card's own accent. The legend's blue mark follows. */
+  --pe-height: #56b4e9;
+  --pe-motion: var(--mxf-accent);
+  --anatomy-blue: var(--pe-height);
+}
+
+.pe {
+  /* The ball is the one lit part: a chalk-white sphere with its own four tones. */
+  --pe-ball-0: #565a6c;
+  --pe-ball-1: #85868d;
+  --pe-ball-2: #b9b6ae;
+  --pe-ball-3: #ede8db;
+  border-radius: 10px;
+  cursor: ew-resize;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.pe:focus-visible {
+  outline: 1px solid var(--anatomy-muted);
+  outline-offset: 6px;
+}
+
+.pe .iso-svg {
+  overflow: visible;
+}
+
+.pe-ball {
+  --anatomy-shade-0: var(--pe-ball-0);
+  --anatomy-shade-1: var(--pe-ball-1);
+  --anatomy-shade-2: var(--pe-ball-2);
+  --anatomy-shade-3: var(--pe-ball-3);
+}
+
+.pe-ball > .iso-edge {
+  stroke: var(--anatomy-lit);
+}
+
+.pe-shadow {
+  filter: blur(2.5px);
+  opacity: 0.7;
+  transform: none;
+}
+
+/* One mark per flash of the lamp: wide apart where the ball is fast, crowded where it is slow. */
+.pe-flash {
+  fill: var(--anatomy-dot);
+  opacity: 0.2;
+  transition: opacity 160ms var(--anatomy-ease);
+}
+
+.pe-flash[data-on] {
+  opacity: 0.9;
+}
+
+/* The sand tray: a dark well with the sand a little way down inside it. */
+.pe-well {
+  fill: var(--anatomy-shade-0);
+  stroke: none;
+}
+
+.pe-sand {
+  fill: var(--anatomy-shade-3);
+  stroke: var(--anatomy-faint);
+  stroke-width: var(--anatomy-weight);
+  stroke-linejoin: round;
+}
+
+/* The gauge: an empty glass column is a dark hollow. */
+.pe-glass {
+  --anatomy-shade-0: #0c1122;
+  --anatomy-shade-1: #0e1427;
+  --anatomy-shade-2: #10172c;
+  --anatomy-shade-3: #121a31;
+}
+
+.pe-motion {
+  fill: var(--pe-motion);
+  stroke: none;
+}
+
+.pe-height {
+  fill: var(--pe-height);
+  fill-opacity: 0.4;
+  stroke: none;
+}
+
+.pe-rules {
+  stroke: var(--pe-height);
+  stroke-width: 0.9px;
+}
+
+/* The top of the motion band, seen from above through the glass. */
+.pe-surface {
+  fill: color-mix(in srgb, var(--pe-motion) 72%, #fff);
+  stroke: none;
+}
+
+.pe-shine {
+  opacity: 0.45;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pe-flash {
+    transition: none;
+  }
+}

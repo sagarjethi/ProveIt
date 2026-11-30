@@ -80,7 +80,10 @@ export function MoleculeView({
   return (
     <group position={[...offset]} scale={size}>
       {molecule.atoms.map((atom, i) => {
-        const k = Math.max(0, Math.min(1, atomGrow * (n + 2) - i));
+        const grown = Math.max(0, Math.min(1, atomGrow * (n + 2) - i));
+        // Atoms still to come show as faint ghosts, so the first frame previews the molecule.
+        const ghost = grown < 0.3;
+        const k = ghost ? 0.3 : grown;
         const odd = (ends.get(atom.id) ?? 0) % 2 === 1;
         const r = ELEMENT_RADIUS[atom.element];
         return (
@@ -91,7 +94,7 @@ export function MoleculeView({
             >
               <sphereGeometry args={[r, 24, 16]} />
               <meshStandardMaterial
-                color={PALETTE[ELEMENT_COLOR[atom.element]]}
+                color={ghost ? PALETTE.slate : PALETTE[ELEMENT_COLOR[atom.element]]}
                 emissive={selected === atom.id ? PALETTE.skyBlue : "#000000"}
                 emissiveIntensity={selected === atom.id ? 0.6 : 0}
                 roughness={0.45}

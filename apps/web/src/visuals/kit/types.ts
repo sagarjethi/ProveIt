@@ -32,4 +32,10 @@ export interface VisualModule {
   readonly Explain: ComponentType<ExplainProps>;
   readonly Explore: ComponentType;
   readonly BreakIt: ComponentType<BreakItProps>;
+  /**
+   * Optional game: a whole section like `Explore`, scored with `useRounds` and `GameHud`.
+   * A good game makes the viewer use the invariant to win, for example by predicting
+   * the next state before it is shown.
+   */
+  readonly Game?: ComponentType;
 }

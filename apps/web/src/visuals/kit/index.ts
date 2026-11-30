@@ -13,3 +13,5 @@ export * from "./Label";
 export * from "./Scrubber";
 export * from "./BreakItHud";
 export * from "./controls";
+export * from "./game";
+export * from "./narration";
