@@ -40,3 +40,20 @@ export const PROBLEMS: readonly Problem[] = [
   fromPack(parallax, "Astronomy", "sky"),
   fromPack(projectile, "Physics", "vermilion"),
 ];
+
+const PALETTE_TONE: Record<string, Problem["tone"]> = {
+  orange: "orange",
+  skyBlue: "sky",
+  bluishGreen: "green",
+  reddishPurple: "purple",
+  vermilion: "vermilion",
+};
+
+/** Galileo's claim phrase by phrase, each with the Lean term it became, from the pack's term links. */
+export const GALILEO_LINKS = galileo.termLinks.map((link) => ({
+  phrase: link.phrase,
+  leanTerm: link.leanTerm,
+  tone: PALETTE_TONE[link.palette] ?? "orange",
+}));
+
+export const GALILEO_ASSUMPTIONS: readonly string[] = galileo.hypothesesPlain;

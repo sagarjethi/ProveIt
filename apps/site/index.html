@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-look="proveit" class="is-loading">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,6 +10,12 @@
     />
     <meta name="theme-color" content="#12172a" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      // Never leave the page hidden: motion removes this class, and this timer is the safety net.
+      setTimeout(function () {
+        document.documentElement.classList.remove("is-loading");
+      }, 3000);
+    </script>
   </head>
   <body>
     <div id="root"></div>
