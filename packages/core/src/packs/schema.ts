@@ -123,6 +123,22 @@ export const Level = z.union([
 export type Level = z.infer<typeof Level>;
 export type EngineId = Level["engine"];
 
+/** What kind of problem this is, on both sides: the mathematics and the science it rests on. */
+export const Category = z.strictObject({
+  math: z.strictObject({
+    /** Broad area, for example "Combinatorics". */
+    area: z.string().min(1),
+    /** The specific idea, for example "Pigeonhole principle". */
+    topic: z.string().min(1),
+  }),
+  science: z.strictObject({
+    /** Broad field, for example "Biology". */
+    field: z.enum(["Physics", "Biology", "Chemistry", "Astronomy", "Earth science", "Medicine", "Ecology"]),
+    topic: z.string().min(1),
+  }),
+});
+export type Category = z.infer<typeof Category>;
+
 /** Links a phrase of the plain claim to a Lean term and a visual element (Statement Studio). */
 export const TermLink = z.strictObject({
   phrase: z.string().min(1),
@@ -137,6 +153,7 @@ export const ProblemPack = z
     title: z.string().min(1),
     scienceHook: z.string().min(1),
     difficulty: z.number().int().min(1).max(5),
+    category: Category,
     // Fable lane fields
     claimPlain: z.string().min(1),
     hypothesesPlain: z.array(z.string().min(1)),

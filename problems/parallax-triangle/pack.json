@@ -3,6 +3,16 @@
   "title": "Measuring the distance to a star",
   "scienceHook": "Astronomers find a star's distance with an Earth-Sun-star triangle.",
   "difficulty": 5,
+  "category": {
+    "math": {
+      "area": "Geometry",
+      "topic": "Angle sum of a Euclidean triangle"
+    },
+    "science": {
+      "field": "Astronomy",
+      "topic": "Stellar parallax"
+    }
+  },
   "claimPlain": "For every flat triangle, the three angles add up to exactly 180 degrees, a straight angle.",
   "hypothesesPlain": [
     "The triangle is flat: it lives in ordinary Euclidean space, where the usual rules of distance hold. On a curved surface such as a globe, the claim is false.",

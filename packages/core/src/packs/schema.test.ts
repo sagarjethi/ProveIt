@@ -6,6 +6,7 @@ const base = {
   title: "t",
   scienceHook: "s",
   difficulty: 2,
+  category: { math: { area: "Combinatorics", topic: "Pigeonhole principle" }, science: { field: "Biology", topic: "Genetics" } },
   claimPlain: "Some meaning gets 4 codons.",
   hypothesesPlain: [],
   honestyLine: "h",

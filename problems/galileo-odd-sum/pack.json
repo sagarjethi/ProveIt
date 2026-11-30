@@ -3,6 +3,16 @@
   "title": "Galileo's falling ball",
   "scienceHook": "A dropped ball falls 1, 3, 5, 7, ... units in equal time steps.",
   "difficulty": 1,
+  "category": {
+    "math": {
+      "area": "Number theory",
+      "topic": "Induction: sums of odd numbers"
+    },
+    "science": {
+      "field": "Physics",
+      "topic": "Kinematics: free fall"
+    }
+  },
   "claimPlain": "For every whole number n, adding the first n odd numbers (1 + 3 + 5 + ...) gives exactly n times n.",
   "hypothesesPlain": [
     "n is any whole number: 0, 1, 2, 3 and so on, with no upper limit.",

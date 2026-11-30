@@ -11,6 +11,7 @@ const pack = {
   title: "Galileo",
   scienceHook: "h",
   difficulty: 1,
+  category: { math: { area: "Number theory", topic: "Induction" }, science: { field: "Physics", topic: "Free fall" } },
   claimPlain: "c",
   hypothesesPlain: [],
   honestyLine: "h",

@@ -3,6 +3,16 @@
   "title": "The energy that never changes",
   "scienceHook": "Motion energy and height energy trade places in flight.",
   "difficulty": 2,
+  "category": {
+    "math": {
+      "area": "Calculus",
+      "topic": "Derivatives and conserved quantities"
+    },
+    "science": {
+      "field": "Physics",
+      "topic": "Mechanics: energy conservation"
+    }
+  },
   "claimPlain": "For every launch speed, angle and mass, and at every moment of the flight, motion energy plus height energy stays exactly the same, as long as gravity is the only force.",
   "hypothesesPlain": [
     "Gravity is the only force: no air resistance, no wind, no spin effects. Turn on air drag and the total sinks.",

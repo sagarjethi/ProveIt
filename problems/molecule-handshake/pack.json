@@ -3,6 +3,16 @@
   "title": "Every bond has two ends",
   "scienceHook": "Every chemical bond has two ends.",
   "difficulty": 3,
+  "category": {
+    "math": {
+      "area": "Graph theory",
+      "topic": "Handshake lemma"
+    },
+    "science": {
+      "field": "Chemistry",
+      "topic": "Chemical bonding"
+    }
+  },
   "claimPlain": "In every molecule, the number of atoms with an odd bond count is even, where a double bond counts twice and a triple bond three times.",
   "hypothesesPlain": [
     "A molecule here is any finite set of atoms joined by any finite set of bonds; it does not have to obey real chemistry.",

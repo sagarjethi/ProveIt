@@ -3,6 +3,16 @@
   "title": "The crowded genetic code",
   "scienceHook": "64 three-letter codons spell only 20 amino acids plus stop.",
   "difficulty": 2,
+  "category": {
+    "math": {
+      "area": "Combinatorics",
+      "topic": "Pigeonhole principle"
+    },
+    "science": {
+      "field": "Biology",
+      "topic": "Genetics: the genetic code"
+    }
+  },
   "claimPlain": "However you assign 64 codons to 21 meanings, at least one meaning gets 4 or more codons.",
   "hypothesesPlain": [
     "Every codon gets exactly one meaning; no codon is left out and none has two meanings.",
