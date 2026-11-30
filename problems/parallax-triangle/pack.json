@@ -1,0 +1,101 @@
+{
+  "id": "parallax-triangle",
+  "title": "Measuring the distance to a star",
+  "scienceHook": "Astronomers find a star's distance with an Earth-Sun-star triangle.",
+  "difficulty": 5,
+  "claimPlain": "For every flat triangle, the three angles add up to exactly 180 degrees, a straight angle.",
+  "hypothesesPlain": [
+    "The triangle is flat: it lives in ordinary Euclidean space, where the usual rules of distance hold. On a curved surface such as a globe, the claim is false.",
+    "Any three points count as a triangle here, as long as at least two of them are different. Even three points on one line fit the claim, with angles 0, 0 and 180 degrees.",
+    "The triangle can sit in any number of dimensions; three points always lie in one flat plane.",
+    "Space between us and nearby stars is treated as flat. That is an extremely good approximation, and it is a statement about physics that Lean does not check."
+  ],
+  "honestyLine": "You tried some triangles. There are infinitely many, in every size and shape. Lean checks all of them at once.",
+  "termLinks": [
+    {
+      "phrase": "For every flat triangle",
+      "leanTerm": "(A B C : P)",
+      "visualId": "triangle",
+      "palette": "skyBlue"
+    },
+    {
+      "phrase": "the three angles",
+      "leanTerm": "∠ B A C + ∠ A C B + ∠ C B A",
+      "visualId": "wedges",
+      "palette": "orange"
+    },
+    {
+      "phrase": "a straight angle",
+      "leanTerm": "Real.pi",
+      "visualId": "straight-line",
+      "palette": "bluishGreen"
+    }
+  ],
+  "level": {
+    "engine": "spaceMotion",
+    "mode": "triangle",
+    "explain": {
+      "beats": [
+        {
+          "label": "sky",
+          "caption": "Earth circles the Sun, and one nearby star sits in front of the far background.",
+          "durationSec": 12
+        },
+        {
+          "label": "shift",
+          "caption": "Ride along on Earth, and the nearby star slides against the backdrop.",
+          "durationSec": 12
+        },
+        {
+          "label": "triangle",
+          "caption": "Join the Sun, the Earth and the star: a triangle with three angles.",
+          "durationSec": 14
+        },
+        {
+          "label": "tear",
+          "caption": "Tear off the three corners and lay them side by side: they make a straight line.",
+          "durationSec": 16
+        },
+        {
+          "label": "far",
+          "caption": "Push the star a hundred times farther, then ten thousand times.",
+          "durationSec": 16
+        }
+      ]
+    },
+    "play": {
+      "vertices": [
+        "earth",
+        "sun",
+        "star"
+      ],
+      "draggable": [
+        "star",
+        "earth"
+      ],
+      "decimals": 2
+    },
+    "breakIt": {
+      "goal": "angleSumNot180",
+      "extremes": [
+        "farStar",
+        "nearlyFlat"
+      ]
+    }
+  },
+  "lean": {
+    "theoremName": "MathsUI.ParallaxTriangle.triangle_angle_sum",
+    "statementFile": "Statement.lean",
+    "solutionFile": "Solution.lean",
+    "banned": [
+      "EuclideanGeometry.angle_add_angle_add_angle_eq_pi",
+      "InnerProductGeometry.angle_add_angle_sub_add_angle_sub_eq_pi",
+      "EuclideanGeometry.oangle_add_oangle_add_oangle_eq_pi",
+      "Orientation.oangle_add_cyc3_neg_left",
+      "EuclideanGeometry.exterior_angle_eq_angle_add_angle"
+    ],
+    "bannedHardMode": [
+      "InnerProductGeometry.angle_eq_angle_add_add_angle_add"
+    ]
+  }
+}

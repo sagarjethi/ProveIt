@@ -1,0 +1,11 @@
+{
+  "name": "@mathsui/source-local",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ProblemSource adapter reading problem packs from problems/.",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc -p tsconfig.json", "build": "tsc -p tsconfig.json" },
+  "dependencies": { "@mathsui/core": "workspace:*" },
+  "devDependencies": {  }
+}

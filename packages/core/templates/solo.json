@@ -1,0 +1,15 @@
+{
+  "id": "solo",
+  "name": "Solo loop",
+  "description": "One strong prover explores and submits; Lean's errors send it back until the proof is accepted.",
+  "entry": "prove",
+  "maxSteps": 8,
+  "nodes": [
+    { "id": "prove", "role": "prover", "model": "strong", "maxTurns": 16 },
+    { "id": "check", "role": "checker", "model": "fast" }
+  ],
+  "edges": [
+    { "from": "prove", "to": "check", "on": "any" },
+    { "from": "check", "to": "prove", "on": "failed" }
+  ]
+}

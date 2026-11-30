@@ -1,0 +1,207 @@
+.scrubber {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--space-4);
+  font-family: var(--font-display);
+}
+
+.transport {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.play,
+.step {
+  display: grid;
+  place-items: center;
+  border: 0;
+  padding: 0;
+  background: none;
+  border-radius: 50%;
+}
+
+.play {
+  width: 2.75rem;
+  height: 2.75rem;
+  background: var(--chalk);
+  color: var(--ground);
+}
+
+.play svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: currentColor;
+}
+
+.step {
+  width: 2.25rem;
+  height: 2.75rem;
+  color: var(--muted);
+}
+
+.step:hover {
+  color: var(--chalk);
+}
+
+.step svg {
+  width: 1.125rem;
+  height: 1.125rem;
+  fill: currentColor;
+}
+
+.ruler {
+  min-width: 0;
+  padding-top: 0.75rem;
+}
+
+.track {
+  position: relative;
+  height: 1.25rem;
+}
+
+.segments {
+  position: absolute;
+  inset: 0;
+  display: flex;
+}
+
+/* One segment per beat: a baseline, a tall tick where the beat starts, a short tick per second. */
+.segment {
+  flex-basis: 0;
+  min-width: 0;
+  border-left: 1.5px solid var(--line-strong);
+  border-bottom: 1.5px solid var(--line-strong);
+  background-image: repeating-linear-gradient(
+    to right,
+    transparent 0,
+    transparent calc(100% / var(--seconds) - 1px),
+    var(--line-strong) calc(100% / var(--seconds) - 1px),
+    var(--line-strong) calc(100% / var(--seconds))
+  );
+  background-size: 100% 0.375rem;
+  background-position: bottom;
+  background-repeat: no-repeat;
+}
+
+.segment:last-child {
+  border-right: 1.5px solid var(--line-strong);
+}
+
+.segment[data-state="past"],
+.segment[data-state="current"] {
+  border-left-color: var(--chalk);
+}
+
+.playhead {
+  position: absolute;
+  top: -0.375rem;
+  bottom: -1px;
+  left: calc(var(--progress) * 100%);
+  width: 2px;
+  margin-left: -1px;
+  background: var(--here);
+  border-radius: 1px;
+}
+
+.playhead::before {
+  content: "";
+  position: absolute;
+  top: -0.3125rem;
+  left: 50%;
+  width: 0.625rem;
+  height: 0.625rem;
+  margin-left: -0.3125rem;
+  background: var(--here);
+  border-radius: 50%;
+}
+
+/* The native slider sits on top, invisible, and owns pointer and keyboard input. */
+.range {
+  position: absolute;
+  inset: -0.75rem 0 -0.25rem;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+}
+
+.track:has(.range:focus-visible) {
+  outline: 2px solid var(--here);
+  outline-offset: 8px;
+  border-radius: 2px;
+}
+
+.beats {
+  display: flex;
+  margin-top: var(--space-1);
+}
+
+.beat {
+  flex-basis: 0;
+  min-width: 0;
+  padding: var(--space-1) var(--space-1) var(--space-1) var(--space-2);
+  border: 0;
+  background: none;
+  text-align: left;
+  font-size: var(--step--1);
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.beat:hover {
+  color: var(--chalk);
+}
+
+.beat[aria-current="step"] {
+  color: var(--chalk);
+  font-weight: 600;
+}
+
+.speed {
+  display: flex;
+  align-items: center;
+  height: 2.75rem;
+  gap: 2px;
+}
+
+.speedOption {
+  min-width: 2.25rem;
+  height: 2rem;
+  padding: 0 var(--space-2);
+  border: 0;
+  background: none;
+  border-radius: var(--radius-control);
+  font-size: var(--step--1);
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.speedOption:hover {
+  color: var(--chalk);
+}
+
+.speedOption[aria-pressed="true"] {
+  background: var(--surface-raised);
+  color: var(--chalk);
+}
+
+@media (max-width: 40rem) {
+  .scrubber {
+    grid-template-columns: auto minmax(0, 1fr);
+    row-gap: var(--space-3);
+  }
+
+  .ruler {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .speed {
+    justify-self: end;
+  }
+}

@@ -1,0 +1,127 @@
+/*
+ * The app's look for every crafted figure. The kit's tokens are remapped here, scoped to
+ * `.mxf` (set beside `.iso` by FigureCard), never on :root. Colours mirror theme/tokens.css:
+ * ground #12172a, surface #1a2139, line #323c5c, chalk #ede8db, muted #9ba4bf.
+ */
+.iso.mxf {
+  --anatomy-page: #12172a;
+  --anatomy-card: #1a2139;
+  --anatomy-paper: #1a2139;
+  --anatomy-text: #d6d2c8;
+  --anatomy-strong: #ede8db;
+  --anatomy-muted: #9ba4bf;
+
+  --anatomy-face: #232b47;
+  --anatomy-top: #263050;
+  --anatomy-shade-0: #131930;
+  --anatomy-shade-1: #171e36;
+  --anatomy-shade-2: #1c2440;
+  --anatomy-shade-3: #212a49;
+  --anatomy-lit-top: #34406a;
+  --anatomy-lit-shade: #2a3456;
+
+  --anatomy-hi: #c6c3bb;
+  --anatomy-mid: #7a85a8;
+  --anatomy-lo: #4c5880;
+  --anatomy-faint: #323c5c;
+  --anatomy-lit: #ede8db;
+  --anatomy-halo: #080b16;
+  --anatomy-halo-opacity: 0.85;
+  --anatomy-dot: #ede8db;
+
+  /* One colour with a meaning per figure. The kit's "red" tone and legend mark carry it. */
+  --mxf-accent: #e69f00;
+  --anatomy-red: var(--mxf-accent);
+
+  --mxf-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --mxf-text: "Newsreader Variable", Georgia, serif;
+  --anatomy-mono: var(--mxf-display);
+
+  container-type: inline-size;
+  color: var(--anatomy-text);
+}
+
+.mxf .iso-figure {
+  margin: 0;
+}
+
+.mxf .iso-plate {
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px var(--anatomy-faint);
+  padding: 50px 22px 46px;
+}
+
+.mxf .iso-plate-corners {
+  inset: 16px 18px;
+}
+
+.mxf .iso-plate-corner {
+  font-family: var(--mxf-display);
+  font-size: 12px;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+.mxf .iso-plate-corner[data-corner="fig"] {
+  color: var(--anatomy-muted);
+}
+
+.mxf .iso-plate-corner[data-corner="title"] {
+  color: var(--anatomy-strong);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  text-transform: none;
+}
+
+.mxf .iso-plate-corner[data-corner="hint"] {
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+.mxf .iso-plate-corner[data-corner="readout"] {
+  color: var(--anatomy-strong);
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+}
+
+.mxf .iso-legend {
+  gap: 10px;
+  margin-top: 14px;
+  padding: 0 2px;
+}
+
+.mxf .iso-keys {
+  font-family: var(--mxf-display);
+  font-size: 12.5px;
+  line-height: 1.35;
+}
+
+.mxf .iso-caption {
+  color: var(--anatomy-muted);
+  font-family: var(--mxf-text);
+  font-size: 15.5px;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+/* The kit narrows the card on small viewports; do the same when the card itself is narrow. */
+@container (max-width: 460px) {
+  .mxf .iso-plate {
+    padding: 46px 10px 44px;
+  }
+
+  .mxf .iso-plate-corners {
+    inset: 14px 14px;
+  }
+
+  .mxf .iso-plate-corner[data-corner="hint"] {
+    bottom: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .mxf .iso-plate-corner[data-corner="hint"] {
+    bottom: 0;
+  }
+}

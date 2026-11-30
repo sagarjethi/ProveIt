@@ -1,0 +1,54 @@
+.why,
+.challenge {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--ink-muted, #b9b4a6);
+}
+
+.binGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.binGrid button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 0;
+  font: inherit;
+  font-size: 0.75rem;
+  color: var(--ink, #ede8db);
+  background: var(--surface-2, #1b2238);
+  border: 1px solid var(--line, #2c3654);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.binGrid button span {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.binGrid button[data-over="true"] {
+  border-color: #d55e00;
+  color: #d55e00;
+}
+
+.binGrid button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.binGrid button:focus-visible {
+  outline: 2px solid #56b4e9;
+  outline-offset: 2px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

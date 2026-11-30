@@ -1,0 +1,103 @@
+{
+  "id": "molecule-handshake",
+  "title": "Every bond has two ends",
+  "scienceHook": "Every chemical bond has two ends.",
+  "difficulty": 3,
+  "claimPlain": "In every molecule, the number of atoms with an odd bond count is even, where a double bond counts twice and a triple bond three times.",
+  "hypothesesPlain": [
+    "A molecule here is any finite set of atoms joined by any finite set of bonds; it does not have to obey real chemistry.",
+    "Every bond joins two different atoms; no bond joins an atom to itself.",
+    "A double bond is counted as two bonds between the same pair of atoms, and a triple bond as three.",
+    "Zero counts as even, so a molecule with no odd atoms fits the claim."
+  ],
+  "honestyLine": "You built a handful of molecules. The claim is about every molecule that could ever be drawn, including ones too large to fit on any screen. Lean checks all of them at once.",
+  "termLinks": [
+    {
+      "phrase": "In every molecule",
+      "leanTerm": "(ends : E → V × V)",
+      "visualId": "molecule",
+      "palette": "skyBlue"
+    },
+    {
+      "phrase": "atoms with an odd bond count",
+      "leanTerm": "(Finset.univ.filter (fun e => (ends e).1 = v ∨ (ends e).2 = v)).card",
+      "visualId": "bond-counter",
+      "palette": "orange"
+    },
+    {
+      "phrase": "is even",
+      "leanTerm": "Even (...).card",
+      "visualId": "odd-counter",
+      "palette": "bluishGreen"
+    }
+  ],
+  "level": {
+    "engine": "graph",
+    "explain": {
+      "beats": [
+        {
+          "label": "build",
+          "caption": "Here is methanol: one carbon, one oxygen and four hydrogens.",
+          "durationSec": 10
+        },
+        {
+          "label": "count",
+          "caption": "Count the bond ends at each atom and mark the odd ones.",
+          "durationSec": 12
+        },
+        {
+          "label": "snip",
+          "caption": "Cut every bond in the middle: each bond leaves exactly two ends.",
+          "durationSec": 12
+        },
+        {
+          "label": "pair",
+          "caption": "The odd atoms can always be paired off, with none left over.",
+          "durationSec": 12
+        },
+        {
+          "label": "many",
+          "caption": "Twenty different molecules, and every one has an even number of odd atoms.",
+          "durationSec": 12
+        }
+      ]
+    },
+    "play": {
+      "palette": [
+        "H",
+        "C",
+        "N",
+        "O",
+        "Cl",
+        "X"
+      ],
+      "allowBondOrders": [
+        1,
+        2,
+        3
+      ],
+      "start": "methanol"
+    },
+    "breakIt": {
+      "goal": "exactlyOneOdd",
+      "randomMolecules": 20,
+      "showInvariant": "halfBondTally"
+    }
+  },
+  "lean": {
+    "theoremName": "MathsUI.MoleculeHandshake.multigraph_handshake",
+    "statementFile": "Statement.lean",
+    "solutionFile": "Solution.lean",
+    "banned": [
+      "SimpleGraph.even_card_odd_degree_vertices",
+      "SimpleGraph.odd_card_odd_degree_vertices_ne",
+      "Finset.odd_sum_iff_odd_card_odd",
+      "Finset.even_sum_iff_even_card_odd"
+    ],
+    "bannedHardMode": [
+      "SimpleGraph.sum_degrees_eq_twice_card_edges",
+      "SimpleGraph.dart_card_eq_sum_degrees",
+      "SimpleGraph.dart_card_eq_twice_card_edges"
+    ]
+  }
+}

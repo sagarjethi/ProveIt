@@ -1,0 +1,712 @@
+[
+ {
+  "type": "run_started",
+  "meta": {
+   "runId": "demo-galileo",
+   "problemId": "galileo-odd-sum",
+   "templateId": "team",
+   "models": {
+    "strong": "scripted-demo/claude-opus-5-5",
+    "fast": "scripted-demo/claude-sonnet-5-5"
+   },
+   "budgetUsd": 3,
+   "startedAt": "2026-11-30T17:00:00.000Z"
+  },
+  "runId": "demo-galileo",
+  "seq": 0,
+  "at": "2026-11-30T17:00:00.600Z"
+ },
+ {
+  "type": "node_started",
+  "nodeId": "scout",
+  "role": "scout",
+  "agentId": "scout",
+  "model": "scripted-demo/claude-sonnet-5-5",
+  "runId": "demo-galileo",
+  "seq": 1,
+  "at": "2026-11-30T17:00:01.200Z"
+ },
+ {
+  "type": "usage",
+  "agentId": "scout",
+  "model": "scripted-demo/claude-sonnet-5-5",
+  "usage": {
+   "inputTokens": 3100,
+   "outputTokens": 340
+  },
+  "costUsd": 0.0096,
+  "totalCostUsd": 0.0096,
+  "runId": "demo-galileo",
+  "seq": 2,
+  "at": "2026-11-30T17:00:03.800Z"
+ },
+ {
+  "type": "tool_called",
+  "agentId": "scout",
+  "callId": "c0",
+  "tool": "post_note",
+  "input": {
+   "note": "Finset.sum_range_succ peels off the last term; `ring` closes k^2 + (2k+1) = (k+1)^2."
+  },
+  "runId": "demo-galileo",
+  "seq": 3,
+  "at": "2026-11-30T17:00:04.400Z"
+ },
+ {
+  "type": "tool_result",
+  "agentId": "scout",
+  "callId": "c0",
+  "tool": "post_note",
+  "content": "Noted.",
+  "isError": false,
+  "runId": "demo-galileo",
+  "seq": 4,
+  "at": "2026-11-30T17:00:05.000Z"
+ },
+ {
+  "type": "usage",
+  "agentId": "scout",
+  "model": "scripted-demo/claude-sonnet-5-5",
+  "usage": {
+   "inputTokens": 2400,
+   "outputTokens": 220
+  },
+  "costUsd": 0.007,
+  "totalCostUsd": 0.0166,
+  "runId": "demo-galileo",
+  "seq": 5,
+  "at": "2026-11-30T17:00:07.600Z"
+ },
+ {
+  "type": "agent_text",
+  "agentId": "scout",
+  "text": "Scouting done: induction on n with sum_range_succ, then ring.",
+  "runId": "demo-galileo",
+  "seq": 6,
+  "at": "2026-11-30T17:00:08.200Z"
+ },
+ {
+  "type": "node_finished",
+  "nodeId": "scout",
+  "agentId": "scout",
+  "outcome": "ok",
+  "runId": "demo-galileo",
+  "seq": 7,
+  "at": "2026-11-30T17:00:08.800Z"
+ },
+ {
+  "type": "node_started",
+  "nodeId": "split",
+  "role": "splitter",
+  "agentId": "split",
+  "model": "scripted-demo/claude-opus-5-5",
+  "runId": "demo-galileo",
+  "seq": 8,
+  "at": "2026-11-30T17:00:09.400Z"
+ },
+ {
+  "type": "usage",
+  "agentId": "split",
+  "model": "scripted-demo/claude-opus-5-5",
+  "usage": {
+   "inputTokens": 3100,
+   "outputTokens": 340
+  },
+  "costUsd": 0.0192,
+  "totalCostUsd": 0.0358,
+  "runId": "demo-galileo",
+  "seq": 9,
+  "at": "2026-11-30T17:00:12.000Z"
+ },
+ {
+  "type": "tool_called",
+  "agentId": "split",
+  "callId": "c1",
+  "tool": "board_add",
+  "input": {
+   "title": "Base case: empty sum is 0^2",
+   "lemma": "lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by sorry"
+  },
+  "runId": "demo-galileo",
+  "seq": 10,
+  "at": "2026-11-30T17:00:12.600Z"
+ },
+ {
+  "type": "board_updated",
+  "items": [
+   {
+    "id": "S1",
+    "title": "Base case: empty sum is 0^2",
+    "lemma": "lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by sorry",
+    "status": "open"
+   }
+  ],
+  "runId": "demo-galileo",
+  "seq": 11,
+  "at": "2026-11-30T17:00:13.200Z"
+ },
+ {
+  "type": "tool_result",
+  "agentId": "split",
+  "callId": "c1",
+  "tool": "board_add",
+  "content": "Added S1.",
+  "isError": false,
+  "data": {
+   "id": "S1",
+   "title": "Base case: empty sum is 0^2",
+   "lemma": "lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by sorry",
+   "status": "open"
+  },
+  "runId": "demo-galileo",
+  "seq": 12,
+  "at": "2026-11-30T17:00:13.800Z"
+ },
+ {
+  "type": "usage",
+  "agentId": "split",
+  "model": "scripted-demo/claude-opus-5-5",
+  "usage": {
+   "inputTokens": 3100,
+   "outputTokens": 340
+  },
+  "costUsd": 0.0192,
+  "totalCostUsd": 0.05499999999999999,
+  "runId": "demo-galileo",
+  "seq": 13,
+  "at": "2026-11-30T17:00:16.400Z"
+ },
+ {
+  "type": "tool_called",
+  "agentId": "split",
+  "callId": "c2",
+  "tool": "board_add",
+  "input": {
+   "title": "Gnomon step: add one L-shape to a square",
+   "lemma": "lemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by sorry"
+  },
+  "runId": "demo-galileo",
+  "seq": 14,
+  "at": "2026-11-30T17:00:17.000Z"
+ },
+ {
+  "type": "board_updated",
+  "items": [
+   {
+    "id": "S1",
+    "title": "Base case: empty sum is 0^2",
+    "lemma": "lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by sorry",
+    "status": "open"
+   },
+   {
+    "id": "S2",
+    "title": "Gnomon step: add one L-shape to a square",
+    "lemma": "lemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by sorry",
+    "status": "open"
+   }
+  ],
+  "runId": "demo-galileo",
+  "seq": 15,
+  "at": "2026-11-30T17:00:17.600Z"
+ },
+ {
+  "type": "tool_result",
+  "agentId": "split",
+  "callId": "c2",
+  "tool": "board_add",
+  "content": "Added S2.",
+  "isError": false,
+  "data": {
+   "id": "S2",
+   "title": "Gnomon step: add one L-shape to a square",
+   "lemma": "lemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by sorry",
+   "status": "open"
+  },
+  "runId": "demo-galileo",
+  "seq": 16,
+  "at": "2026-11-30T17:00:18.200Z"
+ },
+ {
+  "type": "usage",
+  "agentId": "split",
+  "model": "scripted-demo/claude-opus-5-5",
+  "usage": {
+   "inputTokens": 2400,
+   "outputTokens": 220
+  },
+  "costUsd": 0.014,
+  "totalCostUsd": 0.06899999999999999,
+  "runId": "demo-galileo",
+  "seq": 17,
+  "at": "2026-11-30T17:00:20.800Z"
+ },
+ {
+  "type": "agent_text",
+  "agentId": "split",
+  "text": "Split into a base case and the gnomon step; the main proof is induction gluing them.",
+  "runId": "demo-galileo",
+  "seq": 18,
+  "at": "2026-11-30T17:00:21.400Z"
+ },
+ {
+  "type": "node_finished",
+  "nodeId": "split",
+  "agentId": "split",
+  "outcome": "ok",
+  "runId": "demo-galileo",
+  "seq": 19,
+  "at": "2026-11-30T17:00:22.000Z"
+ },
+ {
+  "type": "node_started",
+  "nodeId": "helpers",
+  "role": "helpers",
+  "agentId": "helpers",
+  "model": "scripted-demo/claude-sonnet-5-5",
+  "runId": "demo-galileo",
+  "seq": 20,
+  "at": "2026-11-30T17:00:22.600Z"
+ },
+ {
+  "type": "usage",
+  "agentId": "helpers-1-S1",
+  "model": "scripted-demo/claude-sonnet-5-5",
+  "usage": {
+   "inputTokens": 3100,
+   "outputTokens": 340
+  },
+  "costUsd": 0.0096,
+  "totalCostUsd": 0.07859999999999999,
+  "runId": "demo-galileo",
+  "seq": 21,
+  "at": "2026-11-30T17:00:25.200Z"
+ },
+ {
+  "type": "tool_called",
+  "agentId": "helpers-1-S1",
+  "callId": "c3",
+  "tool": "board_take",
+  "input": {
+   "id": "S1"
+  },
+  "runId": "demo-galileo",
+  "seq": 22,
+  "at": "2026-11-30T17:00:25.800Z"
+ },
+ {
+  "type": "board_updated",
+  "items": [
+   {
+    "id": "S1",
+    "title": "Base case: empty sum is 0^2",
+    "lemma": "lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by sorry",
+    "status": "taken",
+    "owner": "helpers-1-S1"
+   },
+   {
+    "id": "S2",
+    "title": "Gnomon step: add one L-shape to a square",
+    "lemma": "lemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by sorry",
+    "status": "open"
+   }
+  ],
+  "runId": "demo-galileo",
+  "seq": 23,
+  "at": "2026-11-30T17:00:26.400Z"
+ },
+ {
+  "type": "tool_result",
+  "agentId": "helpers-1-S1",
+  "callId": "c3",
+  "tool": "board_take",
+  "content": "{\"id\":\"S1\",\"title\":\"Base case: empty sum is 0^2\",\"lemma\":\"lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by sorry\",\"status\":\"taken\",\"owner\":\"helpers-1-S1\"}",
+  "isError": false,
+  "runId": "demo-galileo",
+  "seq": 24,
+  "at": "2026-11-30T17:00:27.000Z"
+ },
+ {
+  "type": "usage",
+  "agentId": "helpers-1-S1",
+  "model": "scripted-demo/claude-sonnet-5-5",
+  "usage": {
+   "inputTokens": 3100,
+   "outputTokens": 340
+  },
+  "costUsd": 0.0096,
+  "totalCostUsd": 0.08819999999999999,
+  "runId": "demo-galileo",
+  "seq": 25,
+  "at": "2026-11-30T17:00:29.600Z"
+ },
+ {
+  "type": "tool_called",
+  "agentId": "helpers-1-S1",
+  "callId": "c4",
+  "tool": "board_done",
+  "input": {
+   "id": "S1",
+   "code": "lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by\n  simp"
+  },
+  "runId": "demo-galileo",
+  "seq": 26,
+  "at": "2026-11-30T17:00:30.200Z"
+ },
+ {
+  "type": "board_updated",
+  "items": [
+   {
+    "id": "S1",
+    "title": "Base case: empty sum is 0^2",
+    "lemma": "lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by sorry",
+    "status": "done",
+    "owner": "helpers-1-S1",
+    "detail": "lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by\n  simp"
+   },
+   {
+    "id": "S2",
+    "title": "Gnomon step: add one L-shape to a square",
+    "lemma": "lemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by sorry",
+    "status": "open"
+   }
+  ],
+  "runId": "demo-galileo",
+  "seq": 27,
+  "at": "2026-11-30T17:00:30.800Z"
+ },
+ {
+  "type": "tool_result",
+  "agentId": "helpers-1-S1",
+  "callId": "c4",
+  "tool": "board_done",
+  "content": "{\"id\":\"S1\",\"title\":\"Base case: empty sum is 0^2\",\"lemma\":\"lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by sorry\",\"status\":\"done\",\"owner\":\"helpers-1-S1\",\"detail\":\"lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by\\n  simp\"}",
+  "isError": false,
+  "runId": "demo-galileo",
+  "seq": 28,
+  "at": "2026-11-30T17:00:31.400Z"
+ },
+ {
+  "type": "usage",
+  "agentId": "helpers-1-S2",
+  "model": "scripted-demo/claude-sonnet-5-5",
+  "usage": {
+   "inputTokens": 3100,
+   "outputTokens": 340
+  },
+  "costUsd": 0.0096,
+  "totalCostUsd": 0.09779999999999998,
+  "runId": "demo-galileo",
+  "seq": 29,
+  "at": "2026-11-30T17:00:34.000Z"
+ },
+ {
+  "type": "tool_called",
+  "agentId": "helpers-1-S2",
+  "callId": "c5",
+  "tool": "board_take",
+  "input": {
+   "id": "S2"
+  },
+  "runId": "demo-galileo",
+  "seq": 30,
+  "at": "2026-11-30T17:00:34.600Z"
+ },
+ {
+  "type": "board_updated",
+  "items": [
+   {
+    "id": "S1",
+    "title": "Base case: empty sum is 0^2",
+    "lemma": "lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by sorry",
+    "status": "done",
+    "owner": "helpers-1-S1",
+    "detail": "lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by\n  simp"
+   },
+   {
+    "id": "S2",
+    "title": "Gnomon step: add one L-shape to a square",
+    "lemma": "lemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by sorry",
+    "status": "taken",
+    "owner": "helpers-1-S2"
+   }
+  ],
+  "runId": "demo-galileo",
+  "seq": 31,
+  "at": "2026-11-30T17:00:35.200Z"
+ },
+ {
+  "type": "tool_result",
+  "agentId": "helpers-1-S2",
+  "callId": "c5",
+  "tool": "board_take",
+  "content": "{\"id\":\"S2\",\"title\":\"Gnomon step: add one L-shape to a square\",\"lemma\":\"lemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by sorry\",\"status\":\"taken\",\"owner\":\"helpers-1-S2\"}",
+  "isError": false,
+  "runId": "demo-galileo",
+  "seq": 32,
+  "at": "2026-11-30T17:00:35.800Z"
+ },
+ {
+  "type": "usage",
+  "agentId": "helpers-1-S2",
+  "model": "scripted-demo/claude-sonnet-5-5",
+  "usage": {
+   "inputTokens": 3100,
+   "outputTokens": 340
+  },
+  "costUsd": 0.0096,
+  "totalCostUsd": 0.10739999999999998,
+  "runId": "demo-galileo",
+  "seq": 33,
+  "at": "2026-11-30T17:00:38.400Z"
+ },
+ {
+  "type": "tool_called",
+  "agentId": "helpers-1-S2",
+  "callId": "c6",
+  "tool": "board_done",
+  "input": {
+   "id": "S2",
+   "code": "lemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by\n  ring"
+  },
+  "runId": "demo-galileo",
+  "seq": 34,
+  "at": "2026-11-30T17:00:39.000Z"
+ },
+ {
+  "type": "board_updated",
+  "items": [
+   {
+    "id": "S1",
+    "title": "Base case: empty sum is 0^2",
+    "lemma": "lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by sorry",
+    "status": "done",
+    "owner": "helpers-1-S1",
+    "detail": "lemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by\n  simp"
+   },
+   {
+    "id": "S2",
+    "title": "Gnomon step: add one L-shape to a square",
+    "lemma": "lemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by sorry",
+    "status": "done",
+    "owner": "helpers-1-S2",
+    "detail": "lemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by\n  ring"
+   }
+  ],
+  "runId": "demo-galileo",
+  "seq": 35,
+  "at": "2026-11-30T17:00:39.600Z"
+ },
+ {
+  "type": "tool_result",
+  "agentId": "helpers-1-S2",
+  "callId": "c6",
+  "tool": "board_done",
+  "content": "{\"id\":\"S2\",\"title\":\"Gnomon step: add one L-shape to a square\",\"lemma\":\"lemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by sorry\",\"status\":\"done\",\"owner\":\"helpers-1-S2\",\"detail\":\"lemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by\\n  ring\"}",
+  "isError": false,
+  "runId": "demo-galileo",
+  "seq": 36,
+  "at": "2026-11-30T17:00:40.200Z"
+ },
+ {
+  "type": "node_finished",
+  "nodeId": "helpers",
+  "agentId": "helpers",
+  "outcome": "ok",
+  "runId": "demo-galileo",
+  "seq": 37,
+  "at": "2026-11-30T17:00:40.800Z"
+ },
+ {
+  "type": "node_started",
+  "nodeId": "lead",
+  "role": "lead",
+  "agentId": "lead",
+  "model": "scripted-demo/claude-opus-5-5",
+  "runId": "demo-galileo",
+  "seq": 38,
+  "at": "2026-11-30T17:00:41.400Z"
+ },
+ {
+  "type": "usage",
+  "agentId": "lead",
+  "model": "scripted-demo/claude-opus-5-5",
+  "usage": {
+   "inputTokens": 3100,
+   "outputTokens": 340
+  },
+  "costUsd": 0.0192,
+  "totalCostUsd": 0.1266,
+  "runId": "demo-galileo",
+  "seq": 39,
+  "at": "2026-11-30T17:00:44.000Z"
+ },
+ {
+  "type": "tool_called",
+  "agentId": "lead",
+  "callId": "c7",
+  "tool": "lean_submit",
+  "input": {
+   "source": "import Mathlib\n\nopen Finset\n\nlemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by\n  simp\n\nlemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by\n  ring\n\ntheorem MathsUI.GalileoOddSum.galileo_odd_sum (n : ℕ) :\n    ∑ i ∈ range n, (2 * i + 1) = n ^ 2 := by\n  induction n with\n  | zero => exact odd_sum_zero\n  | succ k ih => simp [ih]"
+  },
+  "runId": "demo-galileo",
+  "seq": 40,
+  "at": "2026-11-30T17:00:44.600Z"
+ },
+ {
+  "type": "verdict",
+  "agentId": "lean",
+  "verdict": {
+   "status": "rejected",
+   "trust": "kernel-checked",
+   "diagnostics": [
+    {
+     "severity": "error",
+     "message": "unsolved goals",
+     "line": 1
+    }
+   ],
+   "axioms": [],
+   "usedBannedConstants": [],
+   "durationMs": 1,
+   "summary": "rejected"
+  },
+  "source": "import Mathlib\n\nopen Finset\n\nlemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by\n  simp\n\nlemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by\n  ring\n\ntheorem MathsUI.GalileoOddSum.galileo_odd_sum (n : ℕ) :\n    ∑ i ∈ range n, (2 * i + 1) = n ^ 2 := by\n  induction n with\n  | zero => exact odd_sum_zero\n  | succ k ih => simp [ih]",
+  "runId": "demo-galileo",
+  "seq": 41,
+  "at": "2026-11-30T17:00:46.400Z"
+ },
+ {
+  "type": "tool_result",
+  "agentId": "lead",
+  "callId": "c7",
+  "tool": "lean_submit",
+  "content": "Verdict: rejected. rejected\nerror (line 1): unsolved goals",
+  "isError": true,
+  "runId": "demo-galileo",
+  "seq": 42,
+  "at": "2026-11-30T17:00:47.000Z"
+ },
+ {
+  "type": "usage",
+  "agentId": "lead",
+  "model": "scripted-demo/claude-opus-5-5",
+  "usage": {
+   "inputTokens": 3100,
+   "outputTokens": 340
+  },
+  "costUsd": 0.0192,
+  "totalCostUsd": 0.14579999999999999,
+  "runId": "demo-galileo",
+  "seq": 43,
+  "at": "2026-11-30T17:00:49.600Z"
+ },
+ {
+  "type": "tool_called",
+  "agentId": "lead",
+  "callId": "c8",
+  "tool": "lean_submit",
+  "input": {
+   "source": "import Mathlib\n\nopen Finset\n\nlemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by\n  simp\n\nlemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by\n  ring\n\ntheorem MathsUI.GalileoOddSum.galileo_odd_sum (n : ℕ) :\n    ∑ i ∈ range n, (2 * i + 1) = n ^ 2 := by\n  induction n with\n  | zero => exact odd_sum_zero\n  | succ k ih => rw [sum_range_succ, ih, gnomon_step]"
+  },
+  "runId": "demo-galileo",
+  "seq": 44,
+  "at": "2026-11-30T17:00:50.200Z"
+ },
+ {
+  "type": "verdict",
+  "agentId": "lean",
+  "verdict": {
+   "status": "accepted",
+   "trust": "kernel-checked",
+   "diagnostics": [],
+   "axioms": [
+    "propext"
+   ],
+   "usedBannedConstants": [],
+   "durationMs": 1,
+   "summary": "accepted"
+  },
+  "source": "import Mathlib\n\nopen Finset\n\nlemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by\n  simp\n\nlemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by\n  ring\n\ntheorem MathsUI.GalileoOddSum.galileo_odd_sum (n : ℕ) :\n    ∑ i ∈ range n, (2 * i + 1) = n ^ 2 := by\n  induction n with\n  | zero => exact odd_sum_zero\n  | succ k ih => rw [sum_range_succ, ih, gnomon_step]",
+  "runId": "demo-galileo",
+  "seq": 45,
+  "at": "2026-11-30T17:00:52.000Z"
+ },
+ {
+  "type": "tool_result",
+  "agentId": "lead",
+  "callId": "c8",
+  "tool": "lean_submit",
+  "content": "Verdict: accepted. accepted\nNo messages.",
+  "isError": false,
+  "data": {
+   "status": "accepted",
+   "trust": "kernel-checked",
+   "diagnostics": [],
+   "axioms": [
+    "propext"
+   ],
+   "usedBannedConstants": [],
+   "durationMs": 1,
+   "summary": "accepted"
+  },
+  "runId": "demo-galileo",
+  "seq": 46,
+  "at": "2026-11-30T17:00:52.600Z"
+ },
+ {
+  "type": "node_finished",
+  "nodeId": "lead",
+  "agentId": "lead",
+  "outcome": "ok",
+  "runId": "demo-galileo",
+  "seq": 47,
+  "at": "2026-11-30T17:00:53.200Z"
+ },
+ {
+  "type": "node_started",
+  "nodeId": "check",
+  "role": "checker",
+  "agentId": "check",
+  "model": "scripted-demo/claude-sonnet-5-5",
+  "runId": "demo-galileo",
+  "seq": 48,
+  "at": "2026-11-30T17:00:53.800Z"
+ },
+ {
+  "type": "verdict",
+  "agentId": "checker",
+  "verdict": {
+   "status": "accepted",
+   "trust": "kernel-checked",
+   "diagnostics": [],
+   "axioms": [
+    "propext"
+   ],
+   "usedBannedConstants": [],
+   "durationMs": 1,
+   "summary": "accepted"
+  },
+  "source": "import Mathlib\n\nopen Finset\n\nlemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by\n  simp\n\nlemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by\n  ring\n\ntheorem MathsUI.GalileoOddSum.galileo_odd_sum (n : ℕ) :\n    ∑ i ∈ range n, (2 * i + 1) = n ^ 2 := by\n  induction n with\n  | zero => exact odd_sum_zero\n  | succ k ih => rw [sum_range_succ, ih, gnomon_step]",
+  "runId": "demo-galileo",
+  "seq": 49,
+  "at": "2026-11-30T17:00:55.600Z"
+ },
+ {
+  "type": "node_finished",
+  "nodeId": "check",
+  "agentId": "check",
+  "outcome": "ok",
+  "runId": "demo-galileo",
+  "seq": 50,
+  "at": "2026-11-30T17:00:56.200Z"
+ },
+ {
+  "type": "run_finished",
+  "outcome": "solved",
+  "proof": "import Mathlib\n\nopen Finset\n\nlemma odd_sum_zero : ∑ i ∈ range 0, (2 * i + 1) = 0 ^ 2 := by\n  simp\n\nlemma gnomon_step (k : ℕ) : k ^ 2 + (2 * k + 1) = (k + 1) ^ 2 := by\n  ring\n\ntheorem MathsUI.GalileoOddSum.galileo_odd_sum (n : ℕ) :\n    ∑ i ∈ range n, (2 * i + 1) = n ^ 2 := by\n  induction n with\n  | zero => exact odd_sum_zero\n  | succ k ih => rw [sum_range_succ, ih, gnomon_step]",
+  "totalCostUsd": 0.14579999999999999,
+  "runId": "demo-galileo",
+  "seq": 51,
+  "at": "2026-11-30T17:00:56.800Z"
+ }
+]

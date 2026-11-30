@@ -1,0 +1,19 @@
+# Model roles used by templates -> provider/model.
+# Swap vendors here; no code changes. Providers are registered in packages/server.
+roles:
+  strong: anthropic/claude-opus-5-5
+  fast: anthropic/claude-sonnet-5-5
+  creative: anthropic/claude-fable-5-2
+
+providers:
+  anthropic: {}          # uses ANTHROPIC_API_KEY or an `ant auth login` profile
+  # openai-compat:       # any OpenAI-compatible server (OpenAI, OpenRouter, Ollama, vLLM)
+  #   baseURL: http://localhost:11434/v1
+  #   apiKeyEnv: OPENAI_COMPAT_API_KEY
+  #   models:
+  #     - id: qwen3-coder
+  #       contextWindow: 128000
+  #       maxOutputTokens: 8000
+  #       pricing: { inputPerMTok: 0, outputPerMTok: 0 }
+
+budgetUsd: 3

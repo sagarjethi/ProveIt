@@ -1,0 +1,193 @@
+.slider {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-1) var(--space-3);
+  font-family: var(--font-display);
+}
+
+.slider label {
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
+.slider output {
+  font-size: var(--step--1);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.slider input {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 1.75rem;
+  margin: 0;
+  accent-color: var(--chalk);
+}
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-display);
+  font-size: var(--step--1);
+  cursor: pointer;
+}
+
+.toggle input {
+  position: absolute;
+  opacity: 0;
+  width: 2.5rem;
+  height: 1.5rem;
+  margin: 0;
+}
+
+.toggleTrack {
+  position: relative;
+  flex: none;
+  width: 2.5rem;
+  height: 1.5rem;
+  border-radius: 999px;
+  background: var(--surface-raised);
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+  transition: background 120ms;
+}
+
+.toggleTrack::after {
+  content: "";
+  position: absolute;
+  top: 0.1875rem;
+  left: 0.1875rem;
+  width: 1.125rem;
+  height: 1.125rem;
+  border-radius: 50%;
+  background: var(--muted);
+  transition:
+    translate 120ms,
+    background 120ms;
+}
+
+.toggle input:checked + .toggleTrack {
+  background: var(--vermilion);
+  box-shadow: none;
+}
+
+.toggle input:checked + .toggleTrack::after {
+  translate: 1rem 0;
+  background: var(--chalk);
+}
+
+.toggle input:focus-visible + .toggleTrack {
+  outline: 2px solid var(--here);
+  outline-offset: 3px;
+}
+
+.button {
+  min-height: 2.75rem;
+  padding: 0 var(--space-5);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  background: none;
+  font-family: var(--font-display);
+  font-size: var(--step--1);
+  font-weight: 600;
+}
+
+.button:hover:not(:disabled) {
+  border-color: var(--chalk);
+}
+
+.button[data-variant="primary"] {
+  background: var(--chalk);
+  border-color: var(--chalk);
+  color: var(--ground);
+}
+
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.choice {
+  display: inline-flex;
+  padding: 2px;
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line);
+  font-family: var(--font-display);
+}
+
+.choice button {
+  min-height: 2.25rem;
+  padding: 0 var(--space-4);
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  font-size: var(--step--1);
+  color: var(--muted);
+}
+
+.choice button[aria-pressed="true"] {
+  background: var(--surface-raised);
+  color: var(--chalk);
+}
+
+.readout {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  font-family: var(--font-display);
+}
+
+.readout span {
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
+.readout strong {
+  font-size: var(--step-1);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.readout[data-tone="invariant"] strong {
+  color: var(--bluish-green);
+  /* Second cue besides colour: the invariant is underlined. */
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+.sandbox {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 20rem);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.sandboxStage {
+  aspect-ratio: 16 / 10;
+  min-height: 18rem;
+}
+
+.dockedStage {
+  flex: 1 1 0;
+  min-height: 0;
+}
+
+.sandboxPanel {
+  display: grid;
+  gap: var(--space-5);
+}
+
+@media (max-width: 56rem) {
+  .sandbox {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sandboxStage {
+    aspect-ratio: 4 / 3;
+    /* A minimum height would force the width past a phone screen through the aspect ratio. */
+    min-height: 0;
+  }
+}

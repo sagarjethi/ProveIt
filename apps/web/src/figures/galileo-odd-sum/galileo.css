@@ -1,0 +1,57 @@
+/* Scoped styles for the bell ramp. `.gb` is the live root inside the shared FigureCard. */
+.gb {
+  /* The ball is the one lit part: a chalk-white sphere with its own four tones. */
+  --gb-ball-0: #565a6c;
+  --gb-ball-1: #85868d;
+  --gb-ball-2: #b9b6ae;
+  --gb-ball-3: #ede8db;
+  border-radius: 10px;
+  cursor: ew-resize;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.gb:focus-visible {
+  outline: 1px solid var(--anatomy-muted);
+  outline-offset: 6px;
+}
+
+.gb .iso-svg {
+  overflow: visible;
+}
+
+.gb-ball {
+  --anatomy-shade-0: var(--gb-ball-0);
+  --anatomy-shade-1: var(--gb-ball-1);
+  --anatomy-shade-2: var(--gb-ball-2);
+  --anatomy-shade-3: var(--gb-ball-3);
+}
+
+.gb-ball > .iso-edge {
+  stroke: var(--anatomy-lit);
+}
+
+.gb-shadow {
+  filter: blur(2px);
+  opacity: 0.75;
+  transform: none;
+}
+
+/* One stud per unit of ramp. The odd gaps are the one thing in colour. */
+.gb-stud {
+  fill: var(--mxf-accent);
+  opacity: 0.42;
+  transition: opacity 160ms var(--anatomy-ease);
+}
+
+.gb-stud[data-on] {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gb-stud {
+    transition: none;
+  }
+}

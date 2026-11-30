@@ -1,0 +1,11 @@
+{
+  "name": "@mathsui/providers-openai-compat",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ModelProvider adapter for any OpenAI-compatible server (OpenAI, OpenRouter, Ollama, vLLM).",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc -p tsconfig.json", "build": "tsc -p tsconfig.json" },
+  "dependencies": { "@mathsui/core": "workspace:*", "openai": "7.65.0" },
+  "devDependencies": {  }
+}

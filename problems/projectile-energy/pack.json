@@ -1,0 +1,99 @@
+{
+  "id": "projectile-energy",
+  "title": "The energy that never changes",
+  "scienceHook": "Motion energy and height energy trade places in flight.",
+  "difficulty": 2,
+  "claimPlain": "For every launch speed, angle and mass, and at every moment of the flight, motion energy plus height energy stays exactly the same, as long as gravity is the only force.",
+  "hypothesesPlain": [
+    "Gravity is the only force: no air resistance, no wind, no spin effects. Turn on air drag and the total sinks.",
+    "Gravity is constant: the same strength and the same downward direction everywhere along the path.",
+    "Motion energy is half the mass times the speed squared; height energy is mass times gravity times height.",
+    "Speed means how fast the position changes with time, so the claim ties energy to the path itself.",
+    "The claim holds for any strength of gravity, so it works on the Moon or on Jupiter as well."
+  ],
+  "honestyLine": "You checked some launches at some moments. There are infinitely many launches, and every flight has infinitely many moments. Lean checks all of them at once.",
+  "termLinks": [
+    {
+      "phrase": "For every launch speed, angle and mass",
+      "leanTerm": "(m x0 y0 vx vy g : ℝ)",
+      "visualId": "launcher",
+      "palette": "skyBlue"
+    },
+    {
+      "phrase": "at every moment of the flight",
+      "leanTerm": "(t : ℝ)",
+      "visualId": "scrubber",
+      "palette": "yellow"
+    },
+    {
+      "phrase": "stays exactly the same",
+      "leanTerm": "energy ... t = energy ... 0",
+      "visualId": "energy-column",
+      "palette": "bluishGreen"
+    }
+  ],
+  "level": {
+    "engine": "spaceMotion",
+    "mode": "projectile",
+    "explain": {
+      "beats": [
+        {
+          "label": "launch",
+          "caption": "A ball is launched and traces a curved path through the air.",
+          "durationSec": 10
+        },
+        {
+          "label": "bars",
+          "caption": "Two bars follow the ball: one for motion energy, one for height energy.",
+          "durationSec": 12
+        },
+        {
+          "label": "stack",
+          "caption": "Stack one bar on top of the other, and mark where the top sits.",
+          "durationSec": 12
+        },
+        {
+          "label": "scrub",
+          "caption": "Drag time backward and forward: the top of the stack stays on the line.",
+          "durationSec": 12
+        },
+        {
+          "label": "fan",
+          "caption": "Ten launches at ten different angles, each with its own fixed total.",
+          "durationSec": 12
+        }
+      ]
+    },
+    "play": {
+      "speed": [
+        5,
+        40
+      ],
+      "angleDeg": [
+        5,
+        85
+      ],
+      "mass": [
+        0.5,
+        10
+      ],
+      "gravity": [
+        1.6,
+        24.8
+      ]
+    },
+    "breakIt": {
+      "goal": "totalEnergyChanges",
+      "assumptionToggle": "airDrag"
+    }
+  },
+  "lean": {
+    "theoremName": "MathsUI.ProjectileEnergy.energy_conserved",
+    "statementFile": "Statement.lean",
+    "solutionFile": "Solution.lean",
+    "banned": [],
+    "bannedHardMode": [
+      "Polynomial.deriv"
+    ]
+  }
+}

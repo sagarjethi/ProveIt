@@ -1,0 +1,115 @@
+{
+  "id": "codon-pigeonhole",
+  "title": "The crowded genetic code",
+  "scienceHook": "64 three-letter codons spell only 20 amino acids plus stop.",
+  "difficulty": 2,
+  "claimPlain": "However you assign 64 codons to 21 meanings, at least one meaning gets 4 or more codons.",
+  "hypothesesPlain": [
+    "Every codon gets exactly one meaning; no codon is left out and none has two meanings.",
+    "A codon is any three-letter word over four letters, so there are exactly 64.",
+    "There are exactly 21 meanings (20 amino acids plus stop).",
+    "The claim covers every possible assignment, not just the real genetic code. Some meanings may get no codons at all."
+  ],
+  "honestyLine": "You tried a few assignments. There are more possible assignments than atoms in the observable universe, so nobody can try them all. Lean checks every one of them at once.",
+  "termLinks": [
+    {
+      "phrase": "However you assign",
+      "leanTerm": "(f : Codon → AminoClass)",
+      "visualId": "assignment",
+      "palette": "skyBlue"
+    },
+    {
+      "phrase": "at least one meaning",
+      "leanTerm": "∃ y : AminoClass",
+      "visualId": "bins",
+      "palette": "orange"
+    },
+    {
+      "phrase": "4 or more codons",
+      "leanTerm": "3 < (Finset.univ.filter (fun x => f x = y)).card",
+      "visualId": "overflow",
+      "palette": "vermilion"
+    }
+  ],
+  "level": {
+    "engine": "sorter",
+    "explain": {
+      "beats": [
+        {
+          "label": "words",
+          "caption": "Four letters, three positions: 64 different codons.",
+          "durationSec": 8
+        },
+        {
+          "label": "meanings",
+          "caption": "Every codon needs a meaning, and there are only 21 to go around.",
+          "durationSec": 8
+        },
+        {
+          "label": "fill",
+          "caption": "In the real genetic code, some bins end up very full.",
+          "durationSec": 10
+        },
+        {
+          "label": "alien",
+          "caption": "Imagine a different form of life with a completely different code.",
+          "durationSec": 10
+        },
+        {
+          "label": "why",
+          "caption": "Put a lid on every bin at three codons, and count the space.",
+          "durationSec": 9
+        }
+      ]
+    },
+    "play": {
+      "items": 64,
+      "boxes": 21,
+      "itemLabels": "codons",
+      "boxLabels": "aminoAcidsPlusStop",
+      "realAssignment": "ncbiTable1"
+    },
+    "breakIt": {
+      "mode": "capEachBox",
+      "cap": 3,
+      "adversary": "greedySpread"
+    }
+  },
+  "lean": {
+    "theoremName": "MathsUI.CodonPigeonhole.codon_pigeonhole",
+    "statementFile": "Statement.lean",
+    "solutionFile": "Solution.lean",
+    "banned": [
+      "Finset.exists_lt_sum_fiber_of_maps_to_of_nsmul_lt_sum",
+      "Finset.exists_sum_fiber_lt_of_maps_to_of_sum_lt_nsmul",
+      "Finset.exists_lt_sum_fiber_of_sum_fiber_nonpos_of_nsmul_lt_sum",
+      "Finset.exists_sum_fiber_lt_of_sum_fiber_nonneg_of_sum_lt_nsmul",
+      "Finset.exists_le_sum_fiber_of_maps_to_of_nsmul_le_sum",
+      "Finset.exists_sum_fiber_le_of_maps_to_of_sum_le_nsmul",
+      "Finset.exists_le_sum_fiber_of_sum_fiber_nonpos_of_nsmul_le_sum",
+      "Finset.exists_sum_fiber_le_of_sum_fiber_nonneg_of_sum_le_nsmul",
+      "Finset.exists_lt_card_fiber_of_nsmul_lt_card_of_maps_to",
+      "Finset.exists_lt_card_fiber_of_mul_lt_card_of_maps_to",
+      "Finset.exists_card_fiber_lt_of_card_lt_nsmul",
+      "Finset.exists_card_fiber_lt_of_card_lt_mul",
+      "Finset.exists_le_card_fiber_of_nsmul_le_card_of_maps_to",
+      "Finset.exists_le_card_fiber_of_mul_le_card_of_maps_to",
+      "Finset.exists_card_fiber_le_of_card_le_nsmul",
+      "Finset.exists_card_fiber_le_of_card_le_mul",
+      "Finset.exists_mem_exists_mem_inf'_card_lt",
+      "Fintype.exists_lt_sum_fiber_of_nsmul_lt_sum",
+      "Fintype.exists_le_sum_fiber_of_nsmul_le_sum",
+      "Fintype.exists_sum_fiber_lt_of_sum_lt_nsmul",
+      "Fintype.exists_sum_fiber_le_of_sum_le_nsmul",
+      "Fintype.exists_lt_card_fiber_of_nsmul_lt_card",
+      "Fintype.exists_lt_card_fiber_of_mul_lt_card",
+      "Fintype.exists_card_fiber_lt_of_card_lt_nsmul",
+      "Fintype.exists_card_fiber_lt_of_card_lt_mul",
+      "Fintype.exists_le_card_fiber_of_nsmul_le_card",
+      "Fintype.exists_le_card_fiber_of_mul_le_card",
+      "Fintype.exists_card_fiber_le_of_card_le_nsmul",
+      "Fintype.exists_card_fiber_le_of_card_le_mul"
+    ],
+    "bannedHardMode": []
+  }
+}

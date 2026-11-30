@@ -1,0 +1,22 @@
+{
+  "id": "team",
+  "name": "Team",
+  "description": "A scout finds lemmas, a splitter breaks the goal into subgoals, helpers prove them in parallel, a lead assembles, and Lean checks.",
+  "entry": "scout",
+  "maxSteps": 12,
+  "nodes": [
+    { "id": "scout", "role": "scout", "model": "fast", "maxTurns": 6 },
+    { "id": "split", "role": "splitter", "model": "strong", "maxTurns": 8 },
+    { "id": "helpers", "role": "helpers", "model": "fast", "parallel": 3, "maxTurns": 12 },
+    { "id": "lead", "role": "lead", "model": "strong", "maxTurns": 16 },
+    { "id": "check", "role": "checker", "model": "fast" }
+  ],
+  "edges": [
+    { "from": "scout", "to": "split", "on": "any" },
+    { "from": "split", "to": "helpers", "on": "ok" },
+    { "from": "split", "to": "lead", "on": "failed" },
+    { "from": "helpers", "to": "lead", "on": "any" },
+    { "from": "lead", "to": "check", "on": "any" },
+    { "from": "check", "to": "lead", "on": "failed" }
+  ]
+}

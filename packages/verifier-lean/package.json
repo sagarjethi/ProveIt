@@ -1,0 +1,11 @@
+{
+  "name": "@mathsui/verifier-lean",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Verifier and ProofSession adapter for Lean 4 + Mathlib.",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc -p tsconfig.json", "build": "tsc -p tsconfig.json" },
+  "dependencies": { "@mathsui/core": "workspace:*" },
+  "devDependencies": {  }
+}

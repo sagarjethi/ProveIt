@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+lean/.lake/
+runs/*.tmp
+coverage/
+
+# Local agent tooling and settings (never published)
+.claude/
+
+# Credentials and keys
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+credentials*.json
+secrets*.json
+
+# Research, design and task-board docs stay local (never published)
+docs/

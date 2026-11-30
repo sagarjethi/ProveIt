@@ -1,0 +1,51 @@
+import { PACK_IDS, ProblemPack, type ProblemId } from "@mathsui/core";
+import { parseNarrative, type Narrative } from "./narrative";
+
+/**
+ * The problem catalog the UI renders: each problem's validated `pack.json` plus its
+ * parsed `narrative.md`, both read from `problems/<id>/` at build time. A pack that
+ * fails validation throws at startup rather than rendering half a page.
+ */
+
+export type { ProblemId };
+
+export interface Problem {
+  readonly id: ProblemId;
+  readonly pack: ProblemPack;
+  readonly narrative: Narrative;
+}
+
+const packs = import.meta.glob<unknown>("../../../../problems/*/pack.json", {
+  import: "default",
+  eager: true,
+});
+const narratives = import.meta.glob<string>("../../../../problems/*/narrative.md", {
+  query: "?raw",
+  import: "default",
+  eager: true,
+});
+
+function find<T>(files: Record<string, T>, id: ProblemId, name: string): T {
+  const entry = Object.entries(files).find(([path]) => path.endsWith(`/${id}/${name}`));
+  if (!entry) throw new Error(`Missing problems/${id}/${name}.`);
+  return entry[1];
+}
+
+function load(id: ProblemId): Problem {
+  const pack = ProblemPack.parse(find(packs, id, "pack.json"));
+  const narrative = parseNarrative(find(narratives, id, "narrative.md"));
+  return { id, pack, narrative };
+}
+
+/** Easiest first, so the gallery opens with the gentlest problem. */
+export const PROBLEMS: readonly Problem[] = PACK_IDS.map(load).sort(
+  (a, b) => a.pack.difficulty - b.pack.difficulty,
+);
+
+export function isProblemId(value: string): value is ProblemId {
+  return (PACK_IDS as readonly string[]).includes(value);
+}
+
+export function getProblem(id: ProblemId): Problem {
+  return PROBLEMS.find((p) => p.id === id) as Problem;
+}

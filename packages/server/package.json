@@ -1,0 +1,11 @@
+{
+  "name": "@mathsui/server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Composition root: wires adapters from config and serves HTTP + WebSocket.",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc -p tsconfig.json", "build": "tsc -p tsconfig.json" },
+  "dependencies": { "@mathsui/core": "workspace:*", "@mathsui/providers-anthropic": "workspace:*", "@mathsui/providers-openai-compat": "workspace:*", "@mathsui/verifier-lean": "workspace:*", "@mathsui/source-local": "workspace:*", "hono": "4.13.23", "@hono/node-server": "2.1.11", "ws": "8.23.1", "yaml": "2.9.1" },
+  "devDependencies": { "@types/ws": "8.18.2", "tsx": "4.23.15" }
+}

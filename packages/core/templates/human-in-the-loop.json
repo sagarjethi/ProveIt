@@ -1,0 +1,25 @@
+{
+  "id": "human-in-the-loop",
+  "name": "Human in the loop",
+  "description": "Like Team, but a person approves the split into lemmas before helpers start.",
+  "entry": "scout",
+  "maxSteps": 14,
+  "nodes": [
+    { "id": "scout", "role": "scout", "model": "fast", "maxTurns": 6 },
+    { "id": "split", "role": "splitter", "model": "strong", "maxTurns": 8 },
+    { "id": "approve", "role": "gate", "model": "fast" },
+    { "id": "helpers", "role": "helpers", "model": "fast", "parallel": 3, "maxTurns": 12 },
+    { "id": "lead", "role": "lead", "model": "strong", "maxTurns": 16 },
+    { "id": "check", "role": "checker", "model": "fast" }
+  ],
+  "edges": [
+    { "from": "scout", "to": "split", "on": "any" },
+    { "from": "split", "to": "approve", "on": "ok" },
+    { "from": "split", "to": "lead", "on": "failed" },
+    { "from": "approve", "to": "helpers", "on": "ok" },
+    { "from": "approve", "to": "split", "on": "failed" },
+    { "from": "helpers", "to": "lead", "on": "any" },
+    { "from": "lead", "to": "check", "on": "any" },
+    { "from": "check", "to": "lead", "on": "failed" }
+  ]
+}

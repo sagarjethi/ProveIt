@@ -1,0 +1,39 @@
+.hud {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
+  margin: 0;
+}
+
+.counts dt {
+  font-family: var(--font-display);
+  font-size: var(--step--1);
+  color: var(--muted);
+}
+
+.counts dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.counts dd[data-found="true"] {
+  color: var(--vermilion);
+}
+
+.honesty {
+  max-width: var(--measure);
+  color: var(--muted);
+}

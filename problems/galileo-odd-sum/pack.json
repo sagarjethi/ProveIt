@@ -1,0 +1,89 @@
+{
+  "id": "galileo-odd-sum",
+  "title": "Galileo's falling ball",
+  "scienceHook": "A dropped ball falls 1, 3, 5, 7, ... units in equal time steps.",
+  "difficulty": 1,
+  "claimPlain": "For every whole number n, adding the first n odd numbers (1 + 3 + 5 + ...) gives exactly n times n.",
+  "hypothesesPlain": [
+    "n is any whole number: 0, 1, 2, 3 and so on, with no upper limit.",
+    "\"The first n odd numbers\" means 1, 3, 5, ... up to 2n - 1; for n = 0 the sum is empty and equals 0.",
+    "The physics is an idealisation: constant acceleration and no air resistance. Lean checks the number fact, not the physics."
+  ],
+  "honestyLine": "You tried some values of n. Lean checks all of them at once, including the ones nobody will ever try.",
+  "termLinks": [
+    {
+      "phrase": "For every whole number n",
+      "leanTerm": "(n : ℕ)",
+      "visualId": "slider-n",
+      "palette": "skyBlue"
+    },
+    {
+      "phrase": "adding the first n odd numbers",
+      "leanTerm": "∑ i ∈ Finset.range n, (2 * i + 1)",
+      "visualId": "gnomons",
+      "palette": "orange"
+    },
+    {
+      "phrase": "n times n",
+      "leanTerm": "n ^ 2",
+      "visualId": "square",
+      "palette": "bluishGreen"
+    }
+  ],
+  "level": {
+    "engine": "numberBlocks",
+    "explain": {
+      "beats": [
+        {
+          "label": "drop",
+          "caption": "A ball falls, and a flash freezes it at every tick of the clock.",
+          "durationSec": 10
+        },
+        {
+          "label": "gaps",
+          "caption": "Measure the gaps between the ghosts: 1, 3, 5, 7.",
+          "durationSec": 10
+        },
+        {
+          "label": "lift",
+          "caption": "Lift each gap off the ruler and turn it into a row of blocks.",
+          "durationSec": 12
+        },
+        {
+          "label": "bend",
+          "caption": "Bend each row into an L shape, and the L shapes nest into a square.",
+          "durationSec": 14
+        },
+        {
+          "label": "claim",
+          "caption": "Keep going: every new L makes the next square, for as long as you like.",
+          "durationSec": 14
+        }
+      ]
+    },
+    "play": {
+      "shape": "gnomonSquare",
+      "nMin": 1,
+      "nMax": 50,
+      "nStart": 4,
+      "altView": "fallingBall"
+    },
+    "breakIt": {
+      "mode": "pickN",
+      "randomMax": 10000,
+      "showInvariant": "gnomonArmsMatch"
+    }
+  },
+  "lean": {
+    "theoremName": "MathsUI.GalileoOddSum.galileo_odd_sum",
+    "statementFile": "Statement.lean",
+    "solutionFile": "Solution.lean",
+    "banned": [
+      "Finset.sum_range_id_mul_two",
+      "Finset.sum_range_id"
+    ],
+    "bannedHardMode": [
+      "Finset.sum_range_induction"
+    ]
+  }
+}

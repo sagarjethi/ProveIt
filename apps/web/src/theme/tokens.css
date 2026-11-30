@@ -1,0 +1,53 @@
+/*
+ * Design tokens. Dark-first: the page is the night sky the 3D scenes live in, so a
+ * canvas never shows an edge. Meaning colours mirror visuals/kit/palette.ts.
+ */
+:root {
+  color-scheme: dark;
+
+  --ground: #12172a;
+  --surface: #1a2139;
+  --surface-raised: #232b47;
+  --line: #323c5c;
+  --line-strong: #4a5680;
+  --chalk: #ede8db;
+  --muted: #9ba4bf;
+
+  --orange: #e69f00;
+  --sky-blue: #56b4e9;
+  --bluish-green: #009e73;
+  --yellow: #f0e442;
+  --blue: #0072b2;
+  --vermilion: #d55e00;
+  --reddish-purple: #cc79a7;
+
+  /* The playhead and keyboard focus share one colour: "you are here". */
+  --here: var(--yellow);
+
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --font-text: "Newsreader Variable", Georgia, serif;
+  --font-code: "JuliaMono", "DejaVu Sans Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* Type scale, ratio 1.25 from a 17px reading size. */
+  --step--1: 0.8125rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.3125rem;
+  --step-2: 1.625rem;
+  --step-3: 2.0625rem;
+  --step-4: 2.5625rem;
+  --step-5: 3.25rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+
+  --radius-control: 6px;
+  --radius-stage: 14px;
+  --page-width: 76rem;
+  --measure: 34rem;
+}
