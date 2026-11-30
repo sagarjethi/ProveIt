@@ -156,6 +156,11 @@ export interface FreeCameraProps {
   readonly target?: Vec3;
   readonly minDistance?: number;
   readonly maxDistance?: number;
+  /**
+   * False fixes the viewing angle (zoom still works). Use it in games where the viewer
+   * drags things in the scene, so a drag that misses its target does not spin the view.
+   */
+  readonly rotate?: boolean;
   /** False for a tall or square subject that fits a narrow stage without backing away. Default true. */
   readonly wide?: boolean;
   /** Keep the camera above the floor by default. */
@@ -170,6 +175,7 @@ export function FreeCamera({
   maxDistance = 200,
   maxPolarAngle = Math.PI / 2,
   enabled = true,
+  rotate = true,
   wide = true,
 }: FreeCameraProps) {
   const camera = useThree((s) => s.camera);
@@ -208,6 +214,7 @@ export function FreeCamera({
       makeDefault
       enabled={enabled}
       enablePan={false}
+      enableRotate={rotate}
       enableDamping
       dampingFactor={0.12}
       target={[...target]}

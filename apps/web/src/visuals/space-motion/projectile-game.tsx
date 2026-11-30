@@ -203,6 +203,8 @@ function EnergyColumn({ round, kinetic, potential }: EnergyColumnProps) {
   const height = Math.max(0, potential) * unit;
   const lineY = GROUND_Y + needed * unit;
   const labelX = COLUMN_X - BAR_WIDTH / 2 - 0.2;
+  // Keep a band label clear of the dashed line: if its natural place is on the line, step it to the nearer side.
+  const clear = (y: number) => (Math.abs(y - lineY) < 0.32 ? lineY + (y >= lineY ? 0.36 : -0.36) : y);
   return (
     <group>
       <mesh position={[COLUMN_X, GROUND_Y - 0.05, 0]}>
@@ -212,12 +214,12 @@ function EnergyColumn({ round, kinetic, potential }: EnergyColumnProps) {
       <Bar y={0} height={motion} color="orange" />
       <Bar y={motion} height={height} color="skyBlue" />
       {motion > 0.3 ? (
-        <Label position={[labelX, GROUND_Y + motion / 2, 0]} size={0.3} color="orange" anchorX="right">
+        <Label position={[labelX, clear(GROUND_Y + motion / 2), 0]} size={0.3} color="orange" anchorX="right">
           motion
         </Label>
       ) : null}
       {height > 0.3 ? (
-        <Label position={[labelX, GROUND_Y + motion + height / 2, 0]} size={0.3} color="skyBlue" anchorX="right">
+        <Label position={[labelX, clear(GROUND_Y + motion + height / 2), 0]} size={0.3} color="skyBlue" anchorX="right">
           height
         </Label>
       ) : null}
@@ -228,8 +230,8 @@ function EnergyColumn({ round, kinetic, potential }: EnergyColumnProps) {
       ) : null}
       <Line
         points={[
-          [COLUMN_X - 0.7, lineY, BAR_WIDTH / 2 + 0.02],
-          [COLUMN_X + 2, lineY, BAR_WIDTH / 2 + 0.02],
+          [COLUMN_X - BAR_WIDTH / 2, lineY, BAR_WIDTH / 2 + 0.02],
+          [COLUMN_X + BAR_WIDTH / 2 + 1.7, lineY, BAR_WIDTH / 2 + 0.02],
         ]}
         color={PALETTE.chalk}
         lineWidth={2.5}
@@ -356,7 +358,7 @@ function Scene({ round, pull, phase, dragging, flightT, ghosts, onGrab, onPull, 
         </mesh>
       ) : null}
       {aiming && !dragging && !armed && ghosts.length === 0 ? (
-        <Label position={[LAUNCH_X, 1.1, 0]} size={0.34}>
+        <Label position={[LAUNCH_X - 0.3, 1.1, 0]} size={0.34} anchorX="left">
           drag the ball back
         </Label>
       ) : null}
@@ -443,8 +445,8 @@ export function ProjectileGame() {
   return (
     <Sandbox
       stage={
-        <Stage label={label} camera={{ position: [-2.7, 3.6, 17] }}>
-          <FreeCamera target={[0.2, 2, 0]} minDistance={8} maxDistance={45} enabled={!dragging} />
+        <Stage label={label} camera={{ position: [-3, 3.4, 16] }}>
+          <FreeCamera target={[1.4, 1.7, 0]} minDistance={8} maxDistance={45} enabled={!dragging} rotate={false} />
           <Redraw deps={[round, pull, phase, dragging, flightT, ghosts]} />
           <Scene
             round={round}

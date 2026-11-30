@@ -223,7 +223,7 @@ export function Game() {
           label={`A ramp with ${level.bells} bells at ${positions.join(", ")} units from the top. Drag a bell to move it.`}
           camera={{ position: [3.5, 4.5, 13.5] }}
         >
-          <FreeCamera target={[0, 0.9, 0]} enabled={dragging === null} minDistance={8} maxDistance={40} />
+          <FreeCamera target={[0, 0.9, 0]} enabled={dragging === null} rotate={false} minDistance={8} maxDistance={40} />
           <Redraw deps={[positions, ticks, phase, dragging, rounds.round]} />
 
           <group ref={ramp} position={[-RAMP_LENGTH / 2, 1.6, 0]} rotation={[0, 0, -TILT]}>
