@@ -49,3 +49,31 @@ export function squareCells(n: number): (Cell & { readonly k: number; readonly m
   }
   return cells;
 }
+
+/**
+ * When a ball rolling from rest reaches each distance along the ramp, in ticks.
+ * Distance grows as the square of time, so time is the square root of distance.
+ */
+export function ringTimes(positions: readonly number[]): number[] {
+  return positions.map((units) => Math.sqrt(units));
+}
+
+/** The waits between rings, starting from the release at time 0. */
+export function ringGaps(positions: readonly number[]): number[] {
+  const times = ringTimes(positions);
+  return times.map((time, index) => time - (times[index - 1] ?? 0));
+}
+
+/**
+ * How even the rhythm of the rings is, 0 to 100. It is 100 exactly when every wait is
+ * the same, which happens when the bells sit at 1, 4, 9, 16, ... times some unit.
+ */
+export function rhythmScore(positions: readonly number[]): number {
+  const gaps = ringGaps(positions);
+  if (gaps.length < 2) return 0;
+  const mean = gaps.reduce((sum, gap) => sum + gap, 0) / gaps.length;
+  if (!(mean > 0)) return 0;
+  const variance = gaps.reduce((sum, gap) => sum + (gap - mean) ** 2, 0) / gaps.length;
+  const spread = Math.sqrt(variance) / mean;
+  return Math.round(100 * Math.max(0, 1 - spread / 0.3));
+}

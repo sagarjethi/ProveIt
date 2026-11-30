@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { distanceFallen, gap, gnomonCell, odd, squareCells, sumOfOdds } from "./model";
+import { distanceFallen, gap, gnomonCell, odd, rhythmScore, ringGaps, squareCells, sumOfOdds } from "./model";
 
 describe("galileo model", () => {
   it("gaps between ticks are the odd numbers", () => {
@@ -28,5 +28,29 @@ describe("galileo model", () => {
       expect(cells.filter((c) => c.i === k - 1 && c.j === k - 1)).toHaveLength(1);
     }
     expect(() => gnomonCell(3, 5)).toThrow();
+  });
+});
+
+describe("ringing the bells", () => {
+  it("bells at the squares ring on an even beat", () => {
+    expect(ringGaps([1, 4, 9, 16, 25])).toEqual([1, 1, 1, 1, 1]);
+    expect(rhythmScore([1, 4, 9, 16, 25])).toBe(100);
+  });
+
+  it("any common scale of the squares is just as even", () => {
+    expect(rhythmScore([0.5, 2, 4.5, 8])).toBe(100);
+    expect(rhythmScore([2, 8, 18])).toBe(100);
+  });
+
+  it("evenly spaced bells ring faster and faster, and score badly", () => {
+    const gaps = ringGaps([5, 10, 15, 20, 25]);
+    for (let i = 1; i < gaps.length; i++) expect(gaps[i]).toBeLessThan(gaps[i - 1] as number);
+    expect(rhythmScore([5, 10, 15, 20, 25])).toBeLessThan(25);
+  });
+
+  it("a near miss scores between the two", () => {
+    const score = rhythmScore([1, 4.5, 9, 16]);
+    expect(score).toBeGreaterThan(50);
+    expect(score).toBeLessThan(100);
   });
 });
