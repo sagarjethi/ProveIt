@@ -3,8 +3,8 @@ import {
   ActionButton,
   BreakItHud,
   GameHud,
-  closenessScore,
   useRounds,
+  type Rounds,
   CameraRig,
   Choice,
   FreeCamera,
@@ -100,10 +100,11 @@ function ExplainScene({ player, reducedMotion }: ExplainProps) {
     return [
       { at: 0, position: [5.5, 6, 8], target: [0, 3, 0] },
       { at: at("words", 0.85), position: [5.5, 6, 8], target: [0, 3, 0] },
-      { at: at("meanings", 0.6), position: [0, 10.5, 10], target: [0, 0.6, 0] },
-      { at: at("alien", 0.2), position: [-3, 9.5, 10.5], target: [0, 0.6, 0] },
-      { at: at("why", 0.3), position: [0, 7.5, 11], target: [0, 1, 0] },
-      { at: timeline.duration, position: [2, 8, 11], target: [0, 1, 0] },
+      // Steep shots over the bins, so tall stacks never hide the labels of the row in front.
+      { at: at("meanings", 0.6), position: [0, 12.5, 7.5], target: [0, 0.3, 0.6] },
+      { at: at("alien", 0.2), position: [-2.2, 12.5, 7.8], target: [0, 0.3, 0.6] },
+      { at: at("why", 0.3), position: [0, 11, 8.5], target: [0, 0.8, 0.6] },
+      { at: timeline.duration, position: [1.5, 11, 8.5], target: [0, 0.8, 0.6] },
     ];
   }, [timeline]);
 
@@ -200,9 +201,9 @@ function Explore() {
   return (
     <Sandbox
       stage={
-        <Stage label={`${items} items dealt into ${boxes} boxes; the fullest box holds ${most}.`} camera={{ position: [0, 10, 11] }}>
+        <Stage label={`${items} items dealt into ${boxes} boxes; the fullest box holds ${most}.`} camera={{ position: [0, 12.5, 7.5] }}>
           <Redraw deps={[cubes]} />
-          <FreeCamera target={[0, 0.8, 0]} />
+          <FreeCamera target={[0, 0.3, 0.6]} />
           <Items items={cubes} />
           <Bins boxes={boxes} {...(lid > 0 ? { lid } : {})} highlight={fullest(assignment, boxes, forced)} />
         </Stage>
@@ -277,11 +278,11 @@ function BreakIt({ challenge, honesty }: BreakItProps) {
       stage={
         <Stage
           label={`${placed.length} of 64 codons placed; the fullest bin holds ${most}.`}
-          camera={{ position: [0, 10, 11] }}
+          camera={{ position: [0, 12.5, 7.5] }}
           overlay={<BreakItHud counter={counter} honesty={honesty} />}
         >
           <Redraw deps={[cubes]} />
-          <FreeCamera target={[0, 0.8, 0]} />
+          <FreeCamera target={[0, 0.3, 0.6]} />
           <Items items={cubes} />
           <Bins boxes={BOXES} labels={BIN_LABELS} lid={CAP} highlight={fullest(placed, BOXES, CAP + 1)} onPick={place} />
         </Stage>
@@ -315,78 +316,115 @@ function BreakIt({ challenge, honesty }: BreakItProps) {
   );
 }
 
-/** Each round: how low can the fullest box possibly be? The answer is always the ceiling of items / boxes. */
+/**
+ * The game: drop every item into a box by hand, keeping each box under the yellow lid.
+ * The lid sits one below ceil(items / boxes), so the last items can never fit: the player feels the pigeonhole
+ * principle instead of being told it. A round scores by how close the fullest box ends to that unavoidable minimum.
+ */
 const ROUNDS = [
-  { items: 64, boxes: 21, story: "64 codons, 21 meanings" },
-  { items: 50, boxes: 7, story: "50 lab samples, 7 freezers" },
+  { items: 13, boxes: 4, story: "13 codons, 4 meanings" },
+  { items: 17, boxes: 5, story: "17 lab samples, 5 freezers" },
   { items: 23, boxes: 6, story: "23 mice, 6 cages" },
-  { items: 100, boxes: 30, story: "100 photons, 30 detectors" },
-  { items: 81, boxes: 9, story: "81 seeds, 9 pots" },
+  { items: 29, boxes: 7, story: "29 photons, 7 detectors" },
+  { items: 41, boxes: 10, story: "41 seeds, 10 pots" },
 ] as const;
 
 function Game() {
   const rounds = useRounds("codon-pigeonhole", ROUNDS.length);
   const setup = ROUNDS[rounds.round - 1] ?? ROUNDS[0];
-  const answer = guaranteedMax(setup.items, setup.boxes);
-  const [guess, setGuess] = useState(1);
-  const revealed = rounds.lastAward !== undefined;
+  return <GameRound key={rounds.round} rounds={rounds} items={setup.items} boxes={setup.boxes} story={setup.story} />;
+}
 
-  const assignment = useMemo(() => evenAssignment(setup.items, setup.boxes), [setup]);
-  const lv = useMemo(() => levels(assignment), [assignment]);
-  const cubes = useMemo<Item[]>(
-    () =>
-      revealed
-        ? assignment.map((box, i) => ({
-            position: slotPosition(box, lv[i] ?? 0, setup.boxes),
-            color: (lv[i] ?? 0) + 1 === answer ? "vermilion" : "skyBlue",
-            scale: 1,
-          }))
-        : [],
-    [revealed, assignment, lv, setup.boxes, answer],
-  );
+function GameRound({ rounds, items, boxes, story }: { rounds: Rounds; items: number; boxes: number; story: string }) {
+  const minimum = guaranteedMax(items, boxes);
+  const lid = minimum - 1;
+  const [placed, setPlaced] = useState<number[]>([]);
+  const [hovered, setHovered] = useState<number | undefined>(undefined);
+  const [forcedAt, setForcedAt] = useState<number | undefined>(undefined);
+  const binCounts = useMemo(() => counts(placed, boxes), [placed, boxes]);
+  const lv = useMemo(() => levels(placed), [placed]);
+  const left = items - placed.length;
+  const fullest = Math.max(0, ...binCounts);
+  const done = left === 0;
+  const over = useMemo(() => new Set(binCounts.flatMap((n, i) => (n > lid ? [i] : []))), [binCounts, lid]);
 
-  const submit = () => rounds.award(closenessScore(guess, answer, 3));
-  const next = () => {
-    rounds.next();
-    setGuess(1);
+  const drop = (box: number) => {
+    if (done) return;
+    const next = [...placed, box];
+    // The moment every box is at the lid while items remain, going over is forced.
+    if (forcedAt === undefined && binCounts.every((n) => n >= lid)) setForcedAt(placed.length);
+    setPlaced(next);
+    if (next.length === items) {
+      const most = Math.max(...counts(next, boxes));
+      rounds.award(100 - 35 * (most - minimum));
+    }
   };
+
+  const cubes = useMemo<Item[]>(() => {
+    const out: Item[] = placed.map((box, i) => ({
+      position: slotPosition(box, lv[i] ?? 0, boxes),
+      color: (lv[i] ?? 0) >= lid ? "vermilion" : "skyBlue",
+      scale: 1,
+    }));
+    if (!done) {
+      // The codon in hand floats over the box under the pointer, ready to drop.
+      const target = hovered ?? 0;
+      const [x, y, z] = slotPosition(target, (binCounts[target] ?? 0) + 1.6, boxes);
+      out.push({ position: [x, y, z], color: (binCounts[target] ?? 0) >= lid ? "vermilion" : "yellow", scale: hovered === undefined ? 0 : 1 });
+    }
+    return out;
+  }, [placed, lv, boxes, lid, done, hovered, binCounts]);
 
   return (
     <Sandbox
       stage={
         <Stage
-          label={revealed ? `Dealt as evenly as possible, the fullest box holds ${answer}.` : `${setup.items} items and ${setup.boxes} empty boxes.`}
-          camera={{ position: [0, 10, 11] }}
+          label={`${placed.length} of ${items} dropped into ${boxes} boxes; the fullest holds ${fullest}.`}
+          camera={{ position: [0, 11, 7.5] }}
           overlay={<GameHud rounds={rounds} />}
         >
-          <Redraw deps={[cubes, setup]} />
-          <FreeCamera target={[0, 0.8, 0]} />
+          <Redraw deps={[cubes, hovered]} />
+          <FreeCamera target={[0, 0.6, 0.3]} enabled={hovered === undefined} />
           <Items items={cubes} />
-          <Bins boxes={setup.boxes} {...(revealed && answer > 1 ? { lid: answer - 1 } : {})} />
+          <Bins boxes={boxes} lid={lid} highlight={over} onPick={drop} onHover={setHovered} hovered={done ? undefined : hovered} />
         </Stage>
       }
     >
       <p className={styles.challenge}>
-        <strong>{setup.story}.</strong> Deal them out however you like. What is the smallest the fullest box can be?
+        <strong>{story}.</strong> Click a box in the scene to drop the next one in. Keep every box under the yellow lid
+        ({lid} each).
       </p>
-      <Slider label="Your answer" value={guess} min={1} max={Math.min(setup.items, 20)} onChange={setGuess} />
-      {!revealed ? (
-        <ActionButton variant="primary" onClick={submit}>
-          Lock in {guess}
-        </ActionButton>
+      <Readout label="Left to place" value={String(left)} />
+      <Readout label="Fullest box" value={String(fullest)} tone={fullest > lid ? "invariant" : "plain"} />
+      {forcedAt !== undefined && !done ? (
+        <p className={styles.why}>
+          Every box is at the lid and {items - forcedAt} are still in your hand. {boxes} × {lid} = {boxes * lid} spaces for {items}{" "}
+          items: one has to go over.
+        </p>
+      ) : null}
+      {!done ? (
+        <div className={styles.binGrid} role="group" aria-label="Drop the next item into a box">
+          {binCounts.map((n, i) => (
+            <button key={i} type="button" data-over={n > lid} onClick={() => drop(i)}>
+              Box {i + 1}
+              <span>{n}</span>
+            </button>
+          ))}
+        </div>
       ) : (
         <>
-          <Readout label="Smallest possible fullest box" value={`⌈${setup.items} ÷ ${setup.boxes}⌉ = ${answer}`} tone="invariant" />
+          <Readout label="Lowest possible fullest box" value={`⌈${items} ÷ ${boxes}⌉ = ${minimum}`} tone="invariant" />
           <p className={styles.why}>
-            {setup.boxes} boxes of {answer - 1} hold only {setup.boxes * (answer - 1)}, fewer than {setup.items}, so some box must
-            reach {answer}. Dealing evenly shows {answer} is enough.
+            {fullest === minimum
+              ? `Perfect: ${minimum} is the best anyone can do. ${boxes} boxes of ${lid} hold only ${boxes * lid}.`
+              : `Your fullest box reached ${fullest}; spreading evenly keeps it at ${minimum}, and nobody can go lower.`}
           </p>
           {rounds.finished ? (
             <ActionButton variant="primary" onClick={rounds.restart}>
               Play again
             </ActionButton>
           ) : (
-            <ActionButton variant="primary" onClick={next}>
+            <ActionButton variant="primary" onClick={rounds.next}>
               {rounds.round === rounds.total ? "See final score" : "Next round"}
             </ActionButton>
           )}

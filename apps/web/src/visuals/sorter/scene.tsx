@@ -8,10 +8,12 @@ import { Label, PALETTE, type PaletteName, type Vec3 } from "../kit";
 export const CUBE = 0.42;
 export const STEP = 0.47;
 const BIN_SPACING_X = 1.55;
-const BIN_SPACING_Z = 1.7;
+const BIN_SPACING_Z = 2.1;
 
+/** Balanced rows of at most 7: 4 -> one row of 4, 10 -> 5 + 5, 21 -> 3 rows of 7. */
 export function binColumns(boxes: number): number {
-  return Math.min(7, Math.max(1, Math.ceil(Math.sqrt(boxes * 2))));
+  const rows = Math.max(1, Math.ceil(boxes / 7));
+  return Math.max(1, Math.ceil(boxes / rows));
 }
 
 /** Centre of box `index` on the floor, for a grid of `boxes` boxes. */
@@ -80,10 +82,14 @@ export interface BinsProps {
   /** Boxes to highlight (for example the ones holding the most items). */
   readonly highlight?: ReadonlySet<number>;
   readonly onPick?: (box: number) => void;
+  /** Called with the box under the pointer, or undefined when the pointer leaves all boxes. */
+  readonly onHover?: (box: number | undefined) => void;
+  /** The box under the pointer, drawn brighter. */
+  readonly hovered?: number | undefined;
 }
 
 /** Floor tiles for the boxes, optional labels, optional translucent lids. */
-export function Bins({ boxes, labels, reveal = 1, lid, lidOpacity = 0.35, highlight, onPick }: BinsProps) {
+export function Bins({ boxes, labels, reveal = 1, lid, lidOpacity = 0.35, highlight, onPick, onHover, hovered }: BinsProps) {
   const indices = useMemo(() => Array.from({ length: boxes }, (_, i) => i), [boxes]);
   if (reveal <= 0) return null;
   return (
@@ -106,6 +112,27 @@ export function Bins({ boxes, labels, reveal = 1, lid, lidOpacity = 0.35, highli
                 opacity={(hot ? 0.75 : 0.45) * reveal}
               />
             </mesh>
+            {onPick ? (
+              <mesh
+                position={[0, 1.4, 0]}
+                onClick={(e) => (e.stopPropagation(), onPick(i))}
+                {...(onHover
+                  ? {
+                      onPointerOver: (e: { stopPropagation(): void }) => (e.stopPropagation(), onHover(i)),
+                      onPointerOut: () => onHover(undefined),
+                    }
+                  : {})}
+              >
+                <boxGeometry args={[1.2, 2.8, 1.2]} />
+                <meshBasicMaterial transparent opacity={0} depthWrite={false} />
+              </mesh>
+            ) : null}
+            {hovered === i ? (
+              <mesh position={[0, 0.02, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+                <planeGeometry args={[1.25, 1.25]} />
+                <meshBasicMaterial color={PALETTE.skyBlue} transparent opacity={0.35} depthWrite={false} />
+              </mesh>
+            ) : null}
             {lid !== undefined && lid > 0 ? (
               <mesh position={[0, 0.04 + (lid * STEP) / 2, 0]}>
                 <boxGeometry args={[0.62, lid * STEP, 0.62]} />
@@ -114,7 +141,7 @@ export function Bins({ boxes, labels, reveal = 1, lid, lidOpacity = 0.35, highli
               </mesh>
             ) : null}
             {labels?.[i] ? (
-              <Label position={[0, 0.02, 0.78]} size={0.3} color={hot ? "vermilion" : "chalk"} opacity={reveal}>
+              <Label position={[0, 0.06, 0.8]} size={0.28} color={hot ? "vermilion" : "chalk"} opacity={reveal}>
                 {labels[i]}
               </Label>
             ) : null}

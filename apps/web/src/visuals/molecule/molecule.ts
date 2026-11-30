@@ -67,8 +67,9 @@ export const METHANOL: Molecule = {
     { id: 0, element: "C", position: [-0.45, 0, 0] },
     { id: 1, element: "O", position: [0.95, 0.1, 0] },
     { id: 2, element: "H", position: [-0.9, 1.0, 0.1] },
-    { id: 3, element: "H", position: [-0.95, -0.55, 0.8] },
-    { id: 4, element: "H", position: [-0.95, -0.5, -0.85] },
+    // Spread so no hydrogen hides behind another from the default front camera.
+    { id: 3, element: "H", position: [-0.7, -0.95, 0.55] },
+    { id: 4, element: "H", position: [-1.45, -0.25, -0.5] },
     { id: 5, element: "H", position: [1.4, 0.95, 0.2] },
   ],
   bonds: [
