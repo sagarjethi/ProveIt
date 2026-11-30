@@ -8,11 +8,18 @@ export interface CameraShot {
   readonly at: number;
   readonly position: Vec3;
   readonly target: Vec3;
+  /**
+   * How much this shot depends on the stage being wide: 1 (default) for a shot framed
+   * for a 16:10 stage, 0 for a tall or square subject that fits a narrow stage as it is.
+   * On a narrower stage the camera backs away in proportion.
+   */
+  readonly wide?: number;
 }
 
 export interface CameraPose {
   readonly position: Vec3;
   readonly target: Vec3;
+  readonly wide: number;
 }
 
 export interface CameraOptions {
@@ -33,9 +40,9 @@ export function cameraAt(shots: readonly CameraShot[], t: number, options: Camer
       throw new Error("Camera shots must be ordered by time.");
     }
   }
-  if (t <= first.at) return { position: first.position, target: first.target };
+  if (t <= first.at) return { position: first.position, target: first.target, wide: first.wide ?? 1 };
   const last = shots[shots.length - 1] as CameraShot;
-  if (t >= last.at) return { position: last.position, target: last.target };
+  if (t >= last.at) return { position: last.position, target: last.target, wide: last.wide ?? 1 };
 
   let i = 0;
   while (t >= (shots[i + 1] as CameraShot).at) i++;
@@ -63,7 +70,7 @@ export function cameraAt(shots: readonly CameraShot[], t: number, options: Camer
     target[1] + radius * Math.cos(polar),
     target[2] + radius * Math.sin(polar) * Math.cos(azimuth),
   ];
-  return { position, target };
+  return { position, target, wide: lerp(a.wide ?? 1, b.wide ?? 1, k) };
 }
 
 function toSpherical(position: Vec3, target: Vec3) {

@@ -1,11 +1,11 @@
-import { use, useEffect, useMemo } from "react";
+import { use, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { Problem, ProblemId } from "../problems/catalog";
 import { VISUALS } from "../problems/visuals";
 import { startTimeFromHash, type Mode } from "../shell/router";
 import type { VisualModule } from "../visuals/kit";
 import type { SectionProps } from "./ProblemPage";
-import { beatAt, InspectorSlot, PlayerRedraw, Scrubber, Stage, usePlayer, usePlayerValue, useReducedMotion } from "../visuals/kit";
+import { beatAt, findBeat, InspectorSlot, PlayerRedraw, Toggle, useNarrator, Scrubber, Stage, usePlayer, usePlayerValue, useReducedMotion } from "../visuals/kit";
 import styles from "./ProblemPage.module.css";
 
 const titleCase = (id: string) => id.charAt(0).toUpperCase() + id.slice(1).replace(/-/g, " ");
@@ -68,6 +68,55 @@ function ExplainSection({ problem, visual, inspector }: SectionProps) {
     else if (!reducedMotion) player.getState().play();
   }, [player, reducedMotion]);
   const beatId = usePlayerValue(player, (s) => beatAt(s.timeline, s.time).beat.id);
+
+  // Read aloud: each beat's text is spoken as the beat starts. If the voice is still
+  // going when the beat would end, the timeline waits for it, so words and picture stay together.
+  const narrator = useNarrator();
+  const [readAloud, setReadAloud] = useState(false);
+  const { speak, stop } = narrator;
+  const spoken = useRef<string | null>(null);
+  const talking = useRef(false);
+  const waiting = useRef(false);
+  useEffect(() => {
+    if (!readAloud) return;
+    const speakBeat = (id: string) => {
+      const text = problem.narrative.beats.find((b) => b.id === id);
+      spoken.current = id;
+      if (!text) return;
+      talking.current = true;
+      speak([text.caption, ...text.body].join(" "), () => {
+        talking.current = false;
+        if (waiting.current) {
+          waiting.current = false;
+          player.getState().play();
+        }
+      });
+    };
+    const follow = () => {
+      const state = player.getState();
+      const at = beatAt(state.timeline, state.time);
+      if (at.beat.id === spoken.current) return;
+      const previous = spoken.current ? findBeat(state.timeline, spoken.current) : undefined;
+      const rolledOver = previous !== undefined && state.playing && at.beat.index === previous.index + 1 && at.seconds < 0.4;
+      if (rolledOver && talking.current) {
+        waiting.current = true;
+        state.pause();
+        state.seek(previous.end - 0.01);
+        return;
+      }
+      waiting.current = false;
+      speakBeat(at.beat.id);
+    };
+    follow();
+    const unsubscribe = player.subscribe(follow);
+    return () => {
+      unsubscribe();
+      stop();
+      spoken.current = null;
+      talking.current = false;
+      waiting.current = false;
+    };
+  }, [readAloud, player, problem, speak, stop]);
   const index = Math.max(0, problem.narrative.beats.findIndex((b) => b.id === beatId));
   const beat = problem.narrative.beats[index];
   const beatNames = useMemo(() => Object.fromEntries(beats.map((b) => [b.id, titleCase(b.id)])), [beats]);
@@ -93,6 +142,7 @@ function ExplainSection({ problem, visual, inspector }: SectionProps) {
                 Part {index + 1} of {beats.length}: {titleCase(beatId)}
               </h2>
               {beat?.body.map((line) => <p key={line}>{line}</p>)}
+              {narrator.supported ? <Toggle label="Read aloud" checked={readAloud} onChange={setReadAloud} /> : null}
             </section>,
             inspector,
           )

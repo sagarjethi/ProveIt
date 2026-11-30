@@ -14,8 +14,8 @@ export function Explore() {
   return (
     <Sandbox
       stage={
-        <Stage label={`A square of ${n} by ${n} blocks built from ${n} L-shaped layers`} camera={{ position: [0, 0, 16] }}>
-          <FreeCamera minDistance={8} maxDistance={30} maxPolarAngle={Math.PI} />
+        <Stage label={`A square of ${n} by ${n} blocks built from ${n} L-shaped layers`} camera={{ position: [0, 0, 14] }}>
+          <FreeCamera wide={false} minDistance={6} maxDistance={30} maxPolarAngle={Math.PI} />
           <Redraw deps={[n, why]} />
           <GnomonSquare n={n} cell={SPAN / n} highlight={why ? n : 0} />
         </Stage>

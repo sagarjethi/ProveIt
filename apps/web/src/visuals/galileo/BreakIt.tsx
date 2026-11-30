@@ -23,8 +23,8 @@ export function BreakIt({ challenge, honesty }: BreakItProps) {
   return (
     <Sandbox
         stage={
-          <Stage label={`Square for n = ${n}`} camera={{ position: [0, 0, 16] }}>
-            <FreeCamera minDistance={8} maxDistance={30} maxPolarAngle={Math.PI} />
+          <Stage label={`Square for n = ${n}`} camera={{ position: [0, 0, 14] }}>
+            <FreeCamera wide={false} minDistance={6} maxDistance={30} maxPolarAngle={Math.PI} />
             <Redraw deps={[drawn]} />
             <GnomonSquare n={drawn} cell={SPAN / drawn} highlight={drawn} />
           </Stage>

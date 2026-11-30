@@ -41,6 +41,16 @@ describe("cameraAt", () => {
     expect(cameraAt(wrap, 0.5).position[2]).toBeLessThan(-9.9);
   });
 
+  it("blends how much a shot depends on a wide stage", () => {
+    const mixed: CameraShot[] = [
+      { at: 0, position: [0, 0, 10], target: [0, 0, 0], wide: 0 },
+      { at: 2, position: [0, 0, 10], target: [0, 0, 0] },
+    ];
+    expect(cameraAt(mixed, 0).wide).toBe(0);
+    expect(cameraAt(mixed, 1).wide).toBeCloseTo(0.5);
+    expect(cameraAt(mixed, 5).wide).toBe(1);
+  });
+
   it("rejects empty and unordered paths", () => {
     expect(() => cameraAt([], 0)).toThrow();
     expect(() => cameraAt([shots[2] as CameraShot, shots[0] as CameraShot], 0)).toThrow(/ordered/);

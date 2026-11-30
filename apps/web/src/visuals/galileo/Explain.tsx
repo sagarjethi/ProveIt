@@ -34,11 +34,11 @@ function shotsFor(timeline: Timeline): CameraShot[] {
   const liftBeat = findBeat(timeline, "lift");
   const claimBeat = findBeat(timeline, "claim");
   return [
-    { at: 0, position: [-14, 1, 15], target: [RULER_X + 0.4, 0, 0] },
-    { at: liftBeat.start, position: [-14, 1, 15], target: [RULER_X + 0.4, 0, 0] },
-    { at: liftBeat.start + liftBeat.duration * 0.7, position: [-2.2, 0, 15], target: [-2.2, 0, 0] },
-    { at: claimBeat.start, position: [-1.6, -0.6, 13], target: [-1.6, -0.6, 0] },
-    { at: claimBeat.start + claimBeat.duration * 0.6, position: [1, -0.3, 13], target: [1, -0.3, 0] },
+    { at: 0, position: [-14, 1, 15], target: [RULER_X + 0.4, 0, 0], wide: 0 },
+    { at: liftBeat.start, position: [-14, 1, 15], target: [RULER_X + 0.4, 0, 0], wide: 0 },
+    { at: liftBeat.start + liftBeat.duration * 0.7, position: [-2.2, 0, 15], target: [-2.2, 0, 0], wide: 0 },
+    { at: claimBeat.start, position: [-1.6, -0.6, 13], target: [-1.6, -0.6, 0], wide: 0 },
+    { at: claimBeat.start + claimBeat.duration * 0.6, position: [1, -0.3, 13], target: [1, -0.3, 0], wide: 0 },
   ];
 }
 
@@ -119,7 +119,7 @@ export function Explain({ player, reducedMotion }: ExplainProps) {
               <sphereGeometry args={[0.2, 24, 16]} />
               <meshStandardMaterial color={PALETTE.chalk} transparent opacity={0.3 * fadeRuler} />
             </mesh>
-            <Label position={[RULER_X - 1.1, rulerY(distanceFallen(tick)), 0]} size={0.26} color="slate" opacity={fadeRuler} anchorX="right">
+            <Label position={[RULER_X - 0.9, rulerY(distanceFallen(tick)), 0]} size={0.34} color="chalk" opacity={fadeRuler * 0.65} anchorX="right">
               {`tick ${tick}`}
             </Label>
           </group>
@@ -142,7 +142,7 @@ export function Explain({ player, reducedMotion }: ExplainProps) {
         return (
           <group key={k}>
             <Line points={[[RULER_X + 0.6, from, 0], [RULER_X + 0.6, lerp(from, to, shown), 0]]} color={gnomonColor(k)} lineWidth={5} />
-            <Label position={[RULER_X + 1.2, (from + to) / 2, 0]} size={0.42} color={k % 2 === 1 ? "orange" : "skyBlue"} opacity={shown}>
+            <Label position={[RULER_X + 1.2, (from + to) / 2, 0]} size={0.52} color={k % 2 === 1 ? "orange" : "skyBlue"} opacity={shown}>
               {odd(k)}
             </Label>
           </group>

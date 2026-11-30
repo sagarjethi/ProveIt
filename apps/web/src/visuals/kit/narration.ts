@@ -36,8 +36,11 @@ export interface Narrator {
   readonly supported: boolean;
   /** True while an utterance is being spoken. */
   readonly speaking: boolean;
-  /** Speak `text`, replacing anything being spoken. `onEnd` fires only if it finishes naturally. */
-  speak(text: string, onEnd?: () => void): void;
+  /**
+   * Speak `text`, replacing anything being spoken. `onDone` fires when this utterance ends
+   * on its own (`true`) or fails (`false`); it does not fire when it is replaced or stopped.
+   */
+  speak(text: string, onDone?: (finished: boolean) => void): void;
   stop(): void;
 }
 
@@ -57,7 +60,7 @@ export function useNarrator(): Narrator {
     setSpeaking(false);
   }, []);
 
-  const speak = useCallback((text: string, onEnd?: () => void) => {
+  const speak = useCallback((text: string, onDone?: (finished: boolean) => void) => {
     if (!narrationSupported()) return;
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(forSpeech(text));
@@ -69,7 +72,7 @@ export function useNarrator(): Narrator {
       if (current.current !== utterance) return;
       current.current = null;
       setSpeaking(false);
-      if (natural) onEnd?.();
+      onDone?.(natural);
     };
     utterance.onend = () => finish(true);
     utterance.onerror = () => finish(false);

@@ -135,10 +135,11 @@ export function CameraRig({ player, shots, cut = false }: CameraRigProps) {
   const camera = useThree((s) => s.camera);
   const invalidate = useThree((s) => s.invalidate);
   const { zoom } = useContext(StageViewContext);
-  const fit = useThree((s) => fitFactor(s.size.width, s.size.height)) / zoom;
+  const narrow = useThree((s) => fitFactor(s.size.width, s.size.height));
   useLayoutEffect(() => {
     const options: CameraOptions = { cut };
-    const { position, target } = cameraAt(shots, time, options);
+    const { position, target, wide } = cameraAt(shots, time, options);
+    const fit = (1 + (narrow - 1) * wide) / zoom;
     camera.position.set(
       target[0] + (position[0] - target[0]) * fit,
       target[1] + (position[1] - target[1]) * fit,
@@ -147,7 +148,7 @@ export function CameraRig({ player, shots, cut = false }: CameraRigProps) {
     camera.lookAt(...target);
     camera.updateProjectionMatrix();
     invalidate();
-  }, [camera, invalidate, shots, time, cut, fit]);
+  }, [camera, invalidate, shots, time, cut, narrow, zoom]);
   return null;
 }
 
@@ -155,6 +156,8 @@ export interface FreeCameraProps {
   readonly target?: Vec3;
   readonly minDistance?: number;
   readonly maxDistance?: number;
+  /** False for a tall or square subject that fits a narrow stage without backing away. Default true. */
+  readonly wide?: boolean;
   /** Keep the camera above the floor by default. */
   readonly maxPolarAngle?: number;
   readonly enabled?: boolean;
@@ -167,11 +170,12 @@ export function FreeCamera({
   maxDistance = 200,
   maxPolarAngle = Math.PI / 2,
   enabled = true,
+  wide = true,
 }: FreeCameraProps) {
   const camera = useThree((s) => s.camera);
   const invalidate = useThree((s) => s.invalidate);
   const view = useContext(StageViewContext);
-  const fit = useThree((s) => fitFactor(s.size.width, s.size.height));
+  const fit = useThree((s) => (wide ? fitFactor(s.size.width, s.size.height) : 1));
   const controls = useRef<{ reset(): void } | null>(null);
   // Distance multiplier currently applied on top of the scene's own camera position.
   const applied = useRef(1);
