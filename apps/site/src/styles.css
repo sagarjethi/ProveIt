@@ -96,9 +96,57 @@ body {
   height: 26px;
 }
 
-/* ---------- hero: the 3D square fills the art band ---------- */
+/* ---------- hero: copy left, framed 3D stage right ---------- */
+
+.hero {
+  min-height: 100svh;
+  align-items: center;
+  padding: 112px 0 64px;
+}
+
+.hero__grid {
+  display: grid;
+  gap: 40px;
+  align-items: center;
+}
+
+@media (min-width: 1000px) {
+  .hero__grid {
+    grid-template-columns: 1fr 1.05fr;
+    gap: 64px;
+  }
+}
+
+.hero__title {
+  font-size: clamp(3.25rem, 7vw, 6.25rem);
+  line-height: 0.94;
+  margin-bottom: 28px;
+}
+
+.hero__copy .lead {
+  max-width: 30rem;
+}
+
+.hero__visual {
+  margin: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+.hero__label {
+  padding: 16px 20px 0;
+  color: var(--ink-3);
+}
+
+.hero__stage {
+  position: relative;
+  min-height: 0;
+  aspect-ratio: 1 / 0.86;
+}
 
 .hero__stage canvas {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100% !important;
   height: 100% !important;
@@ -110,26 +158,112 @@ body {
   height: 100%;
 }
 
-.hero__meta {
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
+.hero__readout {
+  display: grid;
+  gap: 14px;
+  padding: 18px 20px 20px;
+  border-top: 1px solid var(--line);
 }
 
-.hero__sum span {
+.hero__chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero__chip {
+  display: grid;
+  place-items: center;
+  min-width: 40px;
+  height: 40px;
+  padding: 0 6px;
+  border-radius: calc(var(--radius) * 0.75);
+  border: 1px solid var(--line-strong);
+  color: var(--ink-3);
+  font: 700 1.125rem var(--font-display);
+  font-variant-numeric: tabular-nums;
+  transition:
+    background-color 0.35s,
+    color 0.35s,
+    border-color 0.35s,
+    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero__chip.is-on {
+  background: var(--tone);
+  border-color: var(--tone);
+  color: var(--bg);
+  transform: translateY(-2px);
+}
+
+.hero__total {
+  margin-left: 6px;
+  font: 600 1.25rem var(--font-display);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-2);
+}
+
+.hero__total b {
+  color: var(--ink);
+}
+
+.hero__total span {
   color: var(--ink-3);
   transition: color 0.4s;
 }
 
-.hero__sum span.is-on {
+.hero__total span.is-on {
   color: var(--ink);
+}
+
+.hero__status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.hero__check {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-text);
+  color: var(--ink-3);
+}
+
+.hero__tick {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  color: transparent;
+  font-size: 0.875rem;
+  font-weight: 800;
+  transition:
+    background-color 0.35s,
+    color 0.35s,
+    border-color 0.35s;
+}
+
+.hero__check.is-on {
+  color: var(--ink);
+}
+
+.hero__check.is-on .hero__tick {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--bg);
 }
 
 .hero__replay {
   background: none;
   border: 0;
   padding: 0;
-  font: inherit;
+  font: 500 0.875rem var(--font-mono);
   color: var(--ink-2);
   text-decoration: underline;
   text-underline-offset: 4px;
@@ -138,6 +272,25 @@ body {
 
 .hero__replay:disabled {
   visibility: hidden;
+}
+
+@media (max-width: 999px) {
+  .hero {
+    min-height: 0;
+    padding-top: 104px;
+  }
+
+  .hero__stage {
+    aspect-ratio: 1 / 0.8;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__chip {
+    min-width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
 }
 
 /* ---------- sticky steps: live panes instead of screenshots ---------- */
@@ -555,19 +708,5 @@ body {
   .mock__chip {
     width: 46px;
     height: 46px;
-  }
-}
-
-/* Phones and small tablets: the 3D band gets its own height and the text starts below it. */
-@media (max-width: 899px) {
-  .hero {
-    min-height: 0;
-    align-items: flex-start;
-    padding-top: calc(72px + min(44vh, 340px) + 28px);
-  }
-
-  .hero__art {
-    bottom: auto;
-    height: min(44vh, 340px);
   }
 }

@@ -4,6 +4,7 @@ import {
   Color,
   DirectionalLight,
   EdgesGeometry,
+  GridHelper,
   Group,
   LineBasicMaterial,
   LineSegments,
@@ -88,6 +89,11 @@ export class GnomonScene {
     this.scene.add(sun);
 
     this.buildBlocks();
+    // A faint floor grid, one cell per cube, so the falling layers have somewhere to land.
+    const line = new Color(token("--line-strong", "#3b466b"));
+    const floor = new GridHelper(8 * (1 + GAP), 8, line, line);
+    floor.position.y = -0.51;
+    this.rig.add(floor);
     this.scene.add(this.rig);
 
     this.camera.position.set(9, 7.5, 9);
@@ -209,7 +215,7 @@ export class GnomonScene {
     this.renderer.setSize(w, h, false);
     const aspect = w / h;
     // Fit the square plus the drop height, whichever way the frame is shaped.
-    const fit = 4.1;
+    const fit = 4.4;
     const half = aspect > 1 ? fit : fit / Math.min(1, aspect * 1.1);
     this.camera.left = -half * aspect;
     this.camera.right = half * aspect;
