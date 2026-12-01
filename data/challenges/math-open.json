@@ -1,0 +1,4263 @@
+{
+  "batch": "math-open",
+  "collectedAt": "2026-12-01",
+  "challenges": [
+    {
+      "id": "twin-prime-conjecture",
+      "title": "Twin prime conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Are there infinitely many pairs of primes that differ by 2, like 11 and 13 or 17 and 19? Nobody knows, although we do know that some fixed gap repeats forever.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/TwinPrimes.twin_primes"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/TwinPrimes.twin_primes"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/TwinPrimes.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/TwinPrimes.lean"
+      },
+      "tags": [
+        "primes",
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/TwinPrimes.twin_primes"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Twin_prime"
+        }
+      ]
+    },
+    {
+      "id": "goldbach-conjecture",
+      "title": "Goldbach's conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Can every even number bigger than 2 be written as the sum of two primes, like 10 = 3 + 7? It has been checked by computer to enormous sizes but never proved.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/GoldbachConjecture.goldbach"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/GoldbachConjecture.goldbach"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/GoldbachConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/GoldbachConjecture.lean"
+      },
+      "tags": [
+        "primes",
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/GoldbachConjecture.goldbach"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Goldbach's_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "legendre-conjecture",
+      "title": "Legendre's conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Is there always at least one prime number between two consecutive perfect squares, such as between 25 and 36?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/LegendreConjecture.legendre_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/LegendreConjecture.legendre_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LegendreConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LegendreConjecture.lean"
+      },
+      "tags": [
+        "primes",
+        "live-agents"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/LegendreConjecture.legendre_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Legendre's_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "andrica-conjecture",
+      "title": "Andrica's conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "The square roots of any two consecutive primes are always less than 1 apart. It limits how big the gaps between primes can grow.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Andrica.andrica_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Andrica.andrica_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Andrica.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Andrica.lean"
+      },
+      "tags": [
+        "primes",
+        "prime-gaps"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Andrica.andrica_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Andrica's_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "brocard-conjecture",
+      "title": "Brocard's conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Between the squares of two consecutive primes (from 3 and 5 onward), there are always at least four primes.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Brocard.brocard_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Brocard.brocard_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BrocardConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BrocardConjecture.lean"
+      },
+      "tags": [
+        "primes",
+        "live-agents"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Brocard.brocard_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Brocard's_conjecture",
+          "note": "Changed 'from 2 and 3 onward' to 'from 3 and 5 onward': between 4 and 9 there are only two primes; the Left to Solve statement starts at n >= 2."
+        }
+      ]
+    },
+    {
+      "id": "abc-conjecture",
+      "title": "abc conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "When a + b = c for coprime whole numbers, c can rarely be much bigger than the product of the distinct primes dividing a, b and c. A claimed proof by Mochizuki is not accepted by most experts.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/ABC.abc"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/ABC.abc"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/ABC.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/ABC.lean"
+      },
+      "tags": [
+        "diophantine",
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/ABC.abc"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Abc_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "bunyakovsky-conjecture",
+      "title": "Bunyakovsky conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "A polynomial in one variable that has no obvious reason to avoid primes, such as n squared plus 1, should produce infinitely many primes.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Bunyakovsky.bunyakovsky_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Bunyakovsky.bunyakovsky_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Bunyakovsky.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Bunyakovsky.lean"
+      },
+      "tags": [
+        "primes",
+        "polynomials"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Bunyakovsky.bunyakovsky_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Bunyakovsky_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "schinzel-hypothesis-h",
+      "title": "Schinzel's hypothesis H",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Several polynomials with no obvious obstruction should all be prime at the same input infinitely often. It contains the twin prime conjecture as a special case.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Schinzel.schinzel_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Schinzel.schinzel_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Schinzel.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Schinzel.lean"
+      },
+      "tags": [
+        "primes",
+        "polynomials"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Schinzel.schinzel_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Schinzel's_hypothesis_H"
+        }
+      ]
+    },
+    {
+      "id": "first-hardy-littlewood-conjecture",
+      "title": "First Hardy-Littlewood conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Predicts exactly how often prime patterns such as twin primes appear, with a precise counting formula.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/HardyLittlewood.first_hardy_littlewood_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/HardyLittlewood.first_hardy_littlewood_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/HardyLittlewood.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/HardyLittlewood.lean"
+      },
+      "tags": [
+        "primes",
+        "prime-patterns"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/HardyLittlewood.first_hardy_littlewood_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/First_Hardy%E2%80%93Littlewood_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "cramer-conjecture",
+      "title": "Cramer's conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "The gap after a prime p is never much bigger than the square of the logarithm of p. It bounds how long we can go without meeting a prime.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/CramerConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/CramerConjecture.lean"
+      },
+      "tags": [
+        "primes",
+        "prime-gaps",
+        "cryptography"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/CramerConjecture.cramer_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Cram%C3%A9r's_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "elliott-halberstam-conjecture",
+      "title": "Elliott-Halberstam conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Primes are spread evenly across remainder classes, even for very large moduli on average. It would push the known bounded prime gap down to 12.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/ElliottHalberstamConjecture.elliott_halberstam"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/ElliottHalberstamConjecture.elliott_halberstam"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/ElliottHalberstamConjecture.lean"
+      },
+      "tags": [
+        "primes",
+        "analytic-number-theory"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/ElliottHalberstamConjecture.elliott_halberstam"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Elliott%E2%80%93Halberstam_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "odd-perfect-number-conjecture",
+      "title": "Odd perfect numbers",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "A perfect number equals the sum of its proper divisors, like 6 = 1 + 2 + 3. Every known one is even: does an odd perfect number exist?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/PerfectNumbers.odd_perfect_number_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/PerfectNumbers.odd_perfect_number_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/PerfectNumbers.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/PerfectNumbers.lean"
+      },
+      "tags": [
+        "divisors",
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/PerfectNumbers.odd_perfect_number_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Perfect_number"
+        }
+      ]
+    },
+    {
+      "id": "infinitely-many-mersenne-primes",
+      "title": "Infinitely many Mersenne primes",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Are there infinitely many primes of the form 2 to the power p minus 1? These are the record-holding largest known primes.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Mersenne.infinitely_many_mersenne_primes"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Mersenne.infinitely_many_mersenne_primes"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Mersenne.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Mersenne.lean"
+      },
+      "tags": [
+        "primes"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Mersenne.infinitely_many_mersenne_primes"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Mersenne_prime"
+        }
+      ]
+    },
+    {
+      "id": "infinitely-many-fermat-primes",
+      "title": "Infinitely many Fermat primes",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Only five Fermat primes (3, 5, 17, 257, 65537) are known. Are there infinitely many numbers 2 to the 2 to the n, plus 1, that are prime?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Fermat.infinite_fermat_primes"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Fermat.infinite_fermat_primes"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Fermat.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Fermat.lean"
+      },
+      "tags": [
+        "primes"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Fermat.infinite_fermat_primes"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Fermat_number"
+        }
+      ]
+    },
+    {
+      "id": "infinitely-many-sophie-germain-primes",
+      "title": "Infinitely many Sophie Germain primes",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Are there infinitely many primes p for which 2p + 1 is also prime? Such pairs are used in cryptography.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Dickson.infinite_safe_primes"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Dickson.infinite_safe_primes"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Dickson.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Dickson.lean"
+      },
+      "tags": [
+        "primes",
+        "cryptography"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Dickson.infinite_safe_primes"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Safe_and_Sophie_Germain_primes"
+        }
+      ]
+    },
+    {
+      "id": "perfect-cuboid",
+      "title": "Perfect cuboid (perfect Euler brick)",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Is there a box whose edges, face diagonals and space diagonal all have whole-number lengths? Nobody has found one or shown none exists.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/EulerBrick.perfect_euler_brick_existence"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/EulerBrick.perfect_euler_brick_existence"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/EulerBrick.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/EulerBrick.lean"
+      },
+      "tags": [
+        "diophantine",
+        "geometry"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/EulerBrick.perfect_euler_brick_existence"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Euler_brick"
+        }
+      ]
+    },
+    {
+      "id": "magic-square-of-squares",
+      "title": "Magic square of squares",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Is there a 3 by 3 magic square whose nine entries are all different perfect squares?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/MagicSquares.exists_magic_square_squares"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/MagicSquares.exists_magic_square_squares"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/MagicSquares.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/MagicSquares.lean"
+      },
+      "tags": [
+        "recreational",
+        "live-agents"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/MagicSquares.exists_magic_square_squares"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Magic_square_of_squares"
+        }
+      ]
+    },
+    {
+      "id": "sum-of-three-cubes",
+      "title": "Sum of three cubes",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Every whole number that does not leave remainder 4 or 5 when divided by 9 should be a sum of three integer cubes. Huge searches found 33 and 42 only recently.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/SumOfThreeCubes.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/SumOfThreeCubes.lean"
+      },
+      "tags": [
+        "diophantine",
+        "compute",
+        "live-agents"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/SumOfThreeCubes.isSumOfThreeCubes_iff_mod_9"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Sums_of_three_cubes"
+        }
+      ]
+    },
+    {
+      "id": "singmaster-conjecture",
+      "title": "Singmaster's conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Apart from 1, no number appears more than a fixed number of times in Pascal's triangle. The record so far is 3003, which appears 8 times.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Singmaster.singmaster"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Singmaster.singmaster"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Singmaster.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Singmaster.lean"
+      },
+      "tags": [
+        "pascal-triangle"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Singmaster.singmaster"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Singmaster's_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "gilbreath-conjecture",
+      "title": "Gilbreath's conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Write the primes in a row, then repeatedly take absolute differences of neighbours. Every new row seems to start with 1.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Gilbreath.gilbreath_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Gilbreath.gilbreath_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Gilbreath.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Gilbreath.lean"
+      },
+      "tags": [
+        "primes"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Gilbreath.gilbreath_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Gilbreath's_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "lehmer-totient-problem",
+      "title": "Lehmer's totient problem",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Is there a composite number n such that the count of numbers below n coprime to it divides n minus 1? For primes it always does.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/LehmerTotient.lehmer_totient"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/LehmerTotient.lehmer_totient"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LehmerTotient.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LehmerTotient.lean"
+      },
+      "tags": [
+        "divisors"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/LehmerTotient.lehmer_totient"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Lehmer's_totient_problem"
+        }
+      ]
+    },
+    {
+      "id": "lehmer-mahler-measure-problem",
+      "title": "Lehmer's Mahler measure problem",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Is there a smallest possible size, above 1, for a measure of complexity of integer polynomials? Lehmer's 1933 polynomial still holds the record.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean"
+      },
+      "tags": [
+        "polynomials"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Lehmer's_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "littlewood-conjecture",
+      "title": "Littlewood conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Any two real numbers can be approximated simultaneously by fractions with the same denominator better than you would naively expect.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/LittlewoodConjecture.littlewood_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/LittlewoodConjecture.littlewood_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LittlewoodConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LittlewoodConjecture.lean"
+      },
+      "tags": [
+        "diophantine-approximation"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/LittlewoodConjecture.littlewood_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Littlewood_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "sierpinski-5-over-n-conjecture",
+      "title": "Sierpinski's 5/n conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Can 5/n be written as a sum of three unit fractions like 1/a + 1/b + 1/c for every n above 1?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/SierpinskiEgyptianFractionConjecture.sierpinski_egyptian_fraction_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/SierpinskiEgyptianFractionConjecture.sierpinski_egyptian_fraction_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/SierpinskiEgyptianFractionConjecture.lean"
+      },
+      "tags": [
+        "egyptian-fractions"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/SierpinskiEgyptianFractionConjecture.sierpinski_egyptian_fraction_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Straus_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "gauss-circle-problem",
+      "title": "Gauss circle problem",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "How many grid points lie inside a circle of radius r? About pi r squared, but how big is the error exactly?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/GaussCircleProblem.error_isBigO"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/GaussCircleProblem.error_isBigO"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/GaussCircleProblem.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/GaussCircleProblem.lean"
+      },
+      "tags": [
+        "lattice-points"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/GaussCircleProblem.error_isBigO"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Gauss_circle_problem"
+        }
+      ]
+    },
+    {
+      "id": "dirichlet-divisor-problem",
+      "title": "Dirichlet divisor problem",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "How accurately can we estimate the total number of divisors of all numbers up to x? The best possible error term is unknown.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/DirichletDivisorProblem.dirichlet_divisor_problem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/DirichletDivisorProblem.dirichlet_divisor_problem"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/DirichletDivisorProblem.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/DirichletDivisorProblem.lean"
+      },
+      "tags": [
+        "divisors",
+        "analytic-number-theory"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/DirichletDivisorProblem.dirichlet_divisor_problem"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Divisor_summatory_function"
+        }
+      ]
+    },
+    {
+      "id": "chowla-conjecture",
+      "title": "Chowla's conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Whether a number has an even or odd count of prime factors should behave like independent coin flips for neighbouring numbers.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean"
+      },
+      "tags": [
+        "randomness",
+        "analytic-number-theory"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/ChowlaLiouvilleConjecture.chowla_liouville_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean",
+          "note": "Unrefereed 2026 OpenAI work claims the ordinary two-point case; the general k-point statement is still open in formal-conjectures."
+        }
+      ]
+    },
+    {
+      "id": "montgomery-pair-correlation",
+      "title": "Montgomery's pair correlation conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "The zeros of the Riemann zeta function repel each other in the same way as energy levels of heavy atomic nuclei.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/MontgomeryPairCorrelationConjecture.lean"
+      },
+      "tags": [
+        "zeta-function",
+        "physics-link"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/MontgomeryPairCorrelationConjecture.montgomery_pair_correlation_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Montgomery's_pair_correlation_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "euler-mascheroni-irrational",
+      "title": "Is the Euler-Mascheroni constant irrational?",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "The constant 0.5772..., the limit gap between the harmonic series and the logarithm, has never been shown to be irrational.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Irrational.irrational_eulerMascheroniConstant"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Irrational.irrational_eulerMascheroniConstant"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Irrational.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Irrational.lean"
+      },
+      "tags": [
+        "constants",
+        "irrationality"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Irrational.irrational_eulerMascheroniConstant"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Euler's_constant"
+        }
+      ]
+    },
+    {
+      "id": "schanuel-conjecture",
+      "title": "Schanuel's conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "A sweeping statement about when numbers and their exponentials are algebraically independent. It would settle whether e + pi is irrational.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Schanuel.schanuel_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Schanuel.schanuel_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Schanuel.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Schanuel.lean"
+      },
+      "tags": [
+        "transcendence"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Schanuel.schanuel_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Schanuel's_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "four-exponentials-conjecture",
+      "title": "Four exponentials conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "If two pairs of numbers are each independent over the rationals, then at least one of the four products' exponentials is transcendental.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Exponentials.four_exponentials_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Exponentials.four_exponentials_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Exponentials.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Exponentials.lean"
+      },
+      "tags": [
+        "transcendence"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Exponentials.four_exponentials_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Four_exponentials_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "zeta-odd-values-irrational",
+      "title": "Irrationality of zeta at odd integers",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Apery proved zeta(3) is irrational in 1978. Are zeta(5), zeta(7) and the other odd zeta values irrational too?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/RiemannZetaValues.irrational_odd"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/RiemannZetaValues.irrational_odd"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/RiemannZetaValues.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/RiemannZetaValues.lean"
+      },
+      "tags": [
+        "constants",
+        "irrationality",
+        "zeta-function"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/RiemannZetaValues.irrational_odd"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Ap%C3%A9ry's_theorem"
+        }
+      ]
+    },
+    {
+      "id": "lonely-runner-conjecture",
+      "title": "Lonely runner conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Runners with different constant speeds circle a track. Each runner should at some moment be far from all the others, at least 1 over the number of runners.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/LonelyRunnerConjecture.lonely_runner_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/LonelyRunnerConjecture.lonely_runner_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean"
+      },
+      "tags": [
+        "diophantine-approximation",
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/LonelyRunnerConjecture.lonely_runner_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Lonely_runner_conjecture",
+          "note": "Wikipedia: proved for up to 13 runners by 2026; open in general."
+        }
+      ]
+    },
+    {
+      "id": "cohen-lenstra-heuristics",
+      "title": "Cohen-Lenstra heuristics",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Predicts how often the class groups of quadratic number fields have a given structure, as if they were random groups.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean"
+      },
+      "tags": [
+        "algebraic-number-theory",
+        "live-agents"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/CohenLenstraHeuristics.cohen_lenstra_imaginary_quadratic_p_sylow_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/CohenLenstraHeuristics.lean"
+        }
+      ]
+    },
+    {
+      "id": "fermat-catalan-conjecture",
+      "title": "Fermat-Catalan conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "The equation a^m + b^n = c^k with coprime bases and large exponents has only finitely many essentially different solutions.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/FermatCatalanConjecture.fermat_catalan"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/FermatCatalanConjecture.fermat_catalan"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/FermatCatalanConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/FermatCatalanConjecture.lean"
+      },
+      "tags": [
+        "diophantine"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/FermatCatalanConjecture.fermat_catalan"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Fermat%E2%80%93Catalan_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "euler-sum-of-powers",
+      "title": "Euler's sum of powers conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "Euler guessed that you need at least k k-th powers to add up to another k-th power. Counterexamples were found for 4th and 5th powers, but for 6th powers and higher nobody knows.",
+      "status": "partially-solved",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/EulerSumOfPowers.eulers_sum_of_powers_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/EulerSumOfPowers.eulers_sum_of_powers_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/EulerSumOfPowers.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/EulerSumOfPowers.lean"
+      },
+      "tags": [
+        "diophantine"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/EulerSumOfPowers.eulers_sum_of_powers_conjecture",
+          "note": "Left to Solve statement: false for k = 4 and k = 5, open for k >= 6."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Euler's_sum_of_powers_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "de-polignac-conjecture",
+      "title": "de Polignac's conjecture",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "For every even number k, there are infinitely many pairs of consecutive primes that are exactly k apart.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-de-polignac-s-conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-de-polignac-s-conjecture"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-de-polignac-s-conjecture.lean"
+      },
+      "tags": [
+        "primes",
+        "prime-gaps"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-de-polignac-s-conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Polignac's_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "lindelof-hypothesis",
+      "title": "Lindelof hypothesis",
+      "kind": "math",
+      "field": "Number theory",
+      "summary": "The Riemann zeta function grows slower than any power on the critical line. It is a weaker cousin of the Riemann hypothesis.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon.lean"
+      },
+      "tags": [
+        "zeta-function"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-lindelof-hypothesis-that-for-all-varepsilon-0-zeta-1-2-it-o-t-varepsilon"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Lindel%C3%B6f_hypothesis"
+        }
+      ]
+    },
+    {
+      "id": "union-closed-sets-conjecture",
+      "title": "Union-closed sets conjecture",
+      "kind": "math",
+      "field": "Combinatorics",
+      "summary": "If a family of sets contains the union of any two of its members, some element belongs to at least half of the sets. Since 2022 we know some element is in about 38 percent.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/UnionClosed.union_closed"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/UnionClosed.union_closed"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/UnionClosed.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/UnionClosed.lean"
+      },
+      "tags": [
+        "set-systems",
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/UnionClosed.union_closed"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Union-closed_sets_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "one-third-two-thirds-conjecture",
+      "title": "1/3-2/3 conjecture",
+      "kind": "math",
+      "field": "Combinatorics",
+      "summary": "In any partial ordering that is not a total order, some pair of elements comes out in either order with probability between 1/3 and 2/3.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/conjecture_1_3_to_2_3.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/conjecture_1_3_to_2_3.lean"
+      },
+      "tags": [
+        "orders",
+        "sorting"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/1%2F3%E2%80%932%2F3_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "hadamard-conjecture",
+      "title": "Hadamard conjecture",
+      "kind": "math",
+      "field": "Combinatorics",
+      "summary": "A square grid of +1s and -1s whose rows are all perpendicular should exist in every size divisible by 4. In August 2026 explicit ones were announced for all twelve missing sizes below 2000, including 668, but the general case is still open.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Hadamard.HadamardConjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Hadamard.HadamardConjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Hadamard.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Hadamard.lean"
+      },
+      "tags": [
+        "matrices",
+        "coding-theory"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Hadamard.HadamardConjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Hadamard_matrix",
+          "note": "Removed 'the smallest unknown size is 668': Wikipedia reports August 2026 constructions for all twelve previously unknown orders below 2000, including 668."
+        }
+      ]
+    },
+    {
+      "id": "dedekind-number-10",
+      "title": "The tenth Dedekind number",
+      "kind": "math",
+      "field": "Combinatorics",
+      "summary": "Dedekind numbers count monotone Boolean functions. The ninth was computed only in 2023; the tenth is unknown.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/DedekindNumber.Dedekind_10"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/DedekindNumber.Dedekind_10"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/DedekindNumber.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/DedekindNumber.lean"
+      },
+      "tags": [
+        "counting",
+        "compute"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/DedekindNumber.Dedekind_10"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Dedekind_number"
+        }
+      ]
+    },
+    {
+      "id": "wichmann-sparse-ruler-conjecture",
+      "title": "Wichmann's sparse ruler conjecture",
+      "kind": "math",
+      "field": "Combinatorics",
+      "summary": "A ruler with few marks can still measure every length up to its size. Wichmann's rulers are conjectured to be the best for all large sizes.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/SparseRuler.wichmann_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/SparseRuler.wichmann_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/SparseRuler.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/SparseRuler.lean"
+      },
+      "tags": [
+        "rulers"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/SparseRuler.wichmann_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Sparse_ruler"
+        }
+      ]
+    },
+    {
+      "id": "no-three-in-line-problem",
+      "title": "No-three-in-line problem",
+      "kind": "math",
+      "field": "Combinatorics",
+      "summary": "Can you always place 2n points on an n by n grid so that no three lie on a straight line?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Green72.green_72"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Green72.green_72"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/72.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/72.lean"
+      },
+      "tags": [
+        "grids",
+        "geometry"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Green72.green_72"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/No-three-in-line_problem"
+        }
+      ]
+    },
+    {
+      "id": "zarankiewicz-problem",
+      "title": "Zarankiewicz problem",
+      "kind": "math",
+      "field": "Combinatorics",
+      "summary": "How many edges can a bipartite graph have without containing a complete bipartite subgraph of a given size?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-zarankiewicz-problem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-zarankiewicz-problem"
+        }
+      ],
+      "lean": {
+        "formalized": false
+      },
+      "tags": [
+        "extremal"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-zarankiewicz-problem",
+          "note": "Left to Solve checked a refutation of a mis-stated Lean version; the original problem is still listed as unsolved on Wikipedia."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Zarankiewicz_problem"
+        }
+      ]
+    },
+    {
+      "id": "hadwiger-nelson-problem",
+      "title": "Hadwiger-Nelson problem",
+      "kind": "math",
+      "field": "Combinatorics",
+      "summary": "How many colours do you need to paint the plane so that no two points exactly 1 apart share a colour? The answer is known to be 6 or 7 after a 2026 machine-checked result, but which one is still open.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Erdos508.HadwigerNelsonProblem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Erdos508.HadwigerNelsonProblem"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/508.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/508.lean"
+      },
+      "tags": [
+        "coloring",
+        "geometry",
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Erdos508.HadwigerNelsonProblem",
+          "note": "formal-conjectures 508.lean records 6 <= chi(R^2) <= 7, citing a 2026 OpenAI preprint; Wikipedia still says 5, 6 or 7."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/508.lean",
+          "note": "Relies on an unrefereed 2026 OpenAI preprint with a Lean proof, adopted by formal-conjectures as research solved for the lower bound 6."
+        }
+      ]
+    },
+    {
+      "id": "graceful-tree-conjecture",
+      "title": "Graceful tree conjecture",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "Every tree can be numbered so that the differences along its edges are all different and cover 1 up to the number of edges.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/GracefulLabeling.graceful_tree_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/GracefulLabeling.graceful_tree_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/GracefulLabeling.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/GracefulLabeling.lean"
+      },
+      "tags": [
+        "trees",
+        "labeling"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/GracefulLabeling.graceful_tree_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Graceful_labeling"
+        }
+      ]
+    },
+    {
+      "id": "sumner-universal-tournament-conjecture",
+      "title": "Sumner's universal tournament conjecture",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "Every round-robin tournament with 2n - 2 players contains every oriented tree with n vertices.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/SumnerUniversalTournamentConjecture.sumner_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/SumnerUniversalTournamentConjecture.sumner_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/SumnerUniversalTournamentConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/SumnerUniversalTournamentConjecture.lean"
+      },
+      "tags": [
+        "tournaments",
+        "trees"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/SumnerUniversalTournamentConjecture.sumner_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Sumner's_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "graph-reconstruction-conjecture",
+      "title": "Graph reconstruction conjecture",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "A graph with at least 3 vertices is determined by the collection of graphs you get by deleting one vertex at a time.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/ReconstructionConjecture.reconstruction_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/ReconstructionConjecture.reconstruction_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/ReconstructionConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/ReconstructionConjecture.lean"
+      },
+      "tags": [
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/ReconstructionConjecture.reconstruction_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Reconstruction_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "lovasz-hamiltonian-path-conjecture",
+      "title": "Lovasz conjecture on vertex-transitive graphs",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "Every connected graph that looks the same from each vertex has a path visiting every vertex once.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/LovaszConjecture.lovasz_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/LovaszConjecture.lovasz_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LovaszConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LovaszConjecture.lean"
+      },
+      "tags": [
+        "hamiltonian",
+        "symmetry"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/LovaszConjecture.lovasz_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Lov%C3%A1sz_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "berge-fulkerson-conjecture",
+      "title": "Berge-Fulkerson conjecture",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "Every bridgeless cubic graph has six perfect matchings that together cover each edge exactly twice.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BergeFulkersonConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BergeFulkersonConjecture.lean"
+      },
+      "tags": [
+        "matchings"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/BergeFulkersonConjecture.berge_fulkerson_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Petersen's_theorem"
+        }
+      ]
+    },
+    {
+      "id": "total-coloring-conjecture",
+      "title": "Total coloring conjecture",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "The vertices and edges of a graph can be coloured together using at most the maximum degree plus 2 colours.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/TotalColoringConjecture.total_coloring_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/TotalColoringConjecture.total_coloring_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/TotalColoringConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/TotalColoringConjecture.lean"
+      },
+      "tags": [
+        "coloring"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/TotalColoringConjecture.total_coloring_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Total_coloring"
+        }
+      ]
+    },
+    {
+      "id": "tuza-conjecture",
+      "title": "Tuza's conjecture",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "If a graph has at most k triangles that share no edge, removing 2k edges is enough to destroy every triangle.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/TuzaConjecture.tuza_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/TuzaConjecture.tuza_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/TuzaConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/TuzaConjecture.lean"
+      },
+      "tags": [
+        "triangles"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/TuzaConjecture.tuza_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Tuza's_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "gyarfas-sumner-conjecture",
+      "title": "Gyarfas-Sumner conjecture",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "Graphs that avoid a fixed tree as an induced subgraph have chromatic number bounded by a function of their largest clique size.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/GyarfasSumnerConjecture.gyarfas_sumner_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/GyarfasSumnerConjecture.gyarfas_sumner_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/GyarfasSumnerConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/GyarfasSumnerConjecture.lean"
+      },
+      "tags": [
+        "coloring",
+        "trees"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/GyarfasSumnerConjecture.gyarfas_sumner_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Gy%C3%A1rf%C3%A1s%E2%80%93Sumner_conjecture",
+          "note": "Summary said 'bounded by their largest clique'; the conjecture (and the Left to Solve statement) says bounded by some function of the clique number."
+        }
+      ]
+    },
+    {
+      "id": "vizing-domination-conjecture",
+      "title": "Vizing's conjecture",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "The number of guards needed to watch a product of two graphs is at least the product of the numbers needed for each.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/VizingConjecture.vizing_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/VizingConjecture.vizing_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/VizingConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/VizingConjecture.lean"
+      },
+      "tags": [
+        "domination"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/VizingConjecture.vizing_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Vizing's_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "meyniel-conjecture",
+      "title": "Meyniel's conjecture",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "In the cops and robbers game on a graph with n vertices, about the square root of n cops always suffice to catch the robber.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/MeynielConjecture.meyniel_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/MeynielConjecture.meyniel_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/MeynielConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/MeynielConjecture.lean"
+      },
+      "tags": [
+        "games",
+        "live-agents"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/MeynielConjecture.meyniel_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Cop_number"
+        }
+      ]
+    },
+    {
+      "id": "hadwiger-covering-conjecture",
+      "title": "Hadwiger covering conjecture",
+      "kind": "math",
+      "field": "Geometry",
+      "summary": "Every convex body in n dimensions can be covered by at most 2 to the n smaller copies of itself, the number a cube needs. A November 2026 preprint with a Lean proof claims the 3-dimensional case.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-hadwiger-conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-hadwiger-conjecture"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-hadwiger-conjecture.lean"
+      },
+      "tags": [
+        "convex-geometry"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-hadwiger-conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Hadwiger_conjecture_(combinatorial_geometry)",
+          "note": "Wikipedia reports a November 2026 Lean-verified preprint for dimension 3; higher dimensions open. Equivalent to the illumination conjecture entry."
+        }
+      ]
+    },
+    {
+      "id": "cycle-double-cover-conjecture",
+      "title": "Cycle double cover conjecture",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "Every graph without a bridge has a list of cycles that uses each edge exactly twice. OpenAI released a claimed proof in July 2026 that is not yet reviewed.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-cycle-double-cover-conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-cycle-double-cover-conjecture"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-cycle-double-cover-conjecture.lean"
+      },
+      "tags": [
+        "cycles",
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-cycle-double-cover-conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Cycle_double_cover",
+          "note": "Wikipedia reports a July 2026 OpenAI preprint claiming a proof; status stays open pending review and the summary now mentions the claim."
+        }
+      ]
+    },
+    {
+      "id": "caccetta-haggkvist-conjecture",
+      "title": "Caccetta-Haggkvist conjecture",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "In a directed graph where every vertex has at least r outgoing edges, there is a short directed cycle, of length at most about n/r.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/opg-caccetta-haggkvist-conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/opg-caccetta-haggkvist-conjecture"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/opg-caccetta-haggkvist-conjecture.lean"
+      },
+      "tags": [
+        "directed-graphs"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/opg-caccetta-haggkvist-conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.openproblemgarden.org/op/caccetta_haggkvist_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "conway-thrackle-conjecture",
+      "title": "Conway's thrackle conjecture",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "If a graph is drawn so that every two edges meet exactly once, it has no more edges than vertices.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices.lean"
+      },
+      "tags": [
+        "drawings"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Thrackle"
+        }
+      ]
+    },
+    {
+      "id": "conway-99-graph",
+      "title": "Conway's 99-graph problem",
+      "kind": "math",
+      "field": "Graph theory",
+      "summary": "Is there a graph with 99 vertices in which every edge lies in exactly one triangle and every non-adjacent pair has exactly two common neighbours?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Conway99Graph.conway99Graph"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Conway99Graph.conway99Graph"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Conway99Graph.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Conway99Graph.lean"
+      },
+      "tags": [
+        "strongly-regular"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Conway99Graph.conway99Graph"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Conway's_99-graph_problem"
+        }
+      ]
+    },
+    {
+      "id": "inscribed-square-problem",
+      "title": "Inscribed square problem (Toeplitz)",
+      "kind": "math",
+      "field": "Geometry",
+      "summary": "Does every closed loop drawn in the plane without crossing itself pass through the four corners of some square?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/InscribedSquare.inscribed_square_problem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/InscribedSquare.inscribed_square_problem"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/InscribedSquare.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/InscribedSquare.lean"
+      },
+      "tags": [
+        "curves",
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/InscribedSquare.inscribed_square_problem"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Inscribed_square_problem"
+        }
+      ]
+    },
+    {
+      "id": "moser-worm-problem",
+      "title": "Moser's worm problem",
+      "kind": "math",
+      "field": "Geometry",
+      "summary": "What is the smallest area of a shape that can cover every curve of length 1, after moving it into place?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/MoserWorm.mosers_worm_problem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/MoserWorm.mosers_worm_problem"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/MoserWorm.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/MoserWorm.lean"
+      },
+      "tags": [
+        "covering"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/MoserWorm.mosers_worm_problem"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Moser's_worm_problem"
+        }
+      ]
+    },
+    {
+      "id": "rational-distance-problem",
+      "title": "Rational distance problem",
+      "kind": "math",
+      "field": "Geometry",
+      "summary": "Is there a point at a rational distance from all four corners of a unit square?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/RationalDistanceProblem.rational_distance_problem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/RationalDistanceProblem.rational_distance_problem"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/RationalDistanceProblem.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/RationalDistanceProblem.lean"
+      },
+      "tags": [
+        "rational-points"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/RationalDistanceProblem.rational_distance_problem"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Unit_square"
+        }
+      ]
+    },
+    {
+      "id": "borsuk-problem-dimension-4",
+      "title": "Borsuk's problem in dimension 4",
+      "kind": "math",
+      "field": "Geometry",
+      "summary": "Can every bounded shape in 4-dimensional space be cut into 5 pieces of smaller diameter? The conjecture fails in high dimensions, but 4 is open.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Borsuk.borsuk_conjecture.four"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Borsuk.borsuk_conjecture.four"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BorsukConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BorsukConjecture.lean"
+      },
+      "tags": [
+        "convex-geometry"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Borsuk.borsuk_conjecture.four"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Borsuk's_conjecture",
+          "note": "Wikipedia: counterexamples now start at dimension 63 (May 2026) with an OpenAI claim in dimension 9; dimension 4 remains open."
+        }
+      ]
+    },
+    {
+      "id": "kissing-number-problem",
+      "title": "Kissing number problem",
+      "kind": "math",
+      "field": "Geometry",
+      "summary": "How many equal balls can touch one central ball at once? The answer is known only in dimensions 1, 2, 3, 4, 8 and 24.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24.lean"
+      },
+      "tags": [
+        "packing",
+        "coding-theory"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Kissing_number"
+        }
+      ]
+    },
+    {
+      "id": "sphere-packing-other-dimensions",
+      "title": "Densest sphere packings in other dimensions",
+      "kind": "math",
+      "field": "Geometry",
+      "summary": "What is the densest way to stack equal balls? It is solved only in dimensions 1, 2, 3, 8 and 24.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-sphere-packing"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-sphere-packing"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-sphere-packing.lean"
+      },
+      "tags": [
+        "packing",
+        "coding-theory"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-sphere-packing"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Sphere_packing"
+        }
+      ]
+    },
+    {
+      "id": "kakeya-conjecture",
+      "title": "Kakeya conjecture",
+      "kind": "math",
+      "field": "Geometry",
+      "summary": "A set that contains a unit line segment pointing in every direction must be fully n-dimensional in size. Dimension 3 was settled in 2025; a 2026 OpenAI preprint claims all dimensions but is not yet reviewed.",
+      "status": "partially-solved",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Kakeya.kakeya_set_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Kakeya.kakeya_set_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Kakeya.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Kakeya.lean"
+      },
+      "tags": [
+        "harmonic-analysis"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Kakeya.kakeya_set_conjecture",
+          "note": "Left to Solve lists the 2D and 3D cases as known results; the general n-dimensional statement is open."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Kakeya_set",
+          "note": "Added the unrefereed 2026 OpenAI claim (Kakeya in all dimensions via local smoothing, with a Lean formalization); formal-conjectures still marks the general statement open, so status stays partially-solved."
+        }
+      ]
+    },
+    {
+      "id": "lebesgue-universal-covering-problem",
+      "title": "Lebesgue's universal covering problem",
+      "kind": "math",
+      "field": "Geometry",
+      "summary": "What is the smallest area of a shape that can cover every set of diameter 1?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-lebesgue-s-universal-covering-problem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-lebesgue-s-universal-covering-problem"
+        }
+      ],
+      "lean": {
+        "formalized": false
+      },
+      "tags": [
+        "covering"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-lebesgue-s-universal-covering-problem",
+          "note": "Left to Solve marks it open and still needing a Lean statement."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Lebesgue's_universal_covering_problem"
+        }
+      ]
+    },
+    {
+      "id": "kobon-triangle-problem",
+      "title": "Kobon triangle problem",
+      "kind": "math",
+      "field": "Geometry",
+      "summary": "How many non-overlapping triangles can k straight lines create in the plane?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-kobon-triangle-problem-on-triangles-in-line-arrangements"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-kobon-triangle-problem-on-triangles-in-line-arrangements"
+        }
+      ],
+      "lean": {
+        "formalized": false
+      },
+      "tags": [
+        "recreational",
+        "arrangements"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-kobon-triangle-problem-on-triangles-in-line-arrangements",
+          "note": "Left to Solve checked a proof of a mis-stated Lean version; the original problem is still listed as unsolved on Wikipedia."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Kobon_triangle_problem"
+        }
+      ]
+    },
+    {
+      "id": "illumination-conjecture",
+      "title": "Illumination conjecture",
+      "kind": "math",
+      "field": "Geometry",
+      "summary": "Any convex body in n dimensions can be lit up from outside by at most 2 to the n lights, the number a cube needs. It is equivalent to the Hadwiger covering conjecture.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wpc-illumination-conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wpc-illumination-conjecture"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wpc-illumination-conjecture.lean"
+      },
+      "tags": [
+        "convex-geometry"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wpc-illumination-conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Hadwiger_conjecture_(combinatorial_geometry)",
+          "note": "Wikipedia treats this as an equivalent form of the Hadwiger covering conjecture (also listed in this file); the summary now says so."
+        }
+      ]
+    },
+    {
+      "id": "invariant-subspace-problem",
+      "title": "Invariant subspace problem",
+      "kind": "math",
+      "field": "Analysis",
+      "summary": "Does every bounded linear operator on a separable complex Hilbert space of dimension at least 2 send some nontrivial closed subspace into itself?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/InvariantSubspaceProblem.Invariant_subspace_problem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/InvariantSubspaceProblem.Invariant_subspace_problem"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean"
+      },
+      "tags": [
+        "operators",
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/InvariantSubspaceProblem.Invariant_subspace_problem"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Invariant_subspace_problem"
+        }
+      ]
+    },
+    {
+      "id": "bloch-constant",
+      "title": "Exact value of Bloch's constant",
+      "kind": "math",
+      "field": "Analysis",
+      "summary": "Bloch's constant measures the largest disc a nice complex function must cover one-to-one. Its exact value has been conjectured since 1938 but not proved.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Bloch.blochConstant_exact_value"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Bloch.blochConstant_exact_value"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Bloch.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Bloch.lean"
+      },
+      "tags": [
+        "complex-analysis",
+        "constants"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Bloch.blochConstant_exact_value"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Bloch's_theorem_(complex_analysis)"
+        }
+      ]
+    },
+    {
+      "id": "jacobian-conjecture",
+      "title": "Jacobian conjecture in two variables",
+      "kind": "math",
+      "field": "Algebra",
+      "summary": "If a polynomial map of the plane has a constant nonzero Jacobian determinant, must it have a polynomial inverse? A 2026 counterexample disproved the claim in three or more variables, so only two variables remain open.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/JacobianConjecture.jacobian_conjecture_two_variables"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/JacobianConjecture.jacobian_conjecture_two_variables"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/JacobianConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/JacobianConjecture.lean"
+      },
+      "tags": [
+        "polynomials",
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/JacobianConjecture.jacobian_conjecture_two_variables"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Jacobian_conjecture",
+          "note": "Title and summary now name the two-variable case (the Left to Solve statement); Wikipedia reports a July 2026 three-variable counterexample, so the general conjecture is false."
+        }
+      ]
+    },
+    {
+      "id": "inverse-galois-problem",
+      "title": "Inverse Galois problem",
+      "kind": "math",
+      "field": "Algebra",
+      "summary": "Does every finite group appear as the symmetry group of some field extension of the rational numbers?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/InverseGalois.inverse_galois_problem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/InverseGalois.inverse_galois_problem"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/InverseGalois.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/InverseGalois.lean"
+      },
+      "tags": [
+        "groups",
+        "fields",
+        "famous"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/InverseGalois.inverse_galois_problem"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Inverse_Galois_problem"
+        }
+      ]
+    },
+    {
+      "id": "kaplansky-idempotent-conjecture",
+      "title": "Kaplansky's idempotent conjecture",
+      "kind": "math",
+      "field": "Algebra",
+      "summary": "In the group ring of a torsion-free group over a field, the only elements equal to their own square should be 0 and 1. A 2026 Lean-checked proof settled characteristic zero; fields of positive characteristic are still open.",
+      "status": "partially-solved",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Kaplansky.idempotent_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Kaplansky.idempotent_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Kaplansky.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Kaplansky.lean"
+      },
+      "tags": [
+        "group-rings"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Kaplansky.idempotent_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Kaplansky.lean",
+          "note": "Status open -> partially-solved: formal-conjectures marks the characteristic-zero variant research solved (OpenAI Lean proof, 2026) while the general statement stays open."
+        }
+      ]
+    },
+    {
+      "id": "andrews-curtis-conjecture",
+      "title": "Andrews-Curtis conjecture",
+      "kind": "math",
+      "field": "Algebra",
+      "summary": "Every balanced presentation of the trivial group can be simplified to the obvious one using a small set of moves.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/AndrewsCurtis.andrews_curtis_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/AndrewsCurtis.andrews_curtis_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/AndrewsCurtis.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/AndrewsCurtis.lean"
+      },
+      "tags": [
+        "groups",
+        "topology"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/AndrewsCurtis.andrews_curtis_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Andrews%E2%80%93Curtis_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "bing-borsuk-conjecture",
+      "title": "Bing-Borsuk conjecture",
+      "kind": "math",
+      "field": "Topology",
+      "summary": "Every n-dimensional homogeneous absolute neighbourhood retract is a manifold.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/BingBorsuk.bing_borsuk_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/BingBorsuk.bing_borsuk_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BingBorsuk.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BingBorsuk.lean"
+      },
+      "tags": [
+        "manifolds"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/BingBorsuk.bing_borsuk_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Bing%E2%80%93Borsuk_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "hilbert-smith-conjecture",
+      "title": "Hilbert-Smith conjecture",
+      "kind": "math",
+      "field": "Topology",
+      "summary": "If a locally compact group acts faithfully on a manifold, it must be a Lie group. It is known in dimension 3 and below; a 2026 OpenAI preprint claims all dimensions but is not yet reviewed.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Hilbert5.hilbert_smith_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Hilbert5.hilbert_smith_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/HilbertProblems/5.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/HilbertProblems/5.lean"
+      },
+      "tags": [
+        "manifolds",
+        "groups"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Hilbert5.hilbert_smith_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Hilbert%E2%80%93Smith_conjecture",
+          "note": "Wikipedia reports an October 2026 OpenAI manuscript claiming every dimension; formal-conjectures still marks it open, so status stays open."
+        }
+      ]
+    },
+    {
+      "id": "unknotting-problem",
+      "title": "Unknotting problem",
+      "kind": "math",
+      "field": "Topology",
+      "summary": "Can a computer decide in polynomial time whether a tangled loop of string is really an unknotted circle?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-unknotting-problem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-unknotting-problem"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-unknotting-problem.lean"
+      },
+      "tags": [
+        "knots",
+        "algorithms"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-unknotting-problem"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Unknotting_problem"
+        }
+      ]
+    },
+    {
+      "id": "mandelbrot-density-of-hyperbolicity",
+      "title": "Density of hyperbolicity for the Mandelbrot set",
+      "kind": "math",
+      "field": "Dynamical systems",
+      "summary": "Are the parameters with stable, periodic behaviour dense in the Mandelbrot set?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/Mandelbrot.density_of_hyperbolicity"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/Mandelbrot.density_of_hyperbolicity"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Mandelbrot.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Mandelbrot.lean"
+      },
+      "tags": [
+        "fractals",
+        "live-agents"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/Mandelbrot.density_of_hyperbolicity"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Mandelbrot_set"
+        }
+      ]
+    },
+    {
+      "id": "hilbert-sixteenth-problem",
+      "title": "Hilbert's sixteenth problem",
+      "kind": "math",
+      "field": "Dynamical systems",
+      "summary": "How many limit cycles can a planar polynomial vector field of a given degree have? Unsolved even for degree 2; a 2026 OpenAI preprint claims a finite bound for each degree but is not yet reviewed.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-hilbert-s-sixteenth-problem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-hilbert-s-sixteenth-problem"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-hilbert-s-sixteenth-problem.lean"
+      },
+      "tags": [
+        "limit-cycles",
+        "hilbert-problems"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-hilbert-s-sixteenth-problem"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Hilbert's_sixteenth_problem",
+          "note": "The Left to Solve Lean statement asks for a uniform bound per degree, which an unrefereed 2026 OpenAI preprint claims; status stays open."
+        }
+      ]
+    },
+    {
+      "id": "quantum-unique-ergodicity",
+      "title": "Quantum unique ergodicity conjecture",
+      "kind": "math",
+      "field": "Mathematical physics",
+      "summary": "On a chaotic curved surface, high-energy quantum waves spread out evenly instead of piling up anywhere.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-quantum-unique-ergodicity-conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-quantum-unique-ergodicity-conjecture"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-quantum-unique-ergodicity-conjecture.lean"
+      },
+      "tags": [
+        "quantum-chaos"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-quantum-unique-ergodicity-conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Quantum_ergodicity"
+        }
+      ]
+    },
+    {
+      "id": "vaught-conjecture",
+      "title": "Vaught's conjecture",
+      "kind": "math",
+      "field": "Logic and foundations",
+      "summary": "A countable first-order theory has either countably many or continuum many countable models, never something in between.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/VaughtConjecture.vaught_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/VaughtConjecture.vaught_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/VaughtConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/VaughtConjecture.lean"
+      },
+      "tags": [
+        "model-theory"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/VaughtConjecture.vaught_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Vaught_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "tarski-exponential-function-problem",
+      "title": "Tarski's exponential function problem",
+      "kind": "math",
+      "field": "Logic and foundations",
+      "summary": "Is there an algorithm that decides every statement about the real numbers using addition, multiplication and the exponential function?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/TarskiExponentialFunctionProblem.tarski_exponential_function_problem"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/TarskiExponentialFunctionProblem.tarski_exponential_function_problem"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/TarskiExponentialFunctionProblem.lean"
+      },
+      "tags": [
+        "decidability"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/TarskiExponentialFunctionProblem.tarski_exponential_function_problem"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Tarski's_exponential_function_problem"
+        }
+      ]
+    },
+    {
+      "id": "busy-beaver-6",
+      "title": "The sixth Busy Beaver number",
+      "kind": "math",
+      "field": "Logic and foundations",
+      "summary": "What is the longest any halting 6-state Turing machine can run? BB(5) was settled in 2024; BB(6) is astronomically large and unknown.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/BusyBeaver.BB_6"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/BusyBeaver.BB_6"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BusyBeaver.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/BusyBeaver.lean"
+      },
+      "tags": [
+        "computability",
+        "compute"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/BusyBeaver.BB_6"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Busy_beaver"
+        }
+      ]
+    },
+    {
+      "id": "cerny-conjecture",
+      "title": "Cerny conjecture",
+      "kind": "math",
+      "field": "Computer science",
+      "summary": "A synchronising automaton with n states can always be reset by a word of length at most (n - 1) squared.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/CernyConjecture.cerny_conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/CernyConjecture.cerny_conjecture"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/CernyConjecture.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/CernyConjecture.lean"
+      },
+      "tags": [
+        "automata"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/CernyConjecture.cerny_conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Synchronizing_word"
+        }
+      ]
+    },
+    {
+      "id": "unique-games-conjecture",
+      "title": "Unique games conjecture",
+      "kind": "math",
+      "field": "Computer science",
+      "summary": "A specific constraint satisfaction problem is hard to approximate; if true, it fixes the best possible approximation for many optimization problems. A 2026 OpenAI preprint claims a proof that is not yet reviewed.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-unique-games-conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-unique-games-conjecture"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-unique-games-conjecture.lean"
+      },
+      "tags": [
+        "complexity",
+        "approximation"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-unique-games-conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Unique_games_conjecture",
+          "note": "Wikipedia reports a 2026 OpenAI preprint claiming a proof; not yet accepted, so status stays open and the summary now mentions the claim."
+        }
+      ]
+    },
+    {
+      "id": "3sum-conjecture",
+      "title": "3SUM conjecture",
+      "kind": "math",
+      "field": "Computer science",
+      "summary": "It was conjectured that deciding whether three of n integers sum to zero needs nearly quadratic time. An October 2026 preprint by Alman and Vassilevska Williams gives an n^1.9992 algorithm, refuting it (not yet peer reviewed).",
+      "status": "solved",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wpc-3sum-conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wpc-3sum-conjecture"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wpc-3sum-conjecture.lean"
+      },
+      "tags": [
+        "complexity",
+        "fine-grained"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wpc-3sum-conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/3SUM",
+          "note": "Status open -> solved (refuted): Wikipedia says the n^(2-epsilon) conjecture was refuted in 2026 by the Alman and Vassilevska Williams preprint for polynomially bounded integers, the setting of the Left to Solve statement."
+        }
+      ]
+    },
+    {
+      "id": "graph-isomorphism-in-p",
+      "title": "Is graph isomorphism in P?",
+      "kind": "math",
+      "field": "Computer science",
+      "summary": "Can a computer tell in polynomial time whether two networks have the same structure? Babai found a quasi-polynomial algorithm in 2015.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wpc-graph-isomorphism-in-p"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wpc-graph-isomorphism-in-p"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wpc-graph-isomorphism-in-p.lean"
+      },
+      "tags": [
+        "complexity"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wpc-graph-isomorphism-in-p"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Graph_isomorphism_problem"
+        }
+      ]
+    },
+    {
+      "id": "matrix-multiplication-exponent",
+      "title": "Matrix multiplication exponent omega = 2?",
+      "kind": "math",
+      "field": "Computer science",
+      "summary": "Can two n by n matrices be multiplied in about n squared steps, as fast as reading them? An unrefereed 2026 OpenAI manuscript claims the true exponent is 9/4, which would mean no.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wpc-omega-equals-two"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wpc-omega-equals-two"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wpc-omega-equals-two.lean"
+      },
+      "tags": [
+        "algorithms",
+        "linear-algebra"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wpc-omega-equals-two"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Computational_complexity_of_matrix_multiplication",
+          "note": "Wikipedia (November 2026) reports OpenAI's unverified claim that omega = 9/4; the question is still listed as unknown, so status stays open."
+        }
+      ]
+    },
+    {
+      "id": "shannon-capacity-c7",
+      "title": "Shannon capacity of the 7-cycle",
+      "kind": "math",
+      "field": "Computer science",
+      "summary": "How much information per symbol can be sent with zero errors over a channel whose confusions form a 7-cycle? It is the smallest unknown case.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/itp-shannon-capacity-c7"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/itp-shannon-capacity-c7"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/itp-shannon-capacity-c7.lean"
+      },
+      "tags": [
+        "information-theory",
+        "graphs"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/itp-shannon-capacity-c7"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Shannon_capacity_of_a_graph"
+        }
+      ]
+    },
+    {
+      "id": "binary-deletion-channel-capacity",
+      "title": "Capacity of the binary deletion channel",
+      "kind": "math",
+      "field": "Computer science",
+      "summary": "How fast can data be sent reliably when bits randomly disappear without notice? It matters for synchronisation and DNA storage.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/itp-deletion-channel"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/itp-deletion-channel"
+        }
+      ],
+      "lean": {
+        "formalized": false
+      },
+      "tags": [
+        "information-theory"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/itp-deletion-channel",
+          "note": "Left to Solve checked a proof of a mis-stated Lean version; the capacity itself is still open (listed on the Left to Solve impact page)."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Deletion_channel"
+        }
+      ]
+    },
+    {
+      "id": "entropy-influence-conjecture",
+      "title": "Friedgut-Kalai entropy-influence conjecture",
+      "kind": "math",
+      "field": "Computer science",
+      "summary": "The spread of a Boolean function's Fourier spectrum is bounded by its total influence. It would give efficient learning algorithms.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wpc-entropy-influence-conjecture"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wpc-entropy-influence-conjecture"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wpc-entropy-influence-conjecture.lean"
+      },
+      "tags": [
+        "boolean-functions",
+        "learning"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wpc-entropy-influence-conjecture"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Entropy_influence_conjecture"
+        }
+      ]
+    },
+    {
+      "id": "matrix-multiplication-4x4-47",
+      "title": "4x4 matrix multiplication with 47 multiplications",
+      "kind": "math",
+      "field": "Computer science",
+      "summary": "Can two 4 by 4 matrices be multiplied with only 47 scalar multiplications over the complex or rational numbers?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/aist-rank-4x4-matrix-multiplication-char0"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/aist-rank-4x4-matrix-multiplication-char0"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/aist-rank-4x4-matrix-multiplication-char0.lean"
+      },
+      "tags": [
+        "algorithms",
+        "live-agents"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/aist-rank-4x4-matrix-multiplication-char0"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Matrix_multiplication_algorithm"
+        }
+      ]
+    },
+    {
+      "id": "euler-equations-regularity",
+      "title": "Regularity of the Euler equations",
+      "kind": "math",
+      "field": "Mathematical physics",
+      "summary": "Can a smooth flow of an ideal fluid without friction in three dimensions develop a singularity, such as infinitely fast spinning, in finite time?",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-regularity-of-solutions-of-euler-equations"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-regularity-of-solutions-of-euler-equations"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-regularity-of-solutions-of-euler-equations.lean"
+      },
+      "tags": [
+        "fluids",
+        "turbulence"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-regularity-of-solutions-of-euler-equations"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Euler_equations_(fluid_dynamics)",
+          "note": "Reworded 'infinite speeds' to 'a singularity': the open question is loss of smoothness (blow-up), matching the Left to Solve global-smooth-solution statement."
+        }
+      ]
+    },
+    {
+      "id": "mutually-unbiased-bases-dimension-6",
+      "title": "Mutually unbiased bases in dimension 6",
+      "kind": "math",
+      "field": "Mathematical physics",
+      "summary": "How many mutually unbiased bases exist in dimension 6, the smallest size that is not a prime power? At least 3 are known and a 2026 Lean proof caps it at 5; a computer-assisted claim of exactly 3 is unverified.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/OpenQuantumProblem13.mutuallyUnbiasedBases_dim6"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/OpenQuantumProblem13.mutuallyUnbiasedBases_dim6"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/13.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/13.lean"
+      },
+      "tags": [
+        "quantum-information"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/OpenQuantumProblem13.mutuallyUnbiasedBases_dim6"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/13.lean",
+          "note": "Summary asked whether seven exist; formal-conjectures now records 3 <= mu(6) <= 5 with an OpenAI Lean proof, and lists the claim mu(6) = 3 as unverified, so the problem stays open."
+        }
+      ]
+    },
+    {
+      "id": "absolutely-maximally-entangled-states",
+      "title": "Absolutely maximally entangled states",
+      "kind": "math",
+      "field": "Mathematical physics",
+      "summary": "For which numbers of particles and levels do maximally entangled quantum states exist in every split? They give quantum error-correcting codes.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/OpenQuantumProblem35.oqp_35"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/OpenQuantumProblem35.oqp_35"
+        },
+        {
+          "kind": "formalize",
+          "label": "Lean statement in formal-conjectures",
+          "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/35.lean"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OpenQuantumProblems/35.lean"
+      },
+      "tags": [
+        "quantum-information"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/OpenQuantumProblem35.oqp_35"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Absolutely_maximally_entangled_state"
+        }
+      ]
+    },
+    {
+      "id": "self-avoiding-walks",
+      "title": "Counting self-avoiding walks",
+      "kind": "math",
+      "field": "Probability",
+      "summary": "How many paths of n steps on a grid never revisit a point? No formula is known, and the growth rate is only estimated.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-finding-a-function-to-model-n-step-self-avoiding-walks"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-finding-a-function-to-model-n-step-self-avoiding-walks"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-finding-a-function-to-model-n-step-self-avoiding-walks.lean"
+      },
+      "tags": [
+        "random-walks",
+        "statistical-physics"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-finding-a-function-to-model-n-step-self-avoiding-walks"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Self-avoiding_walk"
+        }
+      ]
+    },
+    {
+      "id": "ibragimov-iosifescu-conjecture",
+      "title": "Ibragimov-Iosifescu conjecture",
+      "kind": "math",
+      "field": "Probability",
+      "summary": "A central limit theorem should hold for sequences of random variables that are phi-mixing, under a simple variance condition. A Lean-formalized candidate counterexample was announced in September 2026 and awaits review.",
+      "status": "open",
+      "source": {
+        "name": "Left to Solve",
+        "url": "https://lefttosolve.com/p/wp-ibragimov-iosifescu-conjecture-for-mixing-sequences"
+      },
+      "contribute": [
+        {
+          "kind": "prove",
+          "label": "Prove it on Left to Solve",
+          "url": "https://lefttosolve.com/p/wp-ibragimov-iosifescu-conjecture-for-mixing-sequences"
+        }
+      ],
+      "lean": {
+        "formalized": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/main/statements/wp-ibragimov-iosifescu-conjecture-for-mixing-sequences.lean"
+      },
+      "tags": [
+        "limit-theorems"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lefttosolve.com/p/wp-ibragimov-iosifescu-conjecture-for-mixing-sequences"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/Ibragimov%E2%80%93Iosifescu_conjecture_for_%CF%86-mixing_sequences",
+          "note": "Wikipedia reports a September 2026 candidate counterexample, unaudited; status stays open and the summary mentions it."
+        }
+      ]
+    }
+  ]
+}

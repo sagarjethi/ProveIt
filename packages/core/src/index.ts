@@ -14,3 +14,4 @@ export * from "./agents/roles.js";
 export * from "./graph/template.js";
 export * from "./graph/runner.js";
 export * from "./graph/builtin.js";
+export * from "./challenges/schema.js";

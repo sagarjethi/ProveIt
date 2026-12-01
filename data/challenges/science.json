@@ -1,0 +1,3038 @@
+{
+  "batch": "science",
+  "collectedAt": "2026-12-01",
+  "challenges": [
+    {
+      "id": "xprize-water-scarcity",
+      "title": "XPRIZE Water Scarcity",
+      "kind": "science",
+      "field": "Earth and climate",
+      "summary": "Teams race to turn seawater into cheap drinking water, either at a scale of a million liters a day or with a new long-lasting treatment material. Semifinal testing runs in late 2026 and winners are due in 2027 and 2028.",
+      "status": "entries-closed",
+      "source": {
+        "name": "XPRIZE",
+        "url": "https://www.xprize.org/competitions/water"
+      },
+      "prize": {
+        "amount": 119000000,
+        "currency": "USD",
+        "display": "$119 Million",
+        "sponsor": "XPRIZE, title sponsor Mohamed bin Zayed Water Initiative",
+        "url": "https://www.xprize.org/competitions/water",
+        "conditions": "Track A: at least one million liters of potable water a day from seawater; Track B: a treatment method lasting 10 years or more"
+      },
+      "contribute": [
+        {
+          "kind": "compete",
+          "label": "Follow the competition",
+          "url": "https://www.xprize.org/competitions/water"
+        }
+      ],
+      "tags": [
+        "desalination",
+        "water",
+        "xprize"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.xprize.org/competitions/water",
+          "note": "Registration closed in 2025; the competition is in its semifinal stage."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.xprize.org/competitions/water",
+          "note": "Status changed from active-competition to entries-closed: registration deadlines were 31 March 2025 (Track A) and 31 May 2025 (Track B); semifinal testing is in Q4 2026."
+        }
+      ]
+    },
+    {
+      "id": "xprize-healthspan",
+      "title": "XPRIZE Healthspan",
+      "kind": "science",
+      "field": "Medicine",
+      "summary": "Teams must develop a treatment of one year or less that restores muscle, brain and immune function in people aged 50 to 80 by at least 10 years. Twenty finalist teams are now running clinical trials.",
+      "status": "entries-closed",
+      "source": {
+        "name": "XPRIZE",
+        "url": "https://www.xprize.org/competitions/healthspan"
+      },
+      "prize": {
+        "amount": 101000000,
+        "currency": "USD",
+        "display": "$101 Million",
+        "sponsor": "XPRIZE with Hevolution and Solve FSHD",
+        "url": "https://www.xprize.org/competitions/healthspan"
+      },
+      "contribute": [
+        {
+          "kind": "compete",
+          "label": "Follow the competition",
+          "url": "https://www.xprize.org/competitions/healthspan"
+        }
+      ],
+      "tags": [
+        "aging",
+        "longevity",
+        "clinical-trials",
+        "xprize"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.xprize.org/competitions/healthspan",
+          "note": "In the Finals stage; primary registration closed December 2024."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.xprize.org/competitions/healthspan",
+          "note": "Status changed from active-competition to entries-closed: in the Finals stage, primary registration closed December 2024 and there are no open late-registration spots."
+        }
+      ]
+    },
+    {
+      "id": "xprize-quantum-applications",
+      "title": "XPRIZE Quantum Applications",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "A three-year competition to find real-world problems where quantum computers can beat the best classical methods, and to estimate the quantum hardware needed. Finalists are in Phase II and winners are due in spring 2027.",
+      "status": "entries-closed",
+      "source": {
+        "name": "XPRIZE",
+        "url": "https://www.xprize.org/competitions/qc-apps"
+      },
+      "prize": {
+        "amount": 5000000,
+        "currency": "USD",
+        "display": "$5 Million",
+        "sponsor": "XPRIZE, title sponsor Google Quantum AI",
+        "url": "https://www.xprize.org/competitions/qc-apps"
+      },
+      "contribute": [
+        {
+          "kind": "compete",
+          "label": "Follow the competition",
+          "url": "https://www.xprize.org/competitions/qc-apps"
+        }
+      ],
+      "tags": [
+        "quantum-computing",
+        "xprize"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.xprize.org/competitions/qc-apps",
+          "note": "Phase II wild card registration closed March 4, 2026."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.xprize.org/competitions/qc-apps",
+          "note": "Status changed from active-competition to entries-closed: finalists are in Phase II and the Phase II wild card registration closed 4 March 2026."
+        }
+      ]
+    },
+    {
+      "id": "vesuvius-challenge-2027-grand-prize",
+      "title": "Vesuvius Challenge 2027 Grand Prize",
+      "kind": "science",
+      "field": "AI and computing",
+      "summary": "Fully unroll and make readable one of the carbonized Herculaneum scrolls, buried by Mount Vesuvius in 79 AD, using X-ray scans and machine learning. The pipeline must be open source and reproducible.",
+      "status": "active-competition",
+      "source": {
+        "name": "Vesuvius Challenge",
+        "url": "https://scrollprize.org/"
+      },
+      "prize": {
+        "amount": 1000000,
+        "currency": "USD",
+        "display": "$800,000 for first place, plus $100,000, $50,000 and $50,000 for second to fourth ($1,000,000 total)",
+        "sponsor": "Vesuvius Challenge",
+        "url": "https://scrollprize.org/prizes",
+        "conditions": "100% of the papyrus surface unrolled and at least 70% of each counted column's characters legible"
+      },
+      "contribute": [
+        {
+          "kind": "compete",
+          "label": "Read the prize rules",
+          "url": "https://scrollprize.org/prizes"
+        }
+      ],
+      "tags": [
+        "herculaneum",
+        "x-ray",
+        "machine-learning",
+        "archaeology"
+      ],
+      "deadline": "2027-06-25",
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://scrollprize.org/prizes"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://scrollprize.org/prizes"
+        }
+      ]
+    },
+    {
+      "id": "vesuvius-challenge-3d-ink-detection",
+      "title": "Vesuvius Challenge 3D Ink Detection Prize",
+      "kind": "science",
+      "field": "AI and computing",
+      "summary": "Build a model that detects ink directly in 3D X-ray scans of rolled-up Herculaneum scrolls, without first tracing out the papyrus surface.",
+      "status": "active-competition",
+      "source": {
+        "name": "Vesuvius Challenge",
+        "url": "https://scrollprize.org/"
+      },
+      "prize": {
+        "amount": 150000,
+        "currency": "USD",
+        "display": "$150,000",
+        "sponsor": "Vesuvius Challenge",
+        "url": "https://scrollprize.org/prizes"
+      },
+      "contribute": [
+        {
+          "kind": "compete",
+          "label": "Read the prize rules",
+          "url": "https://scrollprize.org/prizes"
+        }
+      ],
+      "tags": [
+        "herculaneum",
+        "ink-detection",
+        "machine-learning"
+      ],
+      "deadline": "2027-01-10",
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://scrollprize.org/prizes"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://scrollprize.org/prizes",
+          "note": "Summary reworded to match the prize text (ink detected directly in the 3D CT volume without a segmentation); removed the unsourced 'Greek and Latin' claim."
+        }
+      ]
+    },
+    {
+      "id": "vesuvius-challenge-first-letters",
+      "title": "Vesuvius Challenge First Letters Prizes",
+      "kind": "science",
+      "field": "AI and computing",
+      "summary": "Be the first to reveal letters inside one of the still-unread Herculaneum scrolls, with one award per scroll.",
+      "status": "active-competition",
+      "source": {
+        "name": "Vesuvius Challenge",
+        "url": "https://scrollprize.org/"
+      },
+      "prize": {
+        "amount": 250000,
+        "currency": "USD",
+        "display": "$50,000 per scroll, for up to 5 scrolls ($250,000 total)",
+        "sponsor": "Vesuvius Challenge",
+        "url": "https://scrollprize.org/prizes"
+      },
+      "contribute": [
+        {
+          "kind": "compete",
+          "label": "Read the prize rules",
+          "url": "https://scrollprize.org/prizes"
+        }
+      ],
+      "tags": [
+        "herculaneum",
+        "machine-learning",
+        "archaeology"
+      ],
+      "deadline": "2027-06-25",
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://scrollprize.org/prizes"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://scrollprize.org/prizes"
+        }
+      ]
+    },
+    {
+      "id": "longitude-prize-als",
+      "title": "Longitude Prize on ALS",
+      "kind": "science",
+      "field": "Medicine",
+      "summary": "Rewards teams that use AI to transform drug discovery for ALS, the most common form of motor neurone disease. Twenty teams are in Stage 1, which runs from May 2026 to January 2027.",
+      "status": "entries-closed",
+      "source": {
+        "name": "Challenge Works",
+        "url": "https://challengeworks.org/"
+      },
+      "prize": {
+        "amount": 7500000,
+        "currency": "GBP",
+        "display": "£7.5 million (~$10 million)",
+        "sponsor": "Challenge Works",
+        "url": "https://als.longitudeprize.org/"
+      },
+      "contribute": [
+        {
+          "kind": "compete",
+          "label": "Follow the prize",
+          "url": "https://als.longitudeprize.org/"
+        }
+      ],
+      "tags": [
+        "als",
+        "drug-discovery",
+        "ai"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://als.longitudeprize.org/",
+          "note": "Stage 1 applications closed 3 December 2025; Stage 3 applications close April 2028."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://als.longitudeprize.org/",
+          "note": "Status changed from active-competition to entries-closed: Stage 1 applications closed 3 December 2025; 20 teams are in the Discovery stage (May 2026 - January 2027)."
+        }
+      ]
+    },
+    {
+      "id": "wellcome-snakebite-innovation-prize",
+      "title": "Wellcome Snakebite Innovation Prize",
+      "kind": "science",
+      "field": "Medicine",
+      "summary": "Seeks better outcomes for people bitten by snakes in high-burden regions, through faster access to care, stronger community response or better treatment delivery. Entries are being judged and finalists are due in January 2027.",
+      "status": "entries-closed",
+      "source": {
+        "name": "Challenge Works",
+        "url": "https://challengeworks.org/"
+      },
+      "prize": {
+        "amount": 6250000,
+        "currency": "GBP",
+        "display": "£6.25 million challenge prize",
+        "sponsor": "Wellcome, run by Challenge Works",
+        "url": "https://snakebiteprize.challenges.org/"
+      },
+      "contribute": [
+        {
+          "kind": "compete",
+          "label": "Follow the prize",
+          "url": "https://snakebiteprize.challenges.org/"
+        }
+      ],
+      "tags": [
+        "snakebite",
+        "global-health",
+        "neglected-diseases"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://snakebiteprize.challenges.org/",
+          "note": "Initial entries closed 16 September 2026; winners due December 2027."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://snakebiteprize.challenges.org/",
+          "note": "Status changed from active-competition to entries-closed: initial submissions closed 16 September 2026; finalists due January 2027."
+        }
+      ]
+    },
+    {
+      "id": "nasa-lunar-grounding-challenge",
+      "title": "NASA Lunar Grounding Challenge",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "Design a way to safely discharge the static electricity that builds up on a spacesuited astronaut at the Moon's south pole before they touch the lander.",
+      "status": "active-competition",
+      "source": {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/prizes-challenges-and-crowdsourcing/"
+      },
+      "prize": {
+        "amount": 150000,
+        "currency": "USD",
+        "display": "Up to $150,000",
+        "sponsor": "NASA",
+        "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/lunar-grounding-challenge/"
+      },
+      "contribute": [
+        {
+          "kind": "compete",
+          "label": "Enter the challenge",
+          "url": "https://work.crowdplat.com/challenge/lunar-grounding-challenge"
+        }
+      ],
+      "tags": [
+        "moon",
+        "electrostatics",
+        "artemis",
+        "nasa"
+      ],
+      "deadline": "2027-01-15",
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/lunar-grounding-challenge/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/lunar-grounding-challenge/"
+        }
+      ]
+    },
+    {
+      "id": "nih-nasa-qusafe-challenge",
+      "title": "NIH-NASA QuSAFE Challenge",
+      "kind": "science",
+      "field": "Medicine",
+      "summary": "Asks for quantum sensing methods that measure lab-grown human tissue models such as organoids, to make drug safety testing better and reduce animal testing. Submissions open December 15, 2026.",
+      "status": "entries-closed",
+      "source": {
+        "name": "NASA and NIH",
+        "url": "https://www.nasa.gov/general/nih-nasa-qusafe-challenge/"
+      },
+      "prize": {
+        "amount": 7100000,
+        "currency": "USD",
+        "display": "Up to $7.1 million in prizes",
+        "sponsor": "NIH and NASA",
+        "url": "https://www.nasa.gov/general/nih-nasa-qusafe-challenge/"
+      },
+      "contribute": [
+        {
+          "kind": "compete",
+          "label": "Register for the challenge",
+          "url": "https://www.qusafechallenge.com/"
+        }
+      ],
+      "tags": [
+        "quantum-sensing",
+        "drug-safety",
+        "organoids",
+        "nasa",
+        "nih"
+      ],
+      "deadline": "2027-07-27",
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.nasa.gov/general/nih-nasa-qusafe-challenge/",
+          "note": "Announced; submissions open 2026-12-15 and close 2027-07-27."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.nasa.gov/general/nih-nasa-qusafe-challenge/",
+          "note": "Status changed from active-competition to entries-closed: submissions open 15 December 2026 and close 27 July 2027."
+        }
+      ]
+    },
+    {
+      "id": "esa-kelvins-lunar-x-view",
+      "title": "ESA Kelvins Lunar X-view",
+      "kind": "science",
+      "field": "AI and computing",
+      "summary": "Write an algorithm that works out where a rover is on the Moon by matching its ground-level panorama to an orbital map. The challenge runs from November 1, 2026 to March 31, 2027.",
+      "status": "active-competition",
+      "source": {
+        "name": "European Space Agency (Kelvins)",
+        "url": "https://kelvins.esa.int/"
+      },
+      "contribute": [
+        {
+          "kind": "compete",
+          "label": "Join on Kelvins",
+          "url": "https://kelvins.esa.int/lunar-x-view/"
+        }
+      ],
+      "tags": [
+        "moon",
+        "computer-vision",
+        "navigation",
+        "esa"
+      ],
+      "deadline": "2027-03-31",
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://kelvins.esa.int/lunar-x-view/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://kelvins.esa.int/lunar-x-view/"
+        }
+      ]
+    },
+    {
+      "id": "doe-gems-geothermal-prize",
+      "title": "Geologic Enhanced Mapping System (GEMS) Prize",
+      "kind": "science",
+      "field": "Earth and climate",
+      "summary": "Build an algorithm that finds hidden geologic faults, helping to locate new geothermal energy resources.",
+      "status": "active-competition",
+      "source": {
+        "name": "U.S. Department of Energy on DrivenData",
+        "url": "https://www.drivendata.org/competitions/306/competition-doe-gems/"
+      },
+      "prize": {
+        "amount": 300000,
+        "currency": "USD",
+        "display": "$300,000 in prizes",
+        "sponsor": "U.S. Department of Energy Office of Geothermal",
+        "url": "https://www.drivendata.org/competitions/306/competition-doe-gems/",
+        "conditions": "$50,000 initial round plus $250,000 final round"
+      },
+      "contribute": [
+        {
+          "kind": "compete",
+          "label": "Enter on DrivenData",
+          "url": "https://www.drivendata.org/competitions/306/competition-doe-gems/"
+        }
+      ],
+      "tags": [
+        "geothermal",
+        "geology",
+        "machine-learning",
+        "energy"
+      ],
+      "deadline": "2026-12-03",
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.drivendata.org/competitions/306/competition-doe-gems/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.drivendata.org/competitions/306/competition-doe-gems/"
+        }
+      ]
+    },
+    {
+      "id": "xprize-wildfire",
+      "title": "XPRIZE Wildfire",
+      "kind": "science",
+      "field": "Earth and climate",
+      "summary": "Challenged teams to detect wildfires from space and put out small fires autonomously before they spread. The competition ran from 2023 to 2026 and its awardees were named on September 23, 2026.",
+      "status": "closed",
+      "source": {
+        "name": "XPRIZE",
+        "url": "https://www.xprize.org/competitions/wildfire"
+      },
+      "prize": {
+        "amount": 11000000,
+        "currency": "USD",
+        "display": "$11M prize purse",
+        "sponsor": "XPRIZE with PG&E and the Gordon and Betty Moore Foundation",
+        "url": "https://www.xprize.org/competitions/wildfire",
+        "conditions": "$7M in Grand Prizes, $3M in Milestone Awards and a $1M Bonus Prize"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read about the competition",
+          "url": "https://www.xprize.org/competitions/wildfire"
+        }
+      ],
+      "tags": [
+        "wildfire",
+        "satellites",
+        "drones",
+        "xprize"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.xprize.org/competitions/wildfire"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.xprize.org/competitions/wildfire"
+        }
+      ]
+    },
+    {
+      "id": "xprize-carbon-removal",
+      "title": "XPRIZE Carbon Removal",
+      "kind": "science",
+      "field": "Earth and climate",
+      "summary": "Challenged teams to pull carbon dioxide out of the air or oceans and store it permanently at scale. Mati Carbon won the grand prize, announced April 23, 2025, ahead of NetZero, Vaulted Deep and UNDO Carbon.",
+      "status": "closed",
+      "source": {
+        "name": "XPRIZE",
+        "url": "https://www.xprize.org/competitions/carbonremoval"
+      },
+      "prize": {
+        "amount": 100000000,
+        "currency": "USD",
+        "display": "$100 Million",
+        "sponsor": "Musk Foundation",
+        "url": "https://www.xprize.org/competitions/carbonremoval"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read about the competition",
+          "url": "https://www.xprize.org/competitions/carbonremoval"
+        }
+      ],
+      "tags": [
+        "carbon-removal",
+        "climate",
+        "xprize"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.xprize.org/competitions/carbonremoval"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.xprize.org/competitions/carbonremoval"
+        }
+      ]
+    },
+    {
+      "id": "xprize-rainforest",
+      "title": "XPRIZE Rainforest",
+      "kind": "science",
+      "field": "Ecology",
+      "summary": "Challenged teams to survey rainforest biodiversity quickly and semi-autonomously, with finals in the Brazilian Amazon in 2024. Limelight Rainforest won the grand prize.",
+      "status": "closed",
+      "source": {
+        "name": "XPRIZE",
+        "url": "https://www.xprize.org/competitions/rainforest"
+      },
+      "prize": {
+        "amount": 10000000,
+        "currency": "USD",
+        "display": "$10 Million",
+        "sponsor": "Alana Foundation",
+        "url": "https://www.xprize.org/competitions/rainforest"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read about the competition",
+          "url": "https://www.xprize.org/competitions/rainforest"
+        }
+      ],
+      "tags": [
+        "biodiversity",
+        "rainforest",
+        "xprize"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.xprize.org/competitions/rainforest"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.xprize.org/competitions/rainforest"
+        }
+      ]
+    },
+    {
+      "id": "longitude-prize-amr",
+      "title": "Longitude Prize on AMR",
+      "kind": "science",
+      "field": "Medicine",
+      "summary": "Asked for a fast, cheap test that tells doctors whether an infection needs antibiotics, to slow antibiotic resistance. It was won by Sysmex Astrego for its PA-100 AST System.",
+      "status": "closed",
+      "source": {
+        "name": "Challenge Works",
+        "url": "https://challengeworks.org/"
+      },
+      "prize": {
+        "amount": 8000000,
+        "currency": "GBP",
+        "display": "£8 million",
+        "sponsor": "Challenge Works",
+        "url": "https://challengeworks.org/longitude-prize/"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read about the prize",
+          "url": "https://challengeworks.org/longitude-prize/"
+        }
+      ],
+      "tags": [
+        "antibiotic-resistance",
+        "diagnostics"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://challengeworks.org/longitude-prize/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://challengeworks.org/longitude-prize/"
+        }
+      ]
+    },
+    {
+      "id": "longitude-prize-dementia",
+      "title": "Longitude Prize on Dementia",
+      "kind": "science",
+      "field": "Medicine",
+      "summary": "Rewarded technology, co-created with people in the early stages of dementia, that helps them stay independent. It was won by CrossSense, smart glasses with an AI assistant that guides people through daily tasks.",
+      "status": "closed",
+      "source": {
+        "name": "Challenge Works",
+        "url": "https://challengeworks.org/"
+      },
+      "prize": {
+        "amount": null,
+        "currency": "GBP",
+        "display": "£4 million+ in total, with a £1 million grand prize",
+        "sponsor": "Challenge Works with Innovate UK and Alzheimer's Society",
+        "url": "https://challengeworks.org/longitude-prize-on-dementia/"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read about the prize",
+          "url": "https://challengeworks.org/longitude-prize-on-dementia/"
+        }
+      ],
+      "tags": [
+        "dementia",
+        "assistive-technology"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://challengeworks.org/longitude-prize-on-dementia/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://challengeworks.org/longitude-prize-on-dementia/"
+        }
+      ]
+    },
+    {
+      "id": "arc-prize-2026",
+      "title": "ARC Prize 2026",
+      "kind": "science",
+      "field": "AI and computing",
+      "summary": "A competition to build AI that solves new reasoning puzzles that are easy for people but hard for machines. The 2026 round has finished and results are due December 4, 2026.",
+      "status": "closed",
+      "source": {
+        "name": "ARC Prize Foundation",
+        "url": "https://arcprize.org/"
+      },
+      "prize": {
+        "amount": 2000000,
+        "currency": "USD",
+        "display": "$2,000,000 in prizes",
+        "sponsor": "ARC Prize Foundation",
+        "url": "https://arcprize.org/"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read about ARC-AGI-3",
+          "url": "https://arcprize.org/arc-agi/3/"
+        }
+      ],
+      "tags": [
+        "agi",
+        "reasoning",
+        "benchmark"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://arcprize.org/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://arcprize.org/"
+        }
+      ]
+    },
+    {
+      "id": "casp17-protein-structure-prediction",
+      "title": "CASP17 protein structure prediction",
+      "kind": "science",
+      "field": "Biology",
+      "summary": "A blind test in which groups predict the 3D shapes of proteins before the experimental structures are released. The 2026 modeling season ended on August 31 and results were posted on November 29.",
+      "status": "closed",
+      "source": {
+        "name": "Protein Structure Prediction Center",
+        "url": "https://predictioncenter.org/"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "See the CASP17 results",
+          "url": "https://predictioncenter.org/casp17/index.cgi"
+        }
+      ],
+      "tags": [
+        "protein-structure",
+        "casp",
+        "machine-learning"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://predictioncenter.org/casp17/index.cgi"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://predictioncenter.org/casp17/index.cgi"
+        }
+      ]
+    },
+    {
+      "id": "vesuvius-challenge-2023-grand-prize",
+      "title": "Vesuvius Challenge 2023 Grand Prize",
+      "kind": "science",
+      "field": "AI and computing",
+      "summary": "Asked for the first readable passages from inside a sealed Herculaneum scroll. Youssef Nader, Luke Farritor and Julian Schilliger won, announced on February 5, 2024.",
+      "status": "closed",
+      "source": {
+        "name": "Vesuvius Challenge",
+        "url": "https://scrollprize.org/"
+      },
+      "prize": {
+        "amount": 700000,
+        "currency": "USD",
+        "display": "$700,000",
+        "sponsor": "Vesuvius Challenge",
+        "url": "https://scrollprize.org/grandprize"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read about the result",
+          "url": "https://scrollprize.org/grandprize"
+        }
+      ],
+      "tags": [
+        "herculaneum",
+        "machine-learning",
+        "archaeology"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://scrollprize.org/grandprize"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://scrollprize.org/grandprize"
+        }
+      ]
+    },
+    {
+      "id": "dat-parkinsons-challenge",
+      "title": "DaT Parkinson's Challenge",
+      "kind": "science",
+      "field": "Medicine",
+      "summary": "Asked for computer vision models that classify brain DaT scans as normal or abnormal, to help detect Parkinson's-type disorders early. It finished in September 2026 and team TheAvengers placed first.",
+      "status": "closed",
+      "source": {
+        "name": "DrivenData",
+        "url": "https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/"
+      },
+      "prize": {
+        "amount": 25000,
+        "currency": "EUR",
+        "display": "€25,000 in prizes",
+        "sponsor": "DrivenData",
+        "url": "https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "See the results",
+          "url": "https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/"
+        }
+      ],
+      "tags": [
+        "parkinsons",
+        "medical-imaging",
+        "machine-learning"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.drivendata.org/competitions/311/dat-parkinsons-challenge/"
+        }
+      ]
+    },
+    {
+      "id": "breakthrough-listen",
+      "title": "Breakthrough Listen: are we alone?",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "A ten-year search of radio and optical signals from nearby stars and galaxies for signs of technological civilizations. Its data is published for anyone to search.",
+      "status": "open",
+      "source": {
+        "name": "Breakthrough Initiatives",
+        "url": "https://breakthroughinitiatives.org/"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Search the open data",
+          "url": "https://breakthroughinitiatives.org/opendatasearch"
+        }
+      ],
+      "tags": [
+        "seti",
+        "radio-astronomy",
+        "technosignatures"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://breakthroughinitiatives.org/initiative/1",
+          "note": "Funded with a stated $100,000,000 over 10 years; this is a research program, not a prize."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://breakthroughinitiatives.org/initiative/1"
+        }
+      ]
+    },
+    {
+      "id": "breakthrough-starshot",
+      "title": "Breakthrough Starshot",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "Aims to prove that tiny light-sail probes pushed by lasers could fly past Alpha Centauri about twenty years after launch.",
+      "status": "open",
+      "source": {
+        "name": "Breakthrough Initiatives",
+        "url": "https://breakthroughinitiatives.org/"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read about Starshot",
+          "url": "https://breakthroughinitiatives.org/initiative/3"
+        }
+      ],
+      "tags": [
+        "interstellar",
+        "light-sail",
+        "lasers"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://breakthroughinitiatives.org/initiative/3"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://breakthroughinitiatives.org/initiative/3"
+        }
+      ]
+    },
+    {
+      "id": "breakthrough-watch",
+      "title": "Breakthrough Watch",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "Looks for Earth-sized rocky planets around Alpha Centauri and other stars within 20 light-years, and for oxygen or other signs of life in their atmospheres.",
+      "status": "open",
+      "source": {
+        "name": "Breakthrough Initiatives",
+        "url": "https://breakthroughinitiatives.org/"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read about Watch",
+          "url": "https://breakthroughinitiatives.org/initiative/4"
+        }
+      ],
+      "tags": [
+        "exoplanets",
+        "biosignatures"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://breakthroughinitiatives.org/initiative/4"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://breakthroughinitiatives.org/initiative/4"
+        }
+      ]
+    },
+    {
+      "id": "folding-at-home",
+      "title": "Folding@home",
+      "kind": "science",
+      "field": "Biology",
+      "summary": "Lend your computer's spare power to simulate how proteins fold and move, helping research on cancer, Alzheimer's disease and infectious diseases.",
+      "status": "open",
+      "source": {
+        "name": "Folding@home",
+        "url": "https://foldingathome.org/"
+      },
+      "contribute": [
+        {
+          "kind": "compute",
+          "label": "Download and start folding",
+          "url": "https://foldingathome.org/download/"
+        },
+        {
+          "kind": "donate",
+          "label": "Donate to Folding@home",
+          "url": "https://foldingathome.org/donate/"
+        }
+      ],
+      "tags": [
+        "protein-folding",
+        "volunteer-computing"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://foldingathome.org/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://foldingathome.org/"
+        }
+      ]
+    },
+    {
+      "id": "rosetta-at-home",
+      "title": "Rosetta@home",
+      "kind": "science",
+      "field": "Biology",
+      "summary": "Run software on your idle computer to help the Baker lab design new proteins and predict the 3D shapes of natural ones.",
+      "status": "open",
+      "source": {
+        "name": "Rosetta@home, Baker Lab",
+        "url": "https://boinc.bakerlab.org/"
+      },
+      "contribute": [
+        {
+          "kind": "compute",
+          "label": "Join Rosetta@home",
+          "url": "https://boinc.bakerlab.org/rosetta/join.php"
+        }
+      ],
+      "tags": [
+        "protein-design",
+        "volunteer-computing",
+        "boinc"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://boinc.bakerlab.org/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://boinc.bakerlab.org/"
+        }
+      ]
+    },
+    {
+      "id": "einstein-at-home",
+      "title": "Einstein@Home",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "Use your computer's idle time to search telescope and gravitational-wave data for faint signals from spinning neutron stars.",
+      "status": "open",
+      "source": {
+        "name": "Einstein@Home",
+        "url": "https://einsteinathome.org/"
+      },
+      "contribute": [
+        {
+          "kind": "compute",
+          "label": "Join Einstein@Home",
+          "url": "https://einsteinathome.org/join"
+        }
+      ],
+      "tags": [
+        "pulsars",
+        "gravitational-waves",
+        "volunteer-computing",
+        "boinc"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://einsteinathome.org/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://einsteinathome.org/"
+        }
+      ]
+    },
+    {
+      "id": "foldit",
+      "title": "Foldit",
+      "kind": "science",
+      "field": "Biology",
+      "summary": "A puzzle game where players fold and design proteins by hand; the best solutions feed into real research.",
+      "status": "open",
+      "source": {
+        "name": "Foldit",
+        "url": "https://fold.it/"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Play Foldit",
+          "url": "https://fold.it/play"
+        }
+      ],
+      "tags": [
+        "protein-design",
+        "game"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://fold.it/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://fold.it/"
+        }
+      ]
+    },
+    {
+      "id": "lhc-at-home",
+      "title": "LHC@home",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "Donate spare computer power to CERN for simulations that support particle and accelerator physics at the Large Hadron Collider.",
+      "status": "open",
+      "source": {
+        "name": "CERN",
+        "url": "https://lhcathome.cern.ch/lhcathome/"
+      },
+      "contribute": [
+        {
+          "kind": "compute",
+          "label": "Join LHC@home",
+          "url": "https://lhcathome.cern.ch/lhcathome/join.php"
+        }
+      ],
+      "tags": [
+        "particle-physics",
+        "volunteer-computing",
+        "boinc"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://lhcathome.cern.ch/lhcathome/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://lhcathome.cern.ch/lhcathome/"
+        }
+      ]
+    },
+    {
+      "id": "climateprediction-net",
+      "title": "climateprediction.net",
+      "kind": "science",
+      "field": "Earth and climate",
+      "summary": "Run climate models on your home computer as part of the world's largest climate modelling experiment, run by the University of Oxford.",
+      "status": "open",
+      "source": {
+        "name": "University of Oxford",
+        "url": "https://www.climateprediction.net/"
+      },
+      "contribute": [
+        {
+          "kind": "compute",
+          "label": "Create an account",
+          "url": "https://main.cpdn.org/create_account_form.php"
+        }
+      ],
+      "tags": [
+        "climate-models",
+        "volunteer-computing",
+        "boinc"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.climateprediction.net/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.climateprediction.net/"
+        }
+      ]
+    },
+    {
+      "id": "stall-catchers",
+      "title": "Stall Catchers",
+      "kind": "science",
+      "field": "Neuroscience",
+      "summary": "An online game where players spot clogged blood vessels in mouse brain videos, speeding up Alzheimer's research.",
+      "status": "open",
+      "source": {
+        "name": "Human Computation Institute",
+        "url": "https://stallcatchers.com/"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Play Stall Catchers",
+          "url": "https://stallcatchers.com/"
+        }
+      ],
+      "tags": [
+        "alzheimers",
+        "game",
+        "brain"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://stallcatchers.com/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://stallcatchers.com/"
+        }
+      ]
+    },
+    {
+      "id": "ebird",
+      "title": "eBird",
+      "kind": "science",
+      "field": "Ecology",
+      "summary": "Log the birds you see; your checklists join a worldwide database that scientists use to track where birds live and how their numbers change.",
+      "status": "open",
+      "source": {
+        "name": "Cornell Lab of Ornithology",
+        "url": "https://ebird.org/home"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Start logging birds",
+          "url": "https://ebird.org/home"
+        }
+      ],
+      "tags": [
+        "birds",
+        "biodiversity"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/EBird",
+          "note": "ebird.org blocks automated readers; the project page responded and facts were confirmed on Wikipedia."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/EBird"
+        }
+      ]
+    },
+    {
+      "id": "globe-at-night",
+      "title": "Globe at Night",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "Measure how many stars you can see from where you live to help map light pollution around the world.",
+      "status": "open",
+      "source": {
+        "name": "NSF NOIRLab",
+        "url": "https://globeatnight.org/"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Report your night sky",
+          "url": "https://app.globeatnight.noirlab.edu/"
+        }
+      ],
+      "tags": [
+        "light-pollution",
+        "night-sky"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://globeatnight.org/about/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://globeatnight.org/about/"
+        }
+      ]
+    },
+    {
+      "id": "cocorahs",
+      "title": "CoCoRaHS rain, hail and snow network",
+      "kind": "science",
+      "field": "Earth and climate",
+      "summary": "Measure rain, hail and snow in your backyard each day; it is the largest source of daily precipitation observations in North America.",
+      "status": "open",
+      "source": {
+        "name": "CoCoRaHS",
+        "url": "https://www.cocorahs.org/"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Join CoCoRaHS",
+          "url": "https://www.cocorahs.org/"
+        }
+      ],
+      "tags": [
+        "weather",
+        "precipitation"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.cocorahs.org/"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.cocorahs.org/"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-zoo",
+      "title": "Galaxy Zoo",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "Sort telescope images of distant galaxies by their shapes to help astronomers understand how galaxies form.",
+      "status": "open",
+      "source": {
+        "name": "Zooniverse",
+        "url": "https://www.zooniverse.org/projects/zookeeper/galaxy-zoo"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Classify on Zooniverse",
+          "url": "https://www.zooniverse.org/projects/zookeeper/galaxy-zoo"
+        }
+      ],
+      "tags": [
+        "zooniverse",
+        "galaxies"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.zooniverse.org/api/projects?slug=zookeeper/galaxy-zoo",
+          "note": "Project state 'live' in the Zooniverse API."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.zooniverse.org/projects/zookeeper/galaxy-zoo",
+          "note": "Zooniverse API (with the JSON:API Accept header) reports state live and launch approved."
+        }
+      ]
+    },
+    {
+      "id": "planet-hunters-tess",
+      "title": "Planet Hunters TESS",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "Look through data from NASA's TESS satellite for the small dips in starlight that reveal planets passing in front of their stars.",
+      "status": "open",
+      "source": {
+        "name": "Zooniverse",
+        "url": "https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Classify on Zooniverse",
+          "url": "https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess"
+        }
+      ],
+      "tags": [
+        "zooniverse",
+        "exoplanets",
+        "tess"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.zooniverse.org/api/projects?slug=nora-dot-eisner/planet-hunters-tess",
+          "note": "Project state 'live' in the Zooniverse API."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess",
+          "note": "Zooniverse API (with the JSON:API Accept header) reports state live and launch approved."
+        }
+      ]
+    },
+    {
+      "id": "gravity-spy",
+      "title": "Gravity Spy",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "Classify noise glitches in LIGO data so scientists can improve the detectors that catch gravitational waves.",
+      "status": "open",
+      "source": {
+        "name": "Zooniverse",
+        "url": "https://www.zooniverse.org/projects/zooniverse/gravity-spy"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Classify on Zooniverse",
+          "url": "https://www.zooniverse.org/projects/zooniverse/gravity-spy"
+        }
+      ],
+      "tags": [
+        "zooniverse",
+        "ligo",
+        "gravitational-waves"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.zooniverse.org/api/projects?slug=zooniverse/gravity-spy",
+          "note": "Project state 'live' in the Zooniverse API."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.zooniverse.org/projects/zooniverse/gravity-spy",
+          "note": "Zooniverse API (with the JSON:API Accept header) reports state live and launch approved."
+        }
+      ]
+    },
+    {
+      "id": "penguin-watch",
+      "title": "Penguin Watch",
+      "kind": "science",
+      "field": "Ecology",
+      "summary": "Count penguin adults, chicks and eggs in camera images from Antarctica to find out why some populations are declining.",
+      "status": "open",
+      "source": {
+        "name": "Zooniverse",
+        "url": "https://www.zooniverse.org/projects/penguintom79/penguin-watch"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Classify on Zooniverse",
+          "url": "https://www.zooniverse.org/projects/penguintom79/penguin-watch"
+        }
+      ],
+      "tags": [
+        "zooniverse",
+        "penguins",
+        "antarctica"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.zooniverse.org/api/projects?slug=penguintom79/penguin-watch",
+          "note": "Project state 'live' in the Zooniverse API."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.zooniverse.org/projects/penguintom79/penguin-watch",
+          "note": "Zooniverse API (with the JSON:API Accept header) reports state live and launch approved."
+        }
+      ]
+    },
+    {
+      "id": "kilonova-seekers",
+      "title": "Kilonova Seekers",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "Spot new cosmic explosions in near real-time images from the GOTO telescopes, including kilonovae from neutron star mergers.",
+      "status": "open",
+      "source": {
+        "name": "Zooniverse",
+        "url": "https://www.zooniverse.org/projects/tkillestein/kilonova-seekers"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Classify on Zooniverse",
+          "url": "https://www.zooniverse.org/projects/tkillestein/kilonova-seekers"
+        }
+      ],
+      "tags": [
+        "zooniverse",
+        "kilonova",
+        "transients"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.zooniverse.org/api/projects?slug=tkillestein/kilonova-seekers",
+          "note": "Project state 'live' in the Zooniverse API."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.zooniverse.org/projects/tkillestein/kilonova-seekers",
+          "note": "Zooniverse API (with the JSON:API Accept header) reports state live and launch approved."
+        }
+      ]
+    },
+    {
+      "id": "dark-energy-explorers",
+      "title": "Dark Energy Explorers",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "Identify distant galaxies in HETDEX data to help measure how dark energy shaped the universe's expansion 9 to 11 billion years ago.",
+      "status": "open",
+      "source": {
+        "name": "Zooniverse",
+        "url": "https://www.zooniverse.org/projects/erinmc/dark-energy-explorers"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Classify on Zooniverse",
+          "url": "https://www.zooniverse.org/projects/erinmc/dark-energy-explorers"
+        }
+      ],
+      "tags": [
+        "zooniverse",
+        "dark-energy",
+        "hetdex"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.zooniverse.org/api/projects?slug=erinmc/dark-energy-explorers",
+          "note": "Project state 'live' in the Zooniverse API."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.zooniverse.org/projects/erinmc/dark-energy-explorers",
+          "note": "Zooniverse API (with the JSON:API Accept header) reports state live and launch approved."
+        }
+      ]
+    },
+    {
+      "id": "new-particle-search-at-cern",
+      "title": "New Particle Search at CERN",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "Help ATLAS scientists look for signs of heavy, long-lived particles in Large Hadron Collider collisions, a possible sign of new physics.",
+      "status": "open",
+      "source": {
+        "name": "Zooniverse",
+        "url": "https://www.zooniverse.org/projects/reinforce/new-particle-search-at-cern"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Classify on Zooniverse",
+          "url": "https://www.zooniverse.org/projects/reinforce/new-particle-search-at-cern"
+        }
+      ],
+      "tags": [
+        "zooniverse",
+        "lhc",
+        "atlas",
+        "particle-physics"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.zooniverse.org/api/projects?slug=reinforce/new-particle-search-at-cern",
+          "note": "Project state 'live' in the Zooniverse API."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.zooniverse.org/projects/reinforce/new-particle-search-at-cern",
+          "note": "Zooniverse API (with the JSON:API Accept header) reports state live and launch approved."
+        }
+      ]
+    },
+    {
+      "id": "science-scribbler-placenta-profiles",
+      "title": "Science Scribbler: Placenta Profiles",
+      "kind": "science",
+      "field": "Medicine",
+      "summary": "Trace mitochondria in microscope images of the placenta to help explain pregnancy complications and train computers to do it faster.",
+      "status": "open",
+      "source": {
+        "name": "Zooniverse",
+        "url": "https://www.zooniverse.org/projects/msbrhonclif/science-scribbler-placenta-profiles"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Classify on Zooniverse",
+          "url": "https://www.zooniverse.org/projects/msbrhonclif/science-scribbler-placenta-profiles"
+        }
+      ],
+      "tags": [
+        "zooniverse",
+        "placenta",
+        "microscopy",
+        "pregnancy"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.zooniverse.org/api/projects?slug=msbrhonclif/science-scribbler-placenta-profiles",
+          "note": "Project state 'live' in the Zooniverse API."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.zooniverse.org/projects/msbrhonclif/science-scribbler-placenta-profiles",
+          "note": "Zooniverse API (with the JSON:API Accept header) reports state live and launch approved."
+        }
+      ]
+    },
+    {
+      "id": "plankton-portal",
+      "title": "Plankton Portal",
+      "kind": "science",
+      "field": "Ecology",
+      "summary": "Classify plankton in underwater images to show where they live in the ocean, which matters for food webs and the carbon cycle.",
+      "status": "open",
+      "source": {
+        "name": "Zooniverse",
+        "url": "https://www.zooniverse.org/projects/kelseyswieca/plankton-portal"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Classify on Zooniverse",
+          "url": "https://www.zooniverse.org/projects/kelseyswieca/plankton-portal"
+        }
+      ],
+      "tags": [
+        "zooniverse",
+        "ocean",
+        "plankton"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.zooniverse.org/api/projects?slug=kelseyswieca/plankton-portal",
+          "note": "Project state 'live' in the Zooniverse API."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.zooniverse.org/projects/kelseyswieca/plankton-portal",
+          "note": "Zooniverse API (with the JSON:API Accept header) reports state live and launch approved."
+        }
+      ]
+    },
+    {
+      "id": "weather-archive-africa",
+      "title": "Weather Archive Africa",
+      "kind": "science",
+      "field": "Earth and climate",
+      "summary": "Catalogue old handwritten weather records from across Africa so they can be used in climate research.",
+      "status": "open",
+      "source": {
+        "name": "Zooniverse",
+        "url": "https://www.zooniverse.org/projects/healion90/weather-archive-africa"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Classify on Zooniverse",
+          "url": "https://www.zooniverse.org/projects/healion90/weather-archive-africa"
+        }
+      ],
+      "tags": [
+        "zooniverse",
+        "climate-data",
+        "weather",
+        "africa"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.zooniverse.org/api/projects?slug=healion90/weather-archive-africa",
+          "note": "Project state 'live' in the Zooniverse API."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.zooniverse.org/projects/healion90/weather-archive-africa",
+          "note": "Zooniverse API (with the JSON:API Accept header) reports state live and launch approved."
+        }
+      ]
+    },
+    {
+      "id": "squirrelmapper",
+      "title": "SquirrelMapper",
+      "kind": "science",
+      "field": "Biology",
+      "summary": "Classify gray and black squirrels in photos to measure natural selection happening in cities and backyards.",
+      "status": "open",
+      "source": {
+        "name": "Zooniverse",
+        "url": "https://www.zooniverse.org/projects/bcosentino/squirrelmapper"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Classify on Zooniverse",
+          "url": "https://www.zooniverse.org/projects/bcosentino/squirrelmapper"
+        }
+      ],
+      "tags": [
+        "zooniverse",
+        "evolution",
+        "natural-selection"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.zooniverse.org/api/projects?slug=bcosentino/squirrelmapper",
+          "note": "Project state 'live' in the Zooniverse API."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.zooniverse.org/projects/bcosentino/squirrelmapper",
+          "note": "Zooniverse API (with the JSON:API Accept header) reports state live and launch approved."
+        }
+      ]
+    },
+    {
+      "id": "rubin-comet-catchers",
+      "title": "Rubin Comet Catchers",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "Scan images from the Vera C. Rubin Observatory's sky survey for faint tails and comas that reveal hidden comets.",
+      "status": "open",
+      "source": {
+        "name": "Zooniverse",
+        "url": "https://www.zooniverse.org/projects/orionnau/rubin-comet-catchers"
+      },
+      "contribute": [
+        {
+          "kind": "citizen-science",
+          "label": "Classify on Zooniverse",
+          "url": "https://www.zooniverse.org/projects/orionnau/rubin-comet-catchers"
+        }
+      ],
+      "tags": [
+        "zooniverse",
+        "comets",
+        "rubin-observatory"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://www.zooniverse.org/api/projects?slug=orionnau/rubin-comet-catchers",
+          "note": "Project state 'live' in the Zooniverse API."
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://www.zooniverse.org/projects/orionnau/rubin-comet-catchers",
+          "note": "Zooniverse API (with the JSON:API Accept header) reports state live and launch approved."
+        }
+      ]
+    },
+    {
+      "id": "dark-matter",
+      "title": "What is dark matter?",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "Galaxies spin and cluster as if they hold far more mass than we can see. What this invisible matter is made of is still unknown.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Dark_matter"
+        }
+      ],
+      "tags": [
+        "cosmology",
+        "particle-physics"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        }
+      ]
+    },
+    {
+      "id": "dark-energy",
+      "title": "What is dark energy?",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "The expansion of the universe is speeding up. Nobody knows what drives this, or why its strength is what it is.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Dark_energy"
+        }
+      ],
+      "tags": [
+        "cosmology",
+        "expansion"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        }
+      ]
+    },
+    {
+      "id": "matter-antimatter-asymmetry",
+      "title": "Why is there more matter than antimatter?",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "The Big Bang should have made equal amounts of matter and antimatter, yet the universe is almost all matter. What tipped the balance is unknown.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Baryon_asymmetry"
+        }
+      ],
+      "tags": [
+        "cosmology",
+        "particle-physics"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        }
+      ]
+    },
+    {
+      "id": "quantum-gravity",
+      "title": "Quantum gravity",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "Quantum mechanics and general relativity each work superbly, but nobody has a tested theory that combines them.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Quantum_gravity"
+        }
+      ],
+      "tags": [
+        "gravity",
+        "quantum"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        }
+      ]
+    },
+    {
+      "id": "black-hole-information-paradox",
+      "title": "The black hole information paradox",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "If black holes slowly evaporate, does the information about what fell in survive or vanish? Physics' laws seem to disagree.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Black_hole_information_paradox"
+        }
+      ],
+      "tags": [
+        "black-holes",
+        "quantum"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        }
+      ]
+    },
+    {
+      "id": "strong-cp-problem",
+      "title": "The strong CP problem",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "The theory of the strong nuclear force allows a certain symmetry to be broken, yet experiments see no sign of it. Why nature is so finely balanced is unexplained.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Strong_CP_problem"
+        }
+      ],
+      "tags": [
+        "particle-physics",
+        "axions"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        }
+      ]
+    },
+    {
+      "id": "neutrino-mass",
+      "title": "Where does neutrino mass come from?",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "Neutrinos have a tiny mass, but the Standard Model does not explain how they get it or exactly how large it is.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Neutrino_oscillation"
+        }
+      ],
+      "tags": [
+        "neutrinos",
+        "particle-physics"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        }
+      ]
+    },
+    {
+      "id": "turbulence",
+      "title": "Understanding turbulence",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "Swirling, chaotic flow is everywhere, from rivers to aircraft wings, yet there is no complete theory that predicts its behavior.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Turbulence"
+        }
+      ],
+      "tags": [
+        "fluid-dynamics"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        }
+      ]
+    },
+    {
+      "id": "quantum-measurement-problem",
+      "title": "The quantum measurement problem",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "Quantum theory describes particles as spread across many possibilities, yet every measurement gives one result. How and why that happens is still debated.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Measurement_problem"
+        }
+      ],
+      "tags": [
+        "quantum",
+        "foundations"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        }
+      ]
+    },
+    {
+      "id": "fusion-plasma-confinement",
+      "title": "Confining plasma for fusion power",
+      "kind": "science",
+      "field": "Physics",
+      "summary": "Fusion could give abundant clean energy, but holding a plasma hot and steady enough for long enough to produce net power remains unsolved.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Fusion_power"
+        }
+      ],
+      "tags": [
+        "plasma",
+        "energy"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        }
+      ]
+    },
+    {
+      "id": "high-temperature-superconductivity",
+      "title": "How does high-temperature superconductivity work?",
+      "kind": "science",
+      "field": "Materials",
+      "summary": "Some materials carry electricity with zero resistance at surprisingly high temperatures. The mechanism is not understood, and room-temperature superconductors remain a goal.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/High-temperature_superconductivity"
+        }
+      ],
+      "tags": [
+        "superconductors",
+        "condensed-matter"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        }
+      ]
+    },
+    {
+      "id": "glass-transition",
+      "title": "The nature of the glass transition",
+      "kind": "science",
+      "field": "Materials",
+      "summary": "When a liquid cools into glass it stiffens without crystallizing. Whether this is a true phase change and what drives it is still open.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Glass_transition"
+        }
+      ],
+      "tags": [
+        "amorphous-solids",
+        "condensed-matter"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics"
+        }
+      ]
+    },
+    {
+      "id": "hubble-tension",
+      "title": "The Hubble tension",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "Different ways of measuring how fast the universe expands give answers that do not agree. The cause of the mismatch is unknown.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Hubble%27s_law"
+        }
+      ],
+      "tags": [
+        "cosmology",
+        "expansion"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+        }
+      ]
+    },
+    {
+      "id": "coronal-heating-problem",
+      "title": "Why is the Sun's corona so hot?",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "The Sun's outer atmosphere is millions of degrees hotter than its surface, and what heats it is not settled.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Solar_corona"
+        }
+      ],
+      "tags": [
+        "sun",
+        "plasma"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+        }
+      ]
+    },
+    {
+      "id": "fast-radio-bursts",
+      "title": "What causes fast radio bursts?",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "Brief, powerful flashes of radio waves arrive from distant galaxies. What produces them, and why some repeat, is unknown.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Fast_radio_burst"
+        }
+      ],
+      "tags": [
+        "radio-astronomy",
+        "transients"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+        }
+      ]
+    },
+    {
+      "id": "fermi-paradox",
+      "title": "The Fermi paradox",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "The galaxy is old and full of planets, so why have we found no sign of other civilizations?",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Fermi_paradox"
+        }
+      ],
+      "tags": [
+        "seti",
+        "astrobiology"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+        }
+      ]
+    },
+    {
+      "id": "supermassive-black-hole-seeds",
+      "title": "How did supermassive black holes grow so fast?",
+      "kind": "science",
+      "field": "Astronomy",
+      "summary": "Giant black holes already existed when the universe was young. What seeded them and how they grew so quickly is unknown.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Supermassive_black_hole"
+        }
+      ],
+      "tags": [
+        "black-holes",
+        "early-universe"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_astronomy"
+        }
+      ]
+    },
+    {
+      "id": "abiogenesis",
+      "title": "How did life begin?",
+      "kind": "science",
+      "field": "Biology",
+      "summary": "Life arose from non-living chemistry on the early Earth, but the steps that led from simple molecules to the first cells are unknown.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Abiogenesis"
+        }
+      ],
+      "tags": [
+        "origin-of-life"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-eukaryotes",
+      "title": "The origin of eukaryotes",
+      "kind": "science",
+      "field": "Biology",
+      "summary": "Complex cells with a nucleus, like ours, evolved from simpler microbes. How and when this happened is still debated.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Eukaryogenesis"
+        }
+      ],
+      "tags": [
+        "evolution",
+        "cells"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+        }
+      ]
+    },
+    {
+      "id": "protein-folding-mechanism",
+      "title": "How do proteins fold?",
+      "kind": "science",
+      "field": "Biology",
+      "summary": "AI can now predict many protein shapes, but how a chain of amino acids finds its folded shape so quickly is still not fully understood.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Protein_folding"
+        }
+      ],
+      "tags": [
+        "proteins",
+        "biophysics"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+        }
+      ]
+    },
+    {
+      "id": "why-we-age",
+      "title": "Why do we age?",
+      "kind": "science",
+      "field": "Biology",
+      "summary": "Bodies wear down over time, but why ageing happens and what controls its pace is still an open question.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Ageing"
+        }
+      ],
+      "tags": [
+        "aging"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+        }
+      ]
+    },
+    {
+      "id": "cambrian-explosion",
+      "title": "What caused the Cambrian explosion?",
+      "kind": "science",
+      "field": "Biology",
+      "summary": "About 540 million years ago most major animal groups appeared in a geologically short time. What triggered this burst is debated.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Cambrian_explosion"
+        }
+      ],
+      "tags": [
+        "evolution",
+        "paleontology"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+        }
+      ]
+    },
+    {
+      "id": "paradox-of-the-plankton",
+      "title": "The paradox of the plankton",
+      "kind": "science",
+      "field": "Ecology",
+      "summary": "Theory says a few species should outcompete the rest for the same nutrients, yet the oceans hold a huge variety of plankton. Why is unclear.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Paradox_of_the_plankton"
+        }
+      ],
+      "tags": [
+        "biodiversity",
+        "ocean"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_biology"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-homochirality",
+      "title": "Why is life one-handed?",
+      "kind": "science",
+      "field": "Chemistry",
+      "summary": "Molecules can come in mirror-image left- and right-handed forms, but life uses only one hand for each. How this choice arose is unknown.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Homochirality"
+        }
+      ],
+      "tags": [
+        "chirality",
+        "origin-of-life"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry"
+        }
+      ]
+    },
+    {
+      "id": "artificial-photosynthesis",
+      "title": "Efficient artificial photosynthesis",
+      "kind": "science",
+      "field": "Chemistry",
+      "summary": "Plants turn sunlight, water and carbon dioxide into fuel. Doing this efficiently and cheaply with human-made systems is still unsolved.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Artificial_photosynthesis"
+        }
+      ],
+      "tags": [
+        "solar-fuels",
+        "catalysis"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry"
+        }
+      ]
+    },
+    {
+      "id": "end-of-the-periodic-table",
+      "title": "Where does the periodic table end?",
+      "kind": "science",
+      "field": "Chemistry",
+      "summary": "Chemists keep making heavier elements, but whether there is a last possible element, and where, is unknown.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Extended_periodic_table"
+        }
+      ],
+      "tags": [
+        "superheavy-elements"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_chemistry"
+        }
+      ]
+    },
+    {
+      "id": "consciousness",
+      "title": "What is consciousness?",
+      "kind": "science",
+      "field": "Neuroscience",
+      "summary": "How the brain gives rise to subjective experience, and what consciousness is for, are among science's deepest open questions.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Consciousness"
+        }
+      ],
+      "tags": [
+        "mind",
+        "brain"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+        }
+      ]
+    },
+    {
+      "id": "why-we-sleep",
+      "title": "Why do we sleep?",
+      "kind": "science",
+      "field": "Neuroscience",
+      "summary": "Every animal studied sleeps, and losing sleep is harmful, yet the core biological purpose of sleep and dreaming is still unclear.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Sleep"
+        }
+      ],
+      "tags": [
+        "sleep",
+        "brain"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+        }
+      ]
+    },
+    {
+      "id": "memory-storage",
+      "title": "How does the brain store memories?",
+      "kind": "science",
+      "field": "Neuroscience",
+      "summary": "Where memories are kept in the brain and how they are retrieved years later is not fully understood.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Memory"
+        }
+      ],
+      "tags": [
+        "memory",
+        "learning"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+        }
+      ]
+    },
+    {
+      "id": "neural-code",
+      "title": "What is the neural code?",
+      "kind": "science",
+      "field": "Neuroscience",
+      "summary": "Neurons talk in electrical spikes, but how those patterns represent sights, thoughts and plans is still being worked out.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Neural_coding"
+        }
+      ],
+      "tags": [
+        "neurons",
+        "information"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+        }
+      ]
+    },
+    {
+      "id": "general-anesthesia-mechanism",
+      "title": "How does general anesthesia work?",
+      "kind": "science",
+      "field": "Medicine",
+      "summary": "Anesthetics reliably switch off consciousness during surgery, yet exactly how they do it in the brain is not known.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/General_anaesthesia"
+        }
+      ],
+      "tags": [
+        "anesthesia",
+        "consciousness"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_neuroscience"
+        }
+      ]
+    },
+    {
+      "id": "faint-young-sun-paradox",
+      "title": "The faint young Sun paradox",
+      "kind": "science",
+      "field": "Earth and climate",
+      "summary": "The young Sun was about 30 percent dimmer, so early Earth should have frozen, yet there is evidence of liquid water. How Earth stayed warm is debated.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Faint_young_Sun_paradox"
+        }
+      ],
+      "tags": [
+        "early-earth",
+        "climate"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience"
+        }
+      ]
+    },
+    {
+      "id": "enso-causes",
+      "title": "What drives El Nino and La Nina?",
+      "kind": "science",
+      "field": "Earth and climate",
+      "summary": "The El Nino-Southern Oscillation swings Pacific weather every few years and shapes climate worldwide, but its causes and timing are not fully understood.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
+        }
+      ],
+      "tags": [
+        "climate",
+        "ocean"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience"
+        }
+      ]
+    },
+    {
+      "id": "origin-of-the-moon",
+      "title": "How did the Moon form?",
+      "kind": "science",
+      "field": "Earth and climate",
+      "summary": "The leading idea is a giant collision between the early Earth and a Mars-sized body, but key details of the Moon's origin are still unsettled.",
+      "status": "open",
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience"
+      },
+      "contribute": [
+        {
+          "kind": "discuss",
+          "label": "Read the overview",
+          "url": "https://en.wikipedia.org/wiki/Giant-impact_hypothesis"
+        }
+      ],
+      "tags": [
+        "moon",
+        "planetary-science"
+      ],
+      "verified": [
+        {
+          "checkedAt": "2026-12-01",
+          "by": "collector",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience"
+        },
+        {
+          "checkedAt": "2026-12-01",
+          "by": "verifier",
+          "evidence": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_geoscience"
+        }
+      ]
+    }
+  ]
+}
