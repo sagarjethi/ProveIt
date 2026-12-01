@@ -64,7 +64,9 @@ export function applyFilters(all: readonly Challenge[], f: Filters): Challenge[]
     // Soonest deadline first; open-ended challenges after, by title.
     return out.sort((a, b) => (a.deadline ?? "9999").localeCompare(b.deadline ?? "9999") || byTitle(a, b));
   }
-  return out.sort((a, b) => prizeUsd(b) - prizeUsd(a) || byTitle(a, b));
+  // Prizes someone can still win come first; ended or solved ones follow, each group by size.
+  const winnable = (c: Challenge) => (c.status === "open" || c.status === "active-competition" || c.status === "partially-solved" ? 0 : 1);
+  return out.sort((a, b) => winnable(a) - winnable(b) || prizeUsd(b) - prizeUsd(a) || byTitle(a, b));
 }
 
 /** Facet counts for the filter chips, computed on the set narrowed by every OTHER filter. */

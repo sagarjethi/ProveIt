@@ -37,6 +37,10 @@ describe("applyFilters", () => {
   it("searches every word across title, summary and tags", () => {
     expect(applyFilters(all, { ...DEFAULT_FILTERS, q: "twin prime" }).map((c) => c.id)).toEqual(["twin"]);
   });
+  it("ranks prizes that can still be won above ended ones", () => {
+    const ended = base({ id: "aimo", title: "AIMO", status: "closed", prize: { amount: 10_000_000, currency: "USD", display: "$10mn", sponsor: "XTX", url: "https://example.org" } });
+    expect(applyFilters([...all, ended], DEFAULT_FILTERS)[0]?.id).toBe("rh");
+  });
   it("sorts by closing date with open-ended ones last", () => {
     expect(applyFilters(all, { ...DEFAULT_FILTERS, sort: "deadline" })[0]?.id).toBe("xp");
   });
