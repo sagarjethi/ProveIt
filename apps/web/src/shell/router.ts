@@ -8,6 +8,7 @@ export type Route =
   | { readonly page: "gallery" }
   | { readonly page: "how" }
   | { readonly page: "resources" }
+  | { readonly page: "challenges" }
   | { readonly page: "problem"; readonly id: ProblemId; readonly mode: Mode };
 
 /** Routes live in the hash so the app works from any static file server. */
@@ -20,6 +21,7 @@ export function parseRoute(hash: string): Route {
   }
   if (kind === "how") return { page: "how" };
   if (kind === "resources") return { page: "resources" };
+  if (kind === "challenges") return { page: "challenges" };
   return { page: "gallery" };
 }
 

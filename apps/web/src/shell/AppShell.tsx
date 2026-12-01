@@ -19,11 +19,11 @@ export interface AppShellProps {
   readonly problem?: Problem;
   readonly mode?: Mode;
   /** Which top-level page is showing when no problem is open. */
-  readonly page?: "gallery" | "how" | "resources";
+  readonly page?: "gallery" | "how" | "resources" | "challenges";
   readonly children: ReactNode;
 }
 
-const PAGE_TITLES = { gallery: "Home", how: "How it works", resources: "Resources" } as const;
+const PAGE_TITLES = { gallery: "Home", how: "How it works", resources: "Resources", challenges: "Open challenges" } as const;
 
 function Tick() {
   return (
@@ -60,6 +60,12 @@ export function AppShell({ problem, mode, page = "gallery", children }: AppShell
             <path d="M2.5 7.2 8 2.5l5.5 4.7V13a.5.5 0 0 1-.5.5H9.8V9.6H6.2v3.9H3a.5.5 0 0 1-.5-.5z" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" />
           </svg>
           <span className={styles.itemText}>Home</span>
+        </a>
+        <a className={styles.item} href={hrefFor({ page: "challenges" })} aria-current={top === "challenges" ? "page" : undefined}>
+          <svg className={styles.icon} viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M8 2.2l1.7 3.5 3.8.5-2.8 2.7.7 3.8L8 10.9l-3.4 1.8.7-3.8-2.8-2.7 3.8-.5z" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" />
+          </svg>
+          <span className={styles.itemText}>Open challenges</span>
         </a>
         <a className={styles.item} href={hrefFor({ page: "how" })} aria-current={top === "how" ? "page" : undefined}>
           <svg className={styles.icon} viewBox="0 0 16 16" aria-hidden="true">
