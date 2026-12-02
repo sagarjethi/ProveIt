@@ -63,6 +63,7 @@
 
 .stats dd {
   margin: var(--space-1) 0 0;
+  white-space: nowrap;
   font-size: var(--step-2);
   font-weight: 650;
   font-variant-numeric: tabular-nums;
@@ -255,9 +256,24 @@
   flex-direction: column;
   gap: var(--space-2);
   padding: var(--space-4);
+  overflow: hidden;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 14px;
+  /* Off-screen cards skip layout and paint, so hundreds of drawings stay cheap. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 420px;
+}
+
+.art {
+  display: block;
+  width: calc(100% + 2 * var(--space-4));
+  height: auto;
+  aspect-ratio: 320 / 140;
+  max-height: 180px;
+  margin: calc(-1 * var(--space-4)) calc(-1 * var(--space-4)) var(--space-1);
+  background: var(--ground);
+  border-bottom: 1px solid var(--line);
 }
 
 .cardTop {
@@ -442,7 +458,7 @@
   }
 
   .stats {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   }
 
   .body {

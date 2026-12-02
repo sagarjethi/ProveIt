@@ -13,6 +13,7 @@ import {
   type KindFilter,
   type SortKey,
 } from "./filter";
+import { ChallengeArt } from "./art";
 import styles from "./Challenges.module.css";
 
 const STATUS_LABEL: Record<Challenge["status"], string> = {
@@ -94,6 +95,7 @@ function ChallengeCard({ c }: { c: Challenge }) {
   const last = c.verified[c.verified.length - 1];
   return (
     <article className={styles.card} data-kind={c.kind}>
+      <ChallengeArt challenge={c} className={styles.art} />
       <div className={styles.cardTop}>
         <span className={styles.kind} data-kind={c.kind}>
           {c.kind === "math" ? "Math" : "Science"}
