@@ -15,7 +15,8 @@ describe("ChallengeArt", () => {
       expect(svg.startsWith("<svg")).toBe(true);
       expect(svg).not.toContain("NaN");
     }
-  });
+    // Hundreds of drawings in one test: the default 5 seconds is too short on a busy machine.
+  }, 60_000);
 
   it("has a motif for every field in the catalog", () => {
     const missing = [...new Set(CHALLENGES.map((c) => c.field.toLowerCase()))].filter((f) => !(f in MOTIFS));
