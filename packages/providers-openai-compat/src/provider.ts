@@ -65,8 +65,9 @@ export class OpenAICompatProvider implements ModelProvider {
   /** Created lazily so constructing the provider never needs credentials. */
   private getClient(): OpenAI {
     if (!this.client) {
-      const apiKey =
-        this.apiKey ?? (this.baseURL && !process.env["OPENAI_API_KEY"] ? "not-needed" : undefined);
+      // Without a key of its own, another server gets a placeholder: the SDK would otherwise
+      // send it OPENAI_API_KEY from the environment.
+      const apiKey = this.apiKey ?? (this.baseURL ? "not-needed" : undefined);
       this.client = new OpenAI({
         ...(this.baseURL ? { baseURL: this.baseURL } : {}),
         ...(apiKey ? { apiKey } : {}),
