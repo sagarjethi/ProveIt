@@ -1,35 +1,9 @@
 import type { CheckRequest, Diagnostic, Verdict, Verifier } from "@mathsui/core";
 import type { LeanRepl, ReplMessage } from "./repl.js";
+import { endOfPrefix, lint, removeImports } from "./source-policy.js";
 
 export const ALLOWED_AXIOMS = ["propext", "Classical.choice", "Quot.sound"];
 const REFERENCE = "MathsUI.__reference_statement";
-
-/** Tokens that could cheat the checker or change what the statement means. */
-const FORBIDDEN: Array<[RegExp, string]> = [
-  [/\bsorry\b/, "sorry"],
-  [/\badmit\b/, "admit"],
-  [/^\s*axiom\b/m, "axiom declaration"],
-  [/\bnative_decide\b/, "native_decide"],
-  [/\bunsafe\b/, "unsafe"],
-  [/\bpartial\b/, "partial"],
-  [/\bimplemented_by\b/, "implemented_by"],
-  [/\bextern\b/, "extern"],
-  [/^\s*(macro|syntax|elab|macro_rules|elab_rules|notation|infix|infixl|infixr|prefix|postfix)\b/m, "syntax extension"],
-  [/^\s*(local\s+|scoped\s+)?(instance|attribute)\b/m, "instance or attribute"],
-  [/^\s*#(?!check\b)/m, "# command"],
-  [/^\s*set_option\b(?!\s+maxHeartbeats\b|\s+maxRecDepth\b)/m, "set_option"],
-  [/^\s*run_cmd\b/m, "run_cmd"],
-  [/__reference_statement/, "reserved name"],
-];
-
-function stripComments(source: string): string {
-  return source.replace(/\/-[\s\S]*?-\//g, " ").replace(/--.*$/gm, "");
-}
-
-export function lint(source: string): string[] {
-  const code = stripComments(source);
-  return FORBIDDEN.filter(([pattern]) => pattern.test(code)).map(([, label]) => label);
-}
 
 export interface SplitStatement {
   /** Everything before the theorem (imports removed), for example helper definitions. */
@@ -48,31 +22,25 @@ export function splitStatement(statement: string, theoremName: string): SplitSta
   return { prelude: removeImports(before).trim(), name: theoremName, signature: match[1].trim() };
 }
 
-function removeImports(source: string): string {
-  return source
-    .split("\n")
-    .map((line) => (/^\s*import\s/.test(line) ? "" : line))
-    .join("\n");
-}
-
-const normalise = (text: string) => stripComments(text).replace(/\s+/g, " ").trim();
-
-function toDiagnostic(m: ReplMessage): Diagnostic {
+function toDiagnostic(m: ReplMessage, lineOffset = 0): Diagnostic {
   return {
     severity: m.severity,
     message: m.data,
-    line: m.pos.line,
+    line: m.pos.line + lineOffset,
     column: m.pos.column,
-    ...(m.endPos ? { endLine: m.endPos.line, endColumn: m.endPos.column } : {}),
+    ...(m.endPos ? { endLine: m.endPos.line + lineOffset, endColumn: m.endPos.column } : {}),
   };
 }
 
+/** Reads one audit line. Pass only messages of the verifier's own commands: a submission can print too. */
 function parseAudit(messages: ReplMessage[], tag: string): string[] | undefined {
-  for (const m of messages) {
-    const index = m.data.indexOf(`${tag} `);
-    if (index >= 0) return JSON.parse(m.data.slice(index + tag.length + 1)) as string[];
+  const line = messages.find((m) => m.severity === "info" && m.data.startsWith(`${tag} `));
+  if (!line) return undefined;
+  try {
+    return JSON.parse(line.data.slice(tag.length + 1)) as string[];
+  } catch {
+    return undefined;
   }
-  return undefined;
 }
 
 export class LeanVerifier implements Verifier {
@@ -107,30 +75,39 @@ export class LeanVerifier implements Verifier {
       return verdict("fault", error instanceof Error ? error.message : String(error));
     }
     const body = removeImports(request.source);
-    if (!normalise(body).startsWith(normalise(statement.prelude))) {
+    const preludeEnd = endOfPrefix(body, statement.prelude);
+    if (preludeEnd === undefined) {
       return verdict("rejected", "The definitions before the theorem were changed; they must match the statement file exactly.");
     }
 
-    const bodyLines = body.split("\n").length;
+    // The reference statement is read right after our own copy of the prelude, before any line of the
+    // submission, so nothing the submission opens or defines can change what the statement means.
+    const head = [statement.prelude, `theorem ${REFERENCE} ${statement.signature} := by sorry`, ""].join("\n");
+    const lineStart = body.lastIndexOf("\n", preludeEnd - 1) + 1;
+    const proof = " ".repeat(preludeEnd - lineStart) + body.slice(preludeEnd);
     const appendix = [
-      "",
-      `theorem ${REFERENCE} ${statement.signature} := by sorry`,
-      `example : type_of% @${REFERENCE} := @${request.theoremName}`,
-      `#audit ${request.theoremName}`,
+      `example : type_of% @_root_.${REFERENCE} := @_root_.${request.theoremName}`,
+      `#audit _root_.${request.theoremName}`,
     ].join("\n");
+    const headLines = head.split("\n").length - 1;
+    const proofLines = proof.split("\n").length;
+    const sourceOffset = body.slice(0, lineStart).split("\n").length - 1 - headLines;
 
     let messages: ReplMessage[];
     try {
-      const response = await this.repl.run(`${body}\n${appendix}`);
+      const response = await this.repl.run(`${head}${proof}\n${appendix}`);
       if (response.message && !response.messages) return verdict("fault", `Lean REPL: ${response.message}`);
       messages = response.messages ?? [];
     } catch (error) {
       return verdict("fault", error instanceof Error ? error.message : String(error));
     }
 
-    const inBody = messages.filter((m) => m.pos.line <= bodyLines);
-    const inAppendix = messages.filter((m) => m.pos.line > bodyLines);
-    const diagnostics = inBody.filter((m) => m.severity !== "info").map(toDiagnostic);
+    const inHead = messages.filter((m) => m.pos.line <= headLines);
+    const inProof = messages.filter((m) => m.pos.line > headLines && m.pos.line <= headLines + proofLines);
+    const inAppendix = messages.filter((m) => m.pos.line > headLines + proofLines);
+    const headErrors = inHead.filter((m) => m.severity === "error");
+    if (headErrors.length) return verdict("fault", `The statement file does not compile: ${headErrors[0]?.data}`);
+    const diagnostics = inProof.filter((m) => m.severity !== "info").map((m) => toDiagnostic(m, sourceOffset));
     const errors = diagnostics.filter((d) => d.severity === "error");
     if (errors.length) return verdict("rejected", `Lean found ${errors.length} error(s).`, { diagnostics });
 
@@ -146,8 +123,8 @@ export class LeanVerifier implements Verifier {
       );
     }
 
-    const axioms = parseAudit(messages, "AUDIT_AXIOMS");
-    const constants = parseAudit(messages, "AUDIT_CONSTANTS");
+    const axioms = parseAudit(inAppendix, "AUDIT_AXIOMS");
+    const constants = parseAudit(inAppendix, "AUDIT_CONSTANTS");
     if (!axioms || !constants) return verdict("fault", "Audit output missing.", { diagnostics });
     const badAxioms = axioms.filter((a) => !ALLOWED_AXIOMS.includes(a));
     if (badAxioms.length) {

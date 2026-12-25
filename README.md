@@ -48,3 +48,20 @@ pnpm build
 
 Model API keys are read from environment variables (for example `ANTHROPIC_API_KEY`).
 Never commit them; `.env` files are ignored.
+
+## Running the checker safely
+
+Build the Lean project once, then run the checker's tests against real Lean, attacks included:
+
+```bash
+cd lean && lake build REPL/repl MathsUI
+```
+
+```bash
+LEAN_LIVE=1 pnpm vitest run --project @mathsui/verifier-lean
+```
+
+Lean can run programs while it compiles, so every proof is untrusted code.
+The checker refuses source that runs code or reads files, and starts Lean without any API key in its environment.
+That is a first line of defence and not a sandbox.
+Before accepting proofs from strangers, run the checker in a container with no network, no secrets, a read-only file system, and memory and CPU limits.

@@ -35,6 +35,22 @@ export interface ReplOptions {
   projectDir: string;
   /** Milliseconds before a command is abandoned and the process restarted. */
   timeoutMs?: number;
+  /** What every check starts from. Defaults to Mathlib and the audit command, which it must include. */
+  header?: string;
+  /** The program to run, for tests. Defaults to `lake exe repl`. */
+  command?: readonly [string, ...string[]];
+}
+
+/** The only variables Lean gets. Submitted code runs in this process, so API keys must never reach it. */
+const PASSED_ON = ["HOME", "ELAN_HOME", "ELAN_TOOLCHAIN", "LANG", "LC_ALL", "TMPDIR"];
+
+function leanEnvironment(): NodeJS.ProcessEnv {
+  const env: NodeJS.ProcessEnv = { PATH: `${join(homedir(), ".elan", "bin")}:${process.env["PATH"] ?? ""}` };
+  for (const name of PASSED_ON) {
+    const value = process.env[name];
+    if (value !== undefined) env[name] = value;
+  }
+  return env;
 }
 
 /**
@@ -52,7 +68,7 @@ export class LeanRepl {
 
   /** Environment with `import Mathlib` and the audit commands loaded. */
   header(): Promise<number> {
-    this.headerEnv ??= this.send({ cmd: "import Mathlib\nimport MathsUI.Audit" }, 600_000).then((r) => {
+    this.headerEnv ??= this.send({ cmd: this.options.header ?? "import Mathlib\nimport MathsUI.Audit" }, 600_000).then((r) => {
       const errors = (r.messages ?? []).filter((m) => m.severity === "error");
       if (r.env === undefined || errors.length) {
         this.headerEnv = undefined;
@@ -76,14 +92,30 @@ export class LeanRepl {
   }
 
   async close(): Promise<void> {
-    this.proc?.kill();
+    const proc = this.proc;
+    if (!proc) return;
+    this.lose(proc, new Error("Lean REPL closed"));
+    // `lake` starts the REPL as a child of its own, so the whole process group has to go.
+    try {
+      if (proc.pid !== undefined) process.kill(-proc.pid, "SIGKILL");
+    } catch {
+      proc.kill("SIGKILL");
+    }
+  }
+
+  /** Forgets a process that is gone, and only that one: a new process may already have taken its place. */
+  private lose(proc: ChildProcessWithoutNullStreams, error: Error): void {
+    if (this.proc !== proc) return;
     this.proc = undefined;
     this.headerEnv = undefined;
+    const pending = this.pending;
+    this.pending = undefined;
+    pending?.reject(error);
   }
 
   private exchange(command: Record<string, unknown>, timeoutMs: number): Promise<ReplResponse> {
-    const proc = this.ensureProcess();
     return new Promise<ReplResponse>((resolve, reject) => {
+      const proc = this.ensureProcess();
       const timer = setTimeout(() => {
         this.pending = undefined;
         void this.close();
@@ -105,17 +137,18 @@ export class LeanRepl {
 
   private ensureProcess(): ChildProcessWithoutNullStreams {
     if (this.proc && this.proc.exitCode === null) return this.proc;
-    const path = `${join(homedir(), ".elan", "bin")}:${process.env["PATH"] ?? ""}`;
-    const proc = spawn("lake", ["exe", "repl"], { cwd: this.options.projectDir, env: { ...process.env, PATH: path } });
+    const [program, ...args] = this.options.command ?? ["lake", "exe", "repl"];
+    const proc = spawn(program, args, { cwd: this.options.projectDir, env: leanEnvironment(), detached: true });
     this.buffer = "";
     proc.stdout.setEncoding("utf8");
-    proc.stdout.on("data", (chunk: string) => this.onData(chunk));
-    proc.stderr.on("data", () => {});
-    proc.on("exit", (code) => {
-      this.pending?.reject(new Error(`Lean REPL exited with code ${code}`));
-      this.pending = undefined;
-      this.headerEnv = undefined;
+    proc.stdout.on("data", (chunk: string) => {
+      if (this.proc === proc) this.onData(chunk);
     });
+    proc.stderr.on("data", () => {});
+    // A write to a process that just died fails here; its exit is what reports the reason.
+    proc.stdin.on("error", () => {});
+    proc.on("error", (error) => this.lose(proc, new Error(`Cannot start Lean (is elan installed?): ${error.message}`)));
+    proc.on("exit", (code) => this.lose(proc, new Error(`Lean REPL exited with code ${code}`)));
     this.proc = proc;
     return proc;
   }

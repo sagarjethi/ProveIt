@@ -1,20 +1,19 @@
 import type { Diagnostic, GoalState, ProofSession, ProofTrace } from "@mathsui/core";
-import type { LeanRepl } from "../repl.js";
-
-const stripImports = (source: string) =>
-  source
-    .split("\n")
-    .map((line) => (/^\s*import\s/.test(line) ? "" : line))
-    .join("\n");
+import type { LeanRepl, ReplResponse } from "../repl.js";
+import { lintScratch, removeImports } from "../source-policy.js";
 
 const splitGoals = (goals: string) => (goals.trim() ? goals.split(/\n\n(?=(?:case .*\n)?[^\n]*⊢|[^\n]*:)/).map((g) => g.trim()) : []);
+
+const refusal = (labels: string[]) => `Not allowed here: ${labels.join(", ")}`;
 
 /** ProofSession over the Lean REPL: diagnostics, goals per tactic, and proof traces. */
 export class LeanProofSession implements ProofSession {
   constructor(private readonly repl: LeanRepl) {}
 
   async diagnostics(source: string): Promise<Diagnostic[]> {
-    const response = await this.repl.run(stripImports(source));
+    const refused = lintScratch(source);
+    if (refused.length) return [{ severity: "error", message: refusal(refused) }];
+    const response = await this.repl.run(removeImports(source));
     return (response.messages ?? []).map((m) => ({
       severity: m.severity,
       message: m.data,
@@ -24,7 +23,7 @@ export class LeanProofSession implements ProofSession {
   }
 
   async goalsAt(source: string, line: number, column: number): Promise<GoalState> {
-    const response = await this.repl.run(stripImports(source), { allTactics: true });
+    const response = await this.runTactics(source);
     const tactics = response.tactics ?? [];
     const at = tactics
       .filter((t) => t.pos.line < line || (t.pos.line === line && t.pos.column <= column))
@@ -33,7 +32,7 @@ export class LeanProofSession implements ProofSession {
   }
 
   async trace(problemId: string, source: string, theoremName: string): Promise<ProofTrace> {
-    const response = await this.repl.run(stripImports(source), { allTactics: true });
+    const response = await this.runTactics(source);
     const errors = (response.messages ?? []).filter((m) => m.severity === "error");
     if (errors.length) throw new Error(`Cannot trace a proof with errors: ${errors[0]?.data}`);
     const tactics = (response.tactics ?? []).sort((a, b) => a.pos.line - b.pos.line || a.pos.column - b.pos.column);
@@ -47,6 +46,12 @@ export class LeanProofSession implements ProofSession {
       };
     });
     return { problemId, theoremName, steps };
+  }
+
+  private async runTactics(source: string): Promise<ReplResponse> {
+    const refused = lintScratch(source);
+    if (refused.length) throw new Error(refusal(refused));
+    return this.repl.run(removeImports(source), { allTactics: true });
   }
 
   async close(): Promise<void> {
