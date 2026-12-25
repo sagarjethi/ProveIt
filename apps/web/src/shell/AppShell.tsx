@@ -52,7 +52,7 @@ export function AppShell({ problem, mode, page = "gallery", children }: AppShell
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M3 3h6v6H3zM3 9h12v6H3zM3 15h18v6H3z" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
           </svg>
-          mathsUI
+          ProveIt
         </a>
 
         <a className={styles.item} href={hrefFor({ page: "gallery" })} aria-current={top === "gallery" ? "page" : undefined}>
