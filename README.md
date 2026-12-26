@@ -65,3 +65,7 @@ Lean can run programs while it compiles, so every proof is untrusted code.
 The checker refuses source that runs code or reads files, and starts Lean without any API key in its environment.
 That is a first line of defence and not a sandbox.
 Before accepting proofs from strangers, run the checker in a container with no network, no secrets, a read-only file system, and memory and CPU limits.
+
+## Documents
+
+Design, research and the task board are in [docs/](docs/README.md).

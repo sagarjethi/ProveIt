@@ -21,7 +21,5 @@ coverage/
 credentials*.json
 secrets*.json
 
-# Research, design and task-board docs stay local (never published)
-docs/
 .vercel
 .env*
